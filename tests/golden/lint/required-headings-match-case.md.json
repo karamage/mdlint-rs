@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Title\n\n## First Heading\n\n## Second Heading\n\n### Random heading\n\n## Third Heading\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"# Title\",\n      \"## First Heading\",\n      \"## Second Heading\",\n      \"*\",\n      \"## Third Heading\"\n    ],\n    \"match_case\": true\n  }\n} -->\n"
+}

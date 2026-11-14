@@ -1,0 +1,45 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 5",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 5",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Code With Tabs Allowed\n\nText text {MD010}\n\nText `code\tcode` text\n\nText `\tcode` text\n\nText `code\t` text\n\nText `code code\ncode\tcode\ncode code` text\n\n    console.log(\"\t\");\n\n```js\nconsole.log(\"\t\");\n```\n\n```j s {MD010}\nconsole.log(\"\t\");\n```\n\n\tconsole.log(\"\");\n\n<!-- markdownlint-configure-file {\n  \"code-block-style\": false,\n  \"no-space-in-code\": false,\n  \"no-hard-tabs\": {\n    \"code_blocks\": false\n  }\n} -->\n"
+}

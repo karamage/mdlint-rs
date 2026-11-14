@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# HTML Comment in List Item\n\n- item\n\n  <!--\n  -->\n\n- item\n\n  x<!--\n  -->\n\n- item\n\n  <!--\n  -->x\n\n- item\n\n  x<!--\n  x\n  -->x\n\n- item\n\n  ```html\n  <!--\n  -->\n  ```\n\n- item\n\n  ```html\n  x<!--\n  -->\n  ```\n\n- item\n\n  ```html\n  <!--\n  -->x\n  ```\n\n- item\n\n  ```html\n  x<!--\n  x\n  -->x\n  ```\n\n- item\n"
+}

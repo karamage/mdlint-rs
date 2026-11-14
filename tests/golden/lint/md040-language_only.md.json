@@ -1,0 +1,37 @@
+{
+ "errors": [
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD040",
+    "fenced-code-language"
+   ],
+   "ruleDescription": "Fenced code blocks should have a language specified",
+   "errorDetail": "Info string contains more than language: \"```html version=5\"",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# md040-language_only.md\n\nFence code block information with leading whitespace:\n\n```  html\n<h1>markdownlint</h1>\n```\n\nFence code block information with trailing whitespace:\n\n```css\nbody {} {MD009:11}\n```\n\nFence code block information with extra data:\n\n```html version=5\n<title>MarkdownLint</title> {MD040:17}\n```\n\nFence code block information without whitespaces and extra data:\n\n```css\na {}\n```\n\n<!-- markdownlint-configure-file {\n  \"fenced-code-language\": {\n    \"allowed_languages\": [\n      \"html\",\n      \"css\"\n    ],\n    \"language_only\": true\n  }\n} -->\n"
+}

@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# headings-with-emoji\n\n## Known Issues :bug:\n\n## Love :heartpulse:\n\n## :tada:\n\n## :checkered_flag:\n\n## :clock930:\n\n## :t-rex:\n\n## Boba:bubble_tea:\n\n<!-- markdownlint-disable heading-style -->\n\n## Fix the :bug: ##\n\nAnother :heartpulse:\n--------------------\n\n:eyes:\n------\n"
+}

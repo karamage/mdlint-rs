@@ -1,0 +1,102 @@
+atxHeading 1:1-1:20
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:20
+    data 1:3-1:20
+lineEnding 1:20-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-3:81
+  paragraph 3:1-3:81
+    data 3:1-3:81
+lineEnding 3:81-4:1
+lineEndingBlank 4:1-5:1
+content 5:1-5:83
+  paragraph 5:1-5:83
+    data 5:1-5:83
+lineEnding 5:83-6:1
+lineEndingBlank 6:1-7:1
+content 7:1-7:87
+  paragraph 7:1-7:87
+    data 7:1-7:87
+lineEnding 7:87-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-9:82
+  paragraph 9:1-9:82
+    data 9:1-9:82
+lineEnding 9:82-10:1
+lineEndingBlank 10:1-11:1
+content 11:1-11:81
+  paragraph 11:1-11:81
+    data 11:1-11:81
+lineEnding 11:81-12:1
+lineEndingBlank 12:1-13:1
+content 13:1-13:80
+  paragraph 13:1-13:80
+    data 13:1-13:80
+lineEnding 13:80-14:1
+lineEndingBlank 14:1-15:1
+atxHeading 15:1-15:32
+  atxHeadingSequence 15:1-15:3
+  whitespace 15:3-15:4
+  atxHeadingText 15:4-15:32
+    data 15:4-15:32
+lineEnding 15:32-16:1
+lineEndingBlank 16:1-17:1
+atxHeading 17:1-17:31
+  atxHeadingSequence 17:1-17:3
+  whitespace 17:3-17:4
+  atxHeadingText 17:4-17:31
+    data 17:4-17:31
+lineEnding 17:31-18:1
+lineEndingBlank 18:1-19:1
+atxHeading 19:1-19:30
+  atxHeadingSequence 19:1-19:3
+  whitespace 19:3-19:4
+  atxHeadingText 19:4-19:30
+    data 19:4-19:30
+lineEnding 19:30-20:1
+lineEndingBlank 20:1-21:1
+codeFenced 21:1-25:4
+  codeFencedFence 21:1-21:8
+    codeFencedFenceSequence 21:1-21:4
+    codeFencedFenceInfo 21:4-21:8
+      data 21:4-21:8
+  lineEnding 21:8-22:1
+  codeFlowValue 22:1-22:22
+  lineEnding 22:22-23:1
+  codeFlowValue 23:1-23:21
+  lineEnding 23:21-24:1
+  codeFlowValue 24:1-24:20
+  lineEnding 24:20-25:1
+  codeFencedFence 25:1-25:4
+    codeFencedFenceSequence 25:1-25:4
+lineEnding 25:4-26:1
+lineEndingBlank 26:1-27:1
+content 27:1-31:11
+  paragraph 27:1-31:11
+    data 27:1-27:10
+    lineEnding 27:10-28:1
+    data 28:1-28:10
+    lineEnding 28:10-29:1
+    data 29:1-29:10
+    lineEnding 29:10-30:1
+    data 30:1-30:11
+    lineEnding 30:11-31:1
+    data 31:1-31:11
+lineEnding 31:11-32:1
+lineEndingBlank 32:1-33:1
+htmlFlow 33:1-39:6
+  htmlFlowData 33:1-33:35
+  lineEnding 33:35-34:1
+  htmlFlowData 34:1-34:19
+  lineEnding 34:19-35:1
+  htmlFlowData 35:1-35:20
+  lineEnding 35:20-36:1
+  htmlFlowData 36:1-36:31
+  lineEnding 36:31-37:1
+  htmlFlowData 37:1-37:33
+  lineEnding 37:33-38:1
+  htmlFlowData 38:1-38:4
+  lineEnding 38:4-39:1
+  htmlFlowData 39:1-39:6
+lineEnding 39:6-40:1

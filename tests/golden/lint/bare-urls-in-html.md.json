@@ -1,0 +1,125 @@
+{
+ "errors": [
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/fail",
+   "errorRange": [
+    6,
+    24
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 24,
+    "insertText": "<https://example.com/fail>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/fail",
+   "errorRange": [
+    49,
+    24
+   ],
+   "fixInfo": {
+    "editColumn": 49,
+    "deleteCount": 24,
+    "insertText": "<https://example.com/fail>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/fail",
+   "errorRange": [
+    49,
+    24
+   ],
+   "fixInfo": {
+    "editColumn": 49,
+    "deleteCount": 24,
+    "insertText": "<https://example.com/fail>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/fail",
+   "errorRange": [
+    41,
+    24
+   ],
+   "fixInfo": {
+    "editColumn": 41,
+    "deleteCount": 24,
+    "insertText": "<https://example.com/fail>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/fail",
+   "errorRange": [
+    16,
+    24
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "deleteCount": 24,
+    "insertText": "<https://example.com/fail>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/fail",
+   "errorRange": [
+    17,
+    24
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 24,
+    "insertText": "<https://example.com/fail>"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Bare URLs in HTML\n\n<p>\nhttps://example.com/pass\n</p>\n\nText <https://example.com/fail> text. {MD034}\n\nText <code>https://example.com/pass</code> text.\n\nText <code>https://example.com/pass</code> text <https://example.com/fail> text. {MD034}\n\nText <code>https://example.com/pass</code> text <https://example.com/fail> text <code>https://example.com/pass</code> text. {MD034}\n\nText <em> text <strong>text</strong> https://example.com/pass </em> text.\n\nText <em> text <em>text</em> https://example.com/pass </em> text.\n\nText <em> text <em>text</em> text </em> <https://example.com/fail> text. {MD034}\n\nText <br> text <https://example.com/fail> <br> text. {MD034}\n\nText <br/> text <https://example.com/fail> <br/> text. {MD034}\n\n<!-- markdownlint-configure-file {\n  \"line-length\": false,\n  \"no-inline-html\": false\n} -->\n"
+}

@@ -1,0 +1,19 @@
+{
+ "errors": [
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD041",
+    "first-line-heading",
+    "first-line-h1"
+   ],
+   "ruleDescription": "First line in a file should be a top-level heading",
+   "errorDetail": null,
+   "errorContext": "Front matter from [Jekyll docu...",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "---\nlayout: post\ntitle:  \"Welcome to Jekyll!\"\ndate:   2015-11-17 16:16:01 -0600\ncategories: jekyll update\n---\nFront matter from [Jekyll documentation](https://jekyllrb.com/docs/posts/#a-typical-post). {MD041}\n\n<!-- markdownlint-configure-file {\n  \"line-length\": false,\n  \"first-line-heading\": {\n    \"front_matter_title\": \"\"\n  }\n} -->\n"
+}

@@ -1,0 +1,76 @@
+{
+ "errors": [
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "` scss`",
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD040",
+    "fenced-code-language"
+   ],
+   "ruleDescription": "Fenced code blocks should have a language specified",
+   "errorDetail": "\"html\" is not allowed",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD040",
+    "fenced-code-language"
+   ],
+   "ruleDescription": "Fenced code blocks should have a language specified",
+   "errorDetail": "\"css\" is not allowed",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD040",
+    "fenced-code-language"
+   ],
+   "ruleDescription": "Fenced code blocks should have a language specified",
+   "errorDetail": "\"MD\" is not allowed",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD040",
+    "fenced-code-language"
+   ],
+   "ruleDescription": "Fenced code blocks should have a language specified",
+   "errorDetail": "\"ts\" is not allowed",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# md040-allowed_languages.md\n\nCode block with `html` not in allowed_languages:\n\n```html\n<h1>markdownlint</h1> {MD040:5}\n```\n\nCode block with `css` not in allowed_languages:\n\n```css\nbody {}  {MD040:11}\n```\n\nCode block with `MD` (uppercase) not in allowed_languages:\n\n```MD\nhello md {MD040:17}\n```\n\nCode block with `ts` (lowercase) not in allowed_languages:\n\n```ts\nlet foo = \"bar\"; {MD040:23}\n```\n\nCode block with `js` in allowed_languages:\n\n```js\nconsole.log('markdownlint')\n```\n\nCode block with `js foo` allowed_languages:\n\n```js foo\nconsole.log('bar')\n```\n\nCode block with `scss` (prefixed by a space) in allowed_languages: {MD038}\n\n``` scss\nbody {\n  h1 {\n    color: red;\n  }\n}\n```\n\nCode block with `md` (lowercase) in allowed_languages:\n\n```md\nhello md\n```\n\nCode block with `TS` (uppercase) in allowed_languages:\n\n```TS\nbody {\n  h1 {\n    color: red;\n  }\n}\n```\n\n<!-- markdownlint-configure-file {\n  \"fenced-code-language\": {\n    \"allowed_languages\": [\n      \"js\",\n      \"scss\",\n      \"md\",\n      \"TS\"\n    ]\n  }\n} -->\n"
+}

@@ -1,0 +1,101 @@
+{
+ "errors": [
+  {
+   "lineNumber": 4,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "```markdown",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 4,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 7,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> ```markdown",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 10,
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> ```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 13,
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> > ```markdown",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 15,
+    "insertText": "> >\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> > ```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 18,
+    "insertText": "> >\n"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Detailed Results Code Fences in Blockquotes\n\nText\n\n```markdown\nText\n```\n\nText\n\n> Text\n>\n> ```markdown\n> Text\n> ```\n>\n> Text\n> > Text\n> >\n> > ```markdown\n> > Text\n> > ```\n> >\n> > Text\n\n{MD031:4} {MD031:6} {MD031:10} {MD031:12} {MD031:15} {MD031:17}\n"
+}

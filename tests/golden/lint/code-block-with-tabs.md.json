@@ -1,0 +1,238 @@
+{
+ "errors": [
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2,
+    "insertText": "  "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2,
+    "insertText": "  "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2,
+    "insertText": "  "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 3,
+    "insertText": "   "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2,
+    "insertText": "  "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 10",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: fenced; Actual: indented",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading\n\n```js\nif (true) {\n    console.log(\"true\");\n    if (false) {\n        console.log(\"false\");\n    }\n}\n```\n\n```js\nif (true) {\n console.log(\"true\");      // {MD010}\n if (false) {              // {MD010}\n  console.log(\"false\"); // {MD010}\n }                         // {MD010}\n}\n```\n\n    if (true) {                   // {MD046}\n        console.log(\"true\");\n        if (false) {\n            console.log(\"false\");\n        }\n    }\n\n if (true) {                   // {MD010}\n  console.log(\"true\");      // {MD010}\n  if (false) {              // {MD010}\n   console.log(\"false\"); // {MD010}\n  }                         // {MD010}\n }                             // {MD010}\n\nLine with hard tab. {MD010}\n"
+}

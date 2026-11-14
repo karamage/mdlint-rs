@@ -1,0 +1,45 @@
+{
+ "errors": [
+  {
+   "lineNumber": 4,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 2; Actual: 4",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    6
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 4; Actual: 8",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 4,
+    "insertText": ""
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# bulleted_list_4_space_indent\n\n* Test X\n  * Test Y {MD007}\n    * Test Z {MD007}\n"
+}

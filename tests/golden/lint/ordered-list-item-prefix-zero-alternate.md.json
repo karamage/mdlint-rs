@@ -1,0 +1,125 @@
+{
+ "errors": [
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 0; Actual: 1; Style: 0/0/0",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "0"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 0; Actual: 1; Style: 0/0/0",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "0"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 0; Actual: 1; Style: 0/0/0",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "0"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 0; Actual: 1; Style: 0/0/0",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "0"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 18,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 0; Actual: 2; Style: 0/0/0",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "0"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 0; Actual: 3; Style: 0/0/0",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "0"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Ordered list examples\n\ntext\n\n0. Item\n0. Item\n0. Item\n\ntext\n\n0. Item {MD029}\n0. Item {MD029}\n0. Item {MD029}\n\ntext\n\n0. Item {MD029}\n0. Item {MD029}\n0. Item {MD029}\n\n<!-- markdownlint-configure-file {\n  \"ol-prefix\": {\n    \"style\": \"zero\"\n  }\n} -->\n"
+}

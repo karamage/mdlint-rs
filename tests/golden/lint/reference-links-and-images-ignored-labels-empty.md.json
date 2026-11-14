@@ -1,0 +1,85 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"full\"",
+   "errorContext": "[full][full]",
+   "errorRange": [
+    1,
+    12
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"collapsed\"",
+   "errorContext": "[collapsed][]",
+   "errorRange": [
+    1,
+    13
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"shortcut\"",
+   "errorContext": "[shortcut]",
+   "errorRange": [
+    1,
+    10
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"invalid\"",
+   "errorContext": "[invalid][invalid]",
+   "errorRange": [
+    1,
+    18
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"x\"",
+   "errorContext": "[x]",
+   "errorRange": [
+    3,
+    3
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Reference Links and Images (Ignored Labels Empty)\n\n[full][full] {MD052}\n\n[collapsed][] {MD052}\n\n[shortcut] {MD052}\n\n[invalid][invalid] {MD052}\n\n- [ ] Unchecked task list item\n- [x] Checked task list item {MD052}\n\n<!-- markdownlint-configure-file {\n  \"reference-links-images\": {\n    \"ignored_labels\": [],\n    \"shortcut_syntax\": true\n  }\n} -->\n"
+}

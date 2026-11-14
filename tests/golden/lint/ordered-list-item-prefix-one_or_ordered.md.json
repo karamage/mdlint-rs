@@ -1,0 +1,145 @@
+{
+ "errors": [
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 1; Actual: 2; Style: 1/1/1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "1"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 3; Actual: 1; Style: 1/2/3",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "3"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 34,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 1; Actual: 3; Style: 1/1/1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "1"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 1; Actual: 4; Style: 1/2/3",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "1"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 46,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 2; Actual: 5; Style: 1/2/3",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "2"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 61,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 3; Actual: 4; Style: 1/2/3",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1,
+    "insertText": "3"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 74,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 2; Actual: 3; Style: 1/2/3",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "2"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Ordered list examples\n\ntext\n\n1. Item\n\ntext\n\n1. Item {MD029}\n\ntext\n\n1. Item\n1. Item\n1. Item\n\ntext\n\n1. Item\n2. Item\n3. Item\n\ntext\n\n1. Item\n2. Item\n3. Item {MD029}\n4. Item\n\ntext\n\n1. Item\n1. Item\n1. Item {MD029}\n1. Item\n\ntext\n\n1. Item\n2. Item\n3. Item\n\ntext\n\n1. Item {MD029}\n2. Item {MD029}\n\ntext\n\n- Item\n  1. Item\n  1. Item\n  1. Item\n- Item\n  1. Item\n  2. Item\n  3. Item\n- Item\n  1. Item\n  2. Item\n  3. Item {MD029}\n- Item\n\ntext\n\n0. Item\n1. Item\n2. Item\n\ntext\n\n0. Item\n1. Item\n2. Item {MD029}\n"
+}

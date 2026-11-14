@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# table-issue-with-markdown-it-12\n\n| `CLIEngine`                                  | `ESLint`                           |\n| :------------------------------------------- | :--------------------------------- |\n| `executeOnFiles(patterns)`                   | `lintFiles(patterns)`              |\n\n<!-- markdownlint-disable-file MD013 -->\n"
+}

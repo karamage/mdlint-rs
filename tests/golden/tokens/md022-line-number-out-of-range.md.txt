@@ -1,0 +1,13 @@
+content 1:1-1:3
+  paragraph 1:1-1:3
+    data 1:1-1:3
+lineEnding 1:3-2:1
+htmlFlow 2:1-5:6
+  htmlFlowData 2:1-2:35
+  lineEnding 2:35-3:1
+  htmlFlowData 3:1-3:31
+  lineEnding 3:31-4:1
+  htmlFlowData 4:1-4:35
+  lineEnding 4:35-5:1
+  htmlFlowData 5:1-5:6
+lineEnding 5:6-6:1

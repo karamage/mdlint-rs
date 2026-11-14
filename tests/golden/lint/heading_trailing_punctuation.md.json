@@ -1,0 +1,233 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ' .'",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ' ,'",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ' ;'",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ' :'",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ' !'",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ' 。'",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ' ，'",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ' ；'",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ' ：'",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ' ！'",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ' !'",
+   "errorContext": null,
+   "errorRange": [
+    29,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ' !'",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading Trailing Punctuation\n\n## Heading {MD026}\n\n## Heading {MD026}\n\n## Heading {MD026}\n\n## Heading {MD026}\n\n## Heading {MD026}\n\n## Heading?\n\n## Heading/Full-Width {MD026}\n\n## Heading/Full-Width {MD026}\n\n## Heading/Full-Width {MD026}\n\n## Heading/Full-Width {MD026}\n\n## Heading/Full-Width {MD026}\n\n## Heading/Full-Width？\n\n<!-- markdownlint-disable heading-style -->\n\n## Heading {MD026} alternate ##\n\nHeading {MD026} alternate too\n-------------------------------\n"
+}

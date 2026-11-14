@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# texmath-content-in-lists\n\nText\n\n- Item\n  $$\n  e = mc^2\n  $$\n\nText\n\n- Item\n\n  $$\n  e = mc^2\n  $$\n\nText\n\n- Item\n\n  $$\n  e = mc^2\n  e = mc^2\n  $$\n\nText\n\n- Item\n\n  $$\n  $$\n\nText\n\n- Item\n\n- Item\n\n  $$\n  e = mc^2\n  $$\n\n- Item\n\nText\n\n- $$\n  e = mc^2\n  $$\n\nText\n\n- $e = mc^2$\n\nText\n\n- Item\n- $e = mc^2$\n\nText\n\n- Item\n- $e = mc^2$\n- Item\n\nText\n"
+}

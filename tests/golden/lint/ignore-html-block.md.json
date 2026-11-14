@@ -1,0 +1,21 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: style",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    7
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# ignore-html-block.md\n\n<style> {MD033}\n\n##Heading 1\n\n##  Heading 2\n\n##Heading 3##\n\n##  Heading 4  ##\n\n</style>\n"
+}

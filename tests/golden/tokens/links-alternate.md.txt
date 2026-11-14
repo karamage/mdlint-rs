@@ -1,0 +1,314 @@
+atxHeading 1:1-1:24
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:24
+    data 1:3-1:24
+lineEnding 1:24-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-3:39
+  paragraph 3:1-3:39
+    data 3:1-3:6
+    literalAutolink 3:6-3:26
+      literalAutolinkHttp 3:6-3:26
+    data 3:26-3:39
+lineEnding 3:39-4:1
+lineEndingBlank 4:1-5:1
+content 5:1-5:79
+  paragraph 5:1-5:79
+    data 5:1-5:6
+    autolink 5:6-5:36
+      autolinkMarker 5:6-5:7
+      autolinkProtocol 5:7-5:35
+      autolinkMarker 5:35-5:36
+    data 5:36-5:42
+    literalAutolink 5:42-5:66
+      literalAutolinkHttp 5:42-5:66
+    data 5:66-5:79
+lineEnding 5:79-6:1
+lineEndingBlank 6:1-7:1
+content 7:1-7:79
+  paragraph 7:1-7:79
+    data 7:1-7:6
+    literalAutolink 7:6-7:30
+      literalAutolinkHttp 7:6-7:30
+    data 7:30-7:36
+    autolink 7:36-7:66
+      autolinkMarker 7:36-7:37
+      autolinkProtocol 7:37-7:65
+      autolinkMarker 7:65-7:66
+    data 7:66-7:79
+lineEnding 7:79-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-9:81
+  paragraph 9:1-9:81
+    data 9:1-9:6
+    codeText 9:6-9:42
+      codeTextSequence 9:6-9:7
+      codeTextData 9:7-9:41
+      codeTextSequence 9:41-9:42
+    data 9:42-9:48
+    literalAutolink 9:48-9:68
+      literalAutolinkHttp 9:48-9:68
+    data 9:68-9:81
+lineEnding 9:81-10:1
+lineEndingBlank 10:1-11:1
+blockQuote 11:1-11:81
+  blockQuotePrefix 11:1-11:3
+    blockQuoteMarker 11:1-11:2
+    blockQuotePrefixWhitespace 11:2-11:3
+  content 11:3-11:81
+    paragraph 11:3-11:81
+      data 11:3-11:8
+      autolink 11:8-11:38
+        autolinkMarker 11:8-11:9
+        autolinkProtocol 11:9-11:37
+        autolinkMarker 11:37-11:38
+      data 11:38-11:44
+      literalAutolink 11:44-11:68
+        literalAutolinkHttp 11:44-11:68
+      data 11:68-11:81
+lineEnding 11:81-12:1
+lineEndingBlank 12:1-13:1
+content 13:1-16:58
+  paragraph 13:1-16:58
+    data 13:1-13:6
+    literalAutolink 13:6-13:29
+      literalAutolinkHttp 13:6-13:29
+    data 13:29-13:37
+    lineEnding 13:37-14:1
+    data 14:1-14:6
+    literalAutolink 14:6-14:34
+      literalAutolinkHttp 14:6-14:34
+    data 14:34-14:42
+    lineEnding 14:42-15:1
+    data 15:1-15:6
+    autolink 15:6-15:35
+      autolinkMarker 15:6-15:7
+      autolinkProtocol 15:7-15:34
+      autolinkMarker 15:34-15:35
+    lineEnding 15:35-16:1
+    data 16:1-16:6
+    literalAutolink 16:6-16:50
+      literalAutolinkHttp 16:6-16:50
+    data 16:50-16:58
+lineEnding 16:58-17:1
+lineEndingBlank 17:1-18:1
+codeFenced 18:1-20:4
+  codeFencedFence 18:1-18:8
+    codeFencedFenceSequence 18:1-18:4
+    codeFencedFenceInfo 18:4-18:8
+      data 18:4-18:8
+  lineEnding 18:8-19:1
+  codeFlowValue 19:1-19:46
+  lineEnding 19:46-20:1
+  codeFencedFence 20:1-20:4
+    codeFencedFenceSequence 20:1-20:4
+lineEnding 20:4-21:1
+lineEndingBlank 21:1-22:1
+codeIndented 22:1-22:51
+  linePrefix 22:1-22:5
+  codeFlowValue 22:5-22:51
+lineEnding 22:51-23:1
+lineEndingBlank 23:1-24:1
+content 24:1-24:123
+  paragraph 24:1-24:123
+    data 24:1-24:6
+    autolink 24:6-24:32
+      autolinkMarker 24:6-24:7
+      autolinkProtocol 24:7-24:31
+      autolinkMarker 24:31-24:32
+    data 24:32-24:43
+    literalAutolink 24:43-24:67
+      literalAutolinkHttp 24:43-24:67
+    data 24:67-24:84
+    autolink 24:84-24:110
+      autolinkMarker 24:84-24:85
+      autolinkProtocol 24:85-24:109
+      autolinkMarker 24:109-24:110
+    data 24:110-24:123
+lineEnding 24:123-25:1
+lineEndingBlank 25:1-26:1
+content 26:1-26:123
+  paragraph 26:1-26:123
+    data 26:1-26:6
+    autolink 26:6-26:32
+      autolinkMarker 26:6-26:7
+      autolinkProtocol 26:7-26:31
+      autolinkMarker 26:31-26:32
+    data 26:32-26:38
+    characterEscape 26:38-26:40
+      escapeMarker 26:38-26:39
+      characterEscapeValue 26:39-26:40
+    data 26:40-26:46
+    literalAutolink 26:46-26:70
+      literalAutolinkHttp 26:46-26:70
+    data 26:70-26:76
+    characterEscape 26:76-26:78
+      escapeMarker 26:76-26:77
+      characterEscapeValue 26:77-26:78
+    data 26:78-26:84
+    autolink 26:84-26:110
+      autolinkMarker 26:84-26:85
+      autolinkProtocol 26:85-26:109
+      autolinkMarker 26:109-26:110
+    data 26:110-26:123
+lineEnding 26:123-27:1
+lineEndingBlank 27:1-28:1
+content 28:1-28:123
+  paragraph 28:1-28:123
+    data 28:1-28:6
+    literalAutolink 28:6-28:31
+      literalAutolinkHttp 28:6-28:31
+    data 28:31-28:42
+    literalAutolink 28:42-28:68
+      literalAutolinkHttp 28:42-28:68
+    data 28:68-28:85
+    literalAutolink 28:85-28:110
+      literalAutolinkHttp 28:85-28:110
+    data 28:110-28:123
+lineEnding 28:123-29:1
+lineEndingBlank 29:1-30:1
+content 30:1-30:58
+  paragraph 30:1-30:58
+    data 30:1-30:24
+    data 30:24-30:25
+    data 30:25-30:58
+lineEnding 30:58-31:1
+lineEndingBlank 31:1-32:1
+content 32:1-32:49
+  paragraph 32:1-32:49
+    data 32:1-32:6
+    link 32:6-32:35
+      label 32:6-32:13
+        labelMarker 32:6-32:7
+        labelText 32:7-32:12
+          data 32:7-32:12
+        labelMarker 32:12-32:13
+      resource 32:13-32:35
+        resourceMarker 32:13-32:14
+        resourceDestination 32:14-32:34
+          resourceDestinationRaw 32:14-32:34
+            resourceDestinationString 32:14-32:34
+              data 32:14-32:34
+        resourceMarker 32:34-32:35
+    data 32:35-32:49
+lineEnding 32:49-33:1
+lineEndingBlank 33:1-34:1
+content 34:1-34:49
+  paragraph 34:1-34:49
+    data 34:1-34:6
+    link 34:6-34:35
+      label 34:6-34:13
+        labelMarker 34:6-34:7
+        labelText 34:7-34:12
+          data 34:7-34:12
+        labelMarker 34:12-34:13
+      resource 34:13-34:35
+        resourceMarker 34:13-34:14
+        resourceDestination 34:14-34:34
+          resourceDestinationRaw 34:14-34:34
+            resourceDestinationString 34:14-34:34
+              data 34:14-34:34
+        resourceMarker 34:34-34:35
+    data 34:35-34:49
+lineEnding 34:49-35:1
+lineEndingBlank 35:1-36:1
+content 36:1-36:50
+  paragraph 36:1-36:50
+    data 36:1-36:6
+    link 36:6-36:36
+      label 36:6-36:14
+        labelMarker 36:6-36:7
+        labelText 36:7-36:13
+          data 36:7-36:13
+        labelMarker 36:13-36:14
+      resource 36:14-36:36
+        resourceMarker 36:14-36:15
+        resourceDestination 36:15-36:35
+          resourceDestinationRaw 36:15-36:35
+            resourceDestinationString 36:15-36:35
+              data 36:15-36:35
+        resourceMarker 36:35-36:36
+    data 36:36-36:50
+lineEnding 36:50-37:1
+lineEndingBlank 37:1-38:1
+content 38:1-38:38
+  paragraph 38:1-38:38
+    data 38:1-38:6
+    link 38:6-38:24
+      label 38:6-38:13
+        labelMarker 38:6-38:7
+        labelText 38:7-38:12
+          data 38:7-38:12
+        labelMarker 38:12-38:13
+      reference 38:13-38:24
+        referenceMarker 38:13-38:14
+        referenceString 38:14-38:23
+          data 38:14-38:23
+        referenceMarker 38:23-38:24
+    data 38:24-38:38
+lineEnding 38:38-39:1
+lineEndingBlank 39:1-40:1
+content 40:1-40:38
+  paragraph 40:1-40:38
+    data 40:1-40:6
+    link 40:6-40:24
+      label 40:6-40:13
+        labelMarker 40:6-40:7
+        labelText 40:7-40:12
+          data 40:7-40:12
+        labelMarker 40:12-40:13
+      reference 40:13-40:24
+        referenceMarker 40:13-40:14
+        referenceString 40:14-40:23
+          data 40:14-40:23
+        referenceMarker 40:23-40:24
+    data 40:24-40:38
+lineEnding 40:38-41:1
+lineEndingBlank 41:1-42:1
+content 42:1-42:39
+  paragraph 42:1-42:39
+    data 42:1-42:6
+    link 42:6-42:25
+      label 42:6-42:14
+        labelMarker 42:6-42:7
+        labelText 42:7-42:13
+          data 42:7-42:13
+        labelMarker 42:13-42:14
+      reference 42:14-42:25
+        referenceMarker 42:14-42:15
+        referenceString 42:15-42:24
+          data 42:15-42:24
+        referenceMarker 42:24-42:25
+    data 42:25-42:39
+lineEnding 42:39-43:1
+lineEndingBlank 43:1-44:1
+content 44:1-44:34
+  definition 44:1-44:34
+    definitionLabel 44:1-44:12
+      definitionLabelMarker 44:1-44:2
+      definitionLabelString 44:2-44:11
+        data 44:2-44:11
+      definitionLabelMarker 44:11-44:12
+    definitionMarker 44:12-44:13
+    lineSuffix 44:13-44:14
+    definitionDestination 44:14-44:34
+      definitionDestinationRaw 44:14-44:34
+        definitionDestinationString 44:14-44:34
+          data 44:14-44:34
+lineEnding 44:34-45:1
+lineEndingBlank 45:1-46:1
+htmlFlow 46:1-50:6
+  htmlFlowData 46:1-46:35
+  lineEnding 46:35-47:1
+  htmlFlowData 47:1-47:24
+  lineEnding 47:24-48:1
+  htmlFlowData 48:1-48:29
+  lineEnding 48:29-49:1
+  htmlFlowData 49:1-49:33
+  lineEnding 49:33-50:1
+  htmlFlowData 50:1-50:6
+lineEnding 50:6-51:1
+undefinedReferenceShortcut 30:24-30:50
+  undefinedReference 30:24-30:50
+    data 30:25-30:49

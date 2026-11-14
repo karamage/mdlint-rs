@@ -1,0 +1,110 @@
+{
+ "errors": [
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD012",
+    "no-multiple-blanks"
+   ],
+   "ruleDescription": "Multiple consecutive blank lines",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD012",
+    "no-multiple-blanks"
+   ],
+   "ruleDescription": "Multiple consecutive blank lines",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD012",
+    "no-multiple-blanks"
+   ],
+   "ruleDescription": "Multiple consecutive blank lines",
+   "errorDetail": "Expected: 1; Actual: 3",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD012",
+    "no-multiple-blanks"
+   ],
+   "ruleDescription": "Multiple consecutive blank lines",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD012",
+    "no-multiple-blanks"
+   ],
+   "ruleDescription": "Multiple consecutive blank lines",
+   "errorDetail": "Expected: 1; Actual: 3",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD012",
+    "no-multiple-blanks"
+   ],
+   "ruleDescription": "Multiple consecutive blank lines",
+   "errorDetail": "Expected: 1; Actual: 4",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD012",
+    "no-multiple-blanks"
+   ],
+   "ruleDescription": "Multiple consecutive blank lines",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading\n\nText\n\nText\n\nText {MD012:7}\n\nText {MD012:10} {MD012:11}\n\nText {MD012:14} {MD012:15} {MD012:16}\n\nText\n\nText {MD012:21}\n\nText\n"
+}

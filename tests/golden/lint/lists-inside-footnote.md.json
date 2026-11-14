@@ -1,0 +1,77 @@
+{
+ "errors": [
+  {
+   "lineNumber": 18,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 4; Actual: 5",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    7
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 6; Actual: 7",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 18,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 4; Actual: 5",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    7
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 6; Actual: 7",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    9
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Lists Inside Footnote\n\nText.[^ref]\n\n[^ref]: Note and list:\n\n    * Item\n    * Item\n      * Item\n\n    1. Item\n    1. Item\n       1. Item\n\n    Text\n\n    * Item\n    * Item {MD005} {MD007}\n    * Item\n      * Item\n      * Item {MD005} {MD007}\n      * Item\n"
+}

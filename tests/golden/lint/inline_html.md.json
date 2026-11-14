@@ -1,0 +1,242 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: h1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: p",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 79,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: element",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 88,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 90,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 94,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: a",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    30
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 96,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: a",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    46
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 98,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: a",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    51
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 122,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: element",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 124,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: link-with",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    11
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 128,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: reference",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    11
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 130,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: reference",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    11
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 112,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`code <element `",
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: indented; Actual: fenced",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 114,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: indented; Actual: fenced",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Regular heading\n\n<h1>Inline HTML Heading {MD033}</h1>\n\n<p>More inline HTML {MD033}\nbut this time on multiple lines\n</p>\n\n    <h1>This shouldn't trigger as it's inside a code block</h1>\n\n```text\n<p>Neither should this as it's also in a code block {MD046:11}</p>\n```\n\n## Elements in code spans\n\nText `<code>` text \\` text\nText \\` text `<code>` text\nText \\` text \\` text `<code>` text\nText \\` text `<code>` text `<code>` text\nText \\` text `<code>` text \\` text `<code>` text\nText \\`\\` text `<code>` text\nText `<code>` text \\` text `<code>` text\n\n## Elements in multiple line code spans\n\nText `code\n<element/>`\n\n`code\n<element/>`\n\n`code\n<element/>` text\n\nText `code\ncode\n<element/>\n<element/>`\n\n``code ``` ```` `\n<code>code\n</code>``\n\nText `code\n</element>\ncode` text\n\nText `code code\ncode <element>` text\n\nText `code <element>\ncode code` text\n\nText `code code\ncode <element> code\ncode code` text\n\nText ````code code\ncode <element> code\ncode code```` text\n\nText `code code\ncode <element>` text\ntext `code code\ncode code` text\n\nText `code code\ncode code` text\ntext `code code\ncode <element>` text\n\nText `code code\ncode <element>` text\ntext `code code\ncode <element>` text\n\nText `code code\ncode` text <element> text `code {MD033}\ncode code` text\n\n## Slash in element name\n\nText **\\<base directory>\\another\\directory\\\\<slash/directory>** text\n\n## Self-closing elements\n\n<hr> {MD033}\n\n<hr/> {MD033}\n\n## Links\n\n<a href=\"https://example.com\">Google</a> {MD033}\n\n<a href=\"https://example.com\" target=\"_blank\">Google</a> {MD033}\n\n<a href=\"https://example.com:9999\" target=\"_blank\">Google</a> {MD033}\n\n## Unterminated code span followed by element in code span\n\nText text `text text\n\nText `<element>` text\n\nText\ntext `text\ntext\n\nText `code <element> code` text\n\nText `code <element` `attribute=\"value\"/> code` text {MD038}\n\n```lang\ncode {MD046:114}\n\n<element>\n```\n\nText `code <element> code` text\n\nText <element> text {MD033}\n\nA [<link-with>][a-reference] is problematic. {MD033}\n\nA [link with][a-<reference>] is okay.\n\nA link with [a-<reference>][] is problematic. {MD033}\n\nA link with [a-<reference>] is problematic. {MD033}\n\n[a-reference]: https://example.com/\n[a-<reference>]: https://example.com/\n"
+}

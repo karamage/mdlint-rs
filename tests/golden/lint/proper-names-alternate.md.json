@@ -1,0 +1,325 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: markdownlint; Actual: Markdownlint",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    12
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 12,
+    "insertText": "markdownlint"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: Node.js; Actual: node.JS",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    7
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 7,
+    "insertText": "Node.js"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: .NET; Actual: .net",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 4,
+    "insertText": ".NET"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: .NET; Actual: .net",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "deleteCount": 4,
+    "insertText": ".NET"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: markdownlint; Actual: Markdownlint",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    12
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 12,
+    "insertText": "markdownlint"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: Node.js; Actual: node.JS",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    7
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 7,
+    "insertText": "Node.js"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: .NET; Actual: .net",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 4,
+    "insertText": ".NET"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: .NET; Actual: .net",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 4,
+    "insertText": ".NET"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: markdownlint; Actual: Markdownlint",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    12
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 12,
+    "insertText": "markdownlint"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: Node.js; Actual: node.JS",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    7
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 7,
+    "insertText": "Node.js"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: .NET; Actual: .net",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 4,
+    "insertText": ".NET"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: .NET; Actual: .net",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 4,
+    "insertText": ".NET"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: markdownlint; Actual: Markdownlint",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    12
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 12,
+    "insertText": "markdownlint"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: Node.js; Actual: node.JS",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    7
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 7,
+    "insertText": "Node.js"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: .NET; Actual: .net",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 4,
+    "insertText": ".NET"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: .NET; Actual: .net",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 4,
+    "insertText": ".NET"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Detailed Results Proper Names\n\nText markdownlint text. {MD044}\n\nText Node.js text. {MD044}\n\nText .NET text. {MD044}\n\nText example.NET text. {MD044}\n\nText \"markdownlint\" text. {MD044}\n\nText \"Node.js\" text. {MD044}\n\nText \".NET\" text. {MD044}\n\nText \"example.NET\" text. {MD044}\n\nText **markdownlint** text. {MD044}\n\nText **Node.js** text. {MD044}\n\nText **.NET** text. {MD044}\n\nText **example.NET** text. {MD044}\n\nmarkdownlint {MD044}\n\nNode.js {MD044}\n\n.NET {MD044}\n\nexample.NET {MD044}\n\n<!-- markdownlint-configure-file {\n  \"proper-names\": {\n    \"names\": [\n      \"markdownlint\",\n      \"Node.js\",\n      \".NET\"\n    ]\n  }\n} -->\n"
+}

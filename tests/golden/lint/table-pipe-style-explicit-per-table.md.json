@@ -1,0 +1,69 @@
+{
+ "errors": [
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: leading_only; Missing trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: no_leading_or_trailing; Actual: trailing_only; Unexpected trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 22,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_only; Actual: no_leading_or_trailing; Missing leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: trailing_only; Actual: no_leading_or_trailing; Missing trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Table Pipe Style Per Table\n\n## Style: both {MD055:+5}\n\n| Table | Heading |\n| ----- | ------- |\n| Cell  | Cell    |\n| Cell  | Cell\n\n## Style: none {MD055:+5}\n\nTable | Heading\n----- | -------\nCell  | Cell\nCell  | Cell |\n\n## Style: leading {MD055:+5}\n\n| Table | Heading\n| ----- | -------\n| Cell  | Cell\n  Cell  | Cell\n\n## Style: trailing {MD055:+5}\n\nTable | Heading |\n----- | ------- |\nCell  | Cell    |\nCell  | Cell\n\n<!-- markdownlint-configure-file {\n  \"table-pipe-style\": {\n    \"style\": \"per_table\"\n  }\n} -->\n"
+}

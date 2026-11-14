@@ -1,0 +1,85 @@
+{
+ "errors": [
+  {
+   "lineNumber": 4,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: asterisk; Actual: plus",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: asterisk; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: asterisk; Actual: plus",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: asterisk; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# inconsistent_bullet_styles_asterisk\n\n* Item\n  * Item {MD004}\n  * Item {MD004}\n  * Item\n\n> * Item\n>   * Item {MD004}\n>   * Item {MD004}\n>   * Item\n"
+}

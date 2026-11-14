@@ -1,0 +1,119 @@
+{
+ "errors": [
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`{MD038} `",
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 22,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`{MD038} `",
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`{MD038} `",
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 40,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`{MD038} `",
+   "errorRange": [
+    19,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 46,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`{MD038} `",
+   "errorRange": [
+    19,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 52,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`{MD038} `",
+   "errorRange": [
+    19,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# HTML Comment in Markdown Table\n\n```xml\n<!-- comment -->\n```\n\n| Table |\n|-------|\n| <!--  |\n| cell  |\n| -->   |\n\n| Table      |\n|------------|\n| <!--       |\n| `{MD038}` |\n| -->        |\n\n| Table          |\n|----------------|\n| <!--\n  `{MD038}` --> |\n| cell           |\n\n| Table          |\n|----------------|\n| <!--           \\\n  `{MD038}` --> |\n| cell           |\n\n| Table | Table |\n|-------|-------|\n| cell  | <!--  |\n| cell  | cell  |\n| cell  | -->   |\n\n| Table | Table      |\n|-------|------------|\n| cell  | <!--       |\n| cell  | `{MD038}` |\n| cell  | -->        |\n\n| Table | Table          |\n|-------|----------------|\n| cell  | <!--\n| cell  | `{MD038}` --> |\n| cell  | cell           |\n\n| Table | Table          |\n|-------|----------------|\n| cell  | <!--           \\\n| cell  | `{MD038}` --> |\n| cell  | cell           |\n\n<!-- markdownlint-configure-file {\n  \"table-column-style\": false,\n  \"table-pipe-style\": false\n} -->\n"
+}

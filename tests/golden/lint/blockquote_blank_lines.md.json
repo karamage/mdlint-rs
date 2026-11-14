@@ -1,0 +1,104 @@
+{
+ "errors": [
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD012",
+    "no-multiple-blanks"
+   ],
+   "ruleDescription": "Multiple consecutive blank lines",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD028",
+    "no-blanks-blockquote"
+   ],
+   "ruleDescription": "Blank line inside blockquote",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD028",
+    "no-blanks-blockquote"
+   ],
+   "ruleDescription": "Blank line inside blockquote",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD028",
+    "no-blanks-blockquote"
+   ],
+   "ruleDescription": "Blank line inside blockquote",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD028",
+    "no-blanks-blockquote"
+   ],
+   "ruleDescription": "Blank line inside blockquote",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD028",
+    "no-blanks-blockquote"
+   ],
+   "ruleDescription": "Blank line inside blockquote",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# blockquote_blank_lines\n\nSome text\n\n> a quote\n> same quote\n\n> blank line above me\n\n> two blank lines above me\n\n> space above me\n\n* List with embedded blockquote\n\n  > Test\n  > Test\n\n  > Test\n\n* Item 2\n\n  > Test. The blank line below should _not_ trigger MD028 as one blockquote is\n  > inside the list, and the other is outside it.\n\n> Test\n\nExpected errors:\n\n{MD028:7} {MD028:9} {MD028:10} {MD028:12} {MD028:19}\n{MD009:12} (trailing space is intentional)\n{MD012:10} (multiple blank lines are intentional)\n"
+}

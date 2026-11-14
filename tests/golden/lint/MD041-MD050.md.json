@@ -1,0 +1,777 @@
+{
+ "errors": [
+  {
+   "lineNumber": 1,
+   "ruleNames": [
+    "MD041",
+    "first-line-heading",
+    "first-line-h1"
+   ],
+   "ruleDescription": "First line in a file should be a top-level heading",
+   "errorDetail": null,
+   "errorContext": "Not a heading {MD041}",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[empty]()",
+   "errorRange": [
+    4,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[empty](#)",
+   "errorRange": [
+    4,
+    10
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[empty](<>)",
+   "errorRange": [
+    4,
+    11
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[empty one]()",
+   "errorRange": [
+    25,
+    13
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 64,
+   "ruleNames": [
+    "MD043",
+    "required-headings"
+   ],
+   "ruleDescription": "Required heading structure",
+   "errorDetail": "Expected: # Heading; Actual: [End of file]",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: markdownlint; Actual: MARKDOWNLINT",
+   "errorContext": null,
+   "errorRange": [
+    29,
+    12
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 12,
+    "insertText": "markdownlint"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: markdownlint; Actual: Markdownlint",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    12
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 12,
+    "insertText": "markdownlint"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: markdownlint; Actual: MarkDownLint",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    12
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 12,
+    "insertText": "markdownlint"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD045",
+    "no-alt-text"
+   ],
+   "ruleDescription": "Images should have alternate text (alt text)",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    33,
+    14
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: fenced; Actual: indented",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 64,
+   "ruleNames": [
+    "MD047",
+    "single-trailing-newline"
+   ],
+   "ruleDescription": "Files should end with a single newline character",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    41,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 42,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD048",
+    "code-fence-style"
+   ],
+   "ruleDescription": "Code fence style",
+   "errorDetail": "Expected: backtick; Actual: tilde",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    26,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    49,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 49,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    56,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 56,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 36,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 37,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    28,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 28,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    40,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 40,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    47,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 47,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    54,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 54,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    56,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 56,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    68,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 68,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    36,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 36,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    62,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 62,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    70,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 70,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 42,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    43,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 43,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    51,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 51,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    59,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 59,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    62,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 62,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    75,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 75,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "Not a heading {MD041}\n\nAn [empty]() link {MD042}\n\nAn [empty](#) link with fragment {MD042}\n\nAn [empty](<>) link with angle brackets {MD042}\n\nThis is a test file for the markdownlint package. {MD044}\n\nThis is a paragraph\nabout markdownlint {MD044}\nthat capitalizes the\nname wrong twice:\nmarkdownlint. {MD044}\n\nA [normal](link) and an [empty one]() and a [fragment](#one). {MD042}\n\nAn image without alternate text ![](image.jpg) {MD045}\n\n```text\nFenced code\n```\n\n    Indented code {MD046}\n\n~~~text\nFenced code {MD048:27}\n~~~\n\nMixed *emphasis* on *this* line *with* multiple *issues* {MD049}\n\nMixed __strong emphasis__ on __this__ line __with__ multiple __issues__ {MD050}\n\nInconsistent\nemphasis *text {MD049}\nspanning* many {MD049}\nlines\n\nInconsistent\nstrong __emphasis {MD050}\nspanning__ many {MD050}\nlines\n\nInconsistent *double* text *interleaved* text *double* *interleaved* emphasis. {MD049}\n\nInconsistent __double__ text __interleaved__ text __double__ __interleaved__ strong emphasis. {MD050}\n\n<!-- markdownlint-configure-file {\n  \"line-length\": false,\n  \"required-headings\": {\n    \"headings\": [\n      \"# Heading\"\n    ]\n  },\n  \"proper-names\": {\n    \"names\": [\n      \"markdownlint\"\n    ]\n  },\n  \"link-fragments\": false\n} -->\n\nMissing newline character {MD043} {MD047}\n"
+}

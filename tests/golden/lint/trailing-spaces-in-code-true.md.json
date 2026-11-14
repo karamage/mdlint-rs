@@ -1,0 +1,176 @@
+{
+ "errors": [
+  {
+   "lineNumber": 4,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 3",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 4",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 3",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 4",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 3",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 4",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Trailing Spaces in Code - True\n\nconst a = 10;\nconst b = 10;\nconst c = 10;  \nconst d = 10;\nconst e = 10;\n\n{MD009:-5} {MD009:-3} {MD009:-2}\n\n    const a = 10;\n    const b = 10;\n    const c = 10;  \n    const d = 10;\n    const e = 10;\n\n{MD009:-5} {MD009:-3} {MD009:-2}\n\n```js\nconst a = 10;\nconst b = 10;\nconst c = 10;  \nconst d = 10;\nconst e = 10;\n```\n\n{MD009:-6} {MD009:-4} {MD009:-3}\n\n<!-- markdownlint-configure-file {\n  \"code-block-style\": false,\n  \"no-trailing-spaces\": {\n    \"code_blocks\": true\n  }\n} -->\n"
+}

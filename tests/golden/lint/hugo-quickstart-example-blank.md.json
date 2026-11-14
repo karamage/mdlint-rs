@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "+++\ndate = \"2016-02-14T16:11:58+05:30\"\ndraft = true\ntitle = \"Good to Great Book Review\"\n\n+++\n\n# Heading 1\n\n<!-- markdownlint-configure-file {\n  \"single-title\": {\n    \"front_matter_title\": \"\"\n  }\n} -->\n"
+}

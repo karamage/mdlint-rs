@@ -1,0 +1,206 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD001",
+    "heading-increment"
+   ],
+   "ruleDescription": "Heading levels should only increment by one level at a time",
+   "errorDetail": "Expected: h3; Actual: h4",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD003",
+    "heading-style"
+   ],
+   "ruleDescription": "Heading style",
+   "errorDetail": "Expected: atx; Actual: atx_closed",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: asterisk; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 0; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 1; Actual: 0",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 0,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: (3); Actual: (4)",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 0; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 0; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 0; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 5",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "## One\n\n#### Two {MD001}\n\n### Three {MD003} ###\n\n* Alpha\n* Bravo {MD005} {MD007}\n\n* Charlie {MD004}\n\n* Delta {MD007}\n* Echo {MD007}\n\nText {MD009}\n\nText text {MD010}\n\n 1. One\n 2. Two\n 3. Three\n 4. Four\n 5. Five {MD005}\n 6. Six\n 7. Seven\n 8. Eight\n 9. Nine\n10. Ten\n11. Eleven {MD005}\n12. Twelve\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+}

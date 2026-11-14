@@ -1,0 +1,31 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD048",
+    "code-fence-style"
+   ],
+   "ruleDescription": "Code fence style",
+   "errorDetail": "Expected: tilde; Actual: backtick",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD048",
+    "code-fence-style"
+   ],
+   "ruleDescription": "Code fence style",
+   "errorDetail": "Expected: tilde; Actual: backtick",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# code_fence_style_tilde\n\n```text\nThis is {MD048:3} a code block\n```\n\n~~~text\nThis is a code block\n~~~\n\n```text\n~~~\nThis is not fine {MD048:11}\n~~~\n```\n\n~~~text\n```\nThis is\n```\n~~~\n\n<!-- markdownlint-configure-file {\n  \"code-fence-style\": {\n    \"style\": \"tilde\"\n  }\n} -->\n"
+}

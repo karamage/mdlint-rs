@@ -1,0 +1,69 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 92",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    12
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 30; Actual: 38",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 30; Actual: 36",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    6
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 30; Actual: 53",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    23
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Long Lines, Short Headings\n\nText text text text text text text text text text text text text text text text text {MD013}\n\n## Short heading text text text\n\nText\n\n## Long heading text text text {MD013}\n\nText\n\n## Long heading text text {MD013} ##\n\nText\n\nLong heading of text text text text text text {MD013}\n-----------------------------------------------------\n\nText\n\n<!-- markdownlint-configure-file {\n  \"heading-style\": false,\n  \"line-length\": {\n    \"heading_line_length\": 30\n  }\n} -->\n"
+}

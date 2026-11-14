@@ -1,0 +1,81 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`{MD038} `",
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`{MD038} `",
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`{MD038} `",
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`{MD038} `",
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# HTML Comment in Code and Table\n\n`{MD038}`\n\n<!-- `ignored ` -->\n\n```text\n<!-- `ignored ` -->\n```\n\n    <!-- `ignored ` -->\n\n| Table      |\n|------------|\n| `{MD038}` |\n\n* item\n\n  `{MD038}`\n\n* item\n\n  <!-- `ignored ` -->\n\n* item\n\n  ```text\n  <!-- `ignored ` -->\n  ```\n\n* item\n\n      <!-- `ignored ` -->\n\n* item\n\n  | Table      |\n  |------------|\n  | `{MD038}` |\n\n<!-- markdownlint-configure-file {\n  \"code-block-style\": false\n} -->\n"
+}

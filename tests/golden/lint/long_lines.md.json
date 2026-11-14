@@ -1,0 +1,418 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 97",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    17
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 110",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    30
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 117",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    37
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 107",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    27
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 112",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    32
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 104",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    24
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 109",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    29
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 64,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 96",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    16
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 68,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 96",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    16
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 69,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 96",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    16
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 72,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 105",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    25
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 74,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 105",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    25
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 80,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 113",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    33
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 82,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 116",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    36
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: indented; Actual: fenced",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    114,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 114,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    129,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 129,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    127,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 127,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2,
+    "insertText": "**"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    110,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 110,
+    "deleteCount": 2,
+    "insertText": "**"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"notlabel\"",
+   "errorContext": "[Link to broken label][notlabel]",
+   "errorRange": [
+    1,
+    32
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Long Lines\n\nThis is a very very very very very very very very very very very very very very long line {MD013}\n\nThis line however, while very long, doesn't have whitespace after the 80th columnwhichallowsforURLsandotherlongthings.\n\n[This long line is comprised entirely of a link](https://example.com \"This is the long link's title\")\n\n> [This long line is comprised entirely of a link](https://example.com \"This is the long link's title\")\n\n    [This long line is comprised entirely of a link](https://example.com \"But is inside a code block\") {MD013}\n\n```markdown\n[This long line is comprised entirely of a link](https://example.com \"But is inside a code block\") {MD013} {MD046:13}\n```\n\nThis [long line is comprised mostly of a link](https://example.com \"This is the long link's title\") {MD013}\n\n[This long line is comprised mostly of a link](https://example.com \"This is the long link's title\") text {MD013}\n\nThis long line includes a simple [reference][label] link and is long enough to violate the rule. {MD013}\n\n[This long line is comprised entirely of a reference link and is long enough to violate the rule][label]\n\n[label]: https://example.org \"Title for a link reference that is itself long enough to violate the rule\"\n\n[Link to broken label][notlabel] {MD052}\n\n[notlabel\\]: notlink \"Invalid syntax for a link label because the right bracket is backslash-escaped {MD013}\"\n\n[](https://example.com \"This long line is comprised entirely of a link with empty text and a non-empty title\")\n\n*[This long line is comprised of an emphasized link](https://example.com \"This is the long link's title\")*\n\n*[This long line is comprised of an emphasized link {MD049}](https://example.com \"This is the long link's title\")*\n\n**[This long line is comprised of a bolded link](https://example.com \"This is the long link's title\")**\n\n**[This long line is comprised of a bolded link {MD050}](https://example.com \"This is the long link's title\")**\n\n***[This long line is comprised of an emphasized and bolded link {MD049}](https://example.com \"This is the long link's title\")***\n\n***[This long line is comprised of an emphasized and bolded link {MD049}](https://example.com \"This is the long link's title\")***\n\n*[](https://example.com \"This long line is comprised of an emphasized link with empty text and a non-empty title\")*\n\n**[](https://example.com \"This long line is comprised of a bolded link with empty text and a non-empty title\")**\n\n![Alternate text for long line image example](https://example.com \"Title text for long line image example\")\n\n*![Alternate text for long line image example](https://example.com \"Title text for long line image example\")*\n\n**![Alternate text for long line image example](https://example.com \"Title text for long line image example\")**\n\n![Reference style for long line image which is itself an example of a long line with content][image]\n\n*![Reference style for long line image which is itself an example of a long line with content][image]*\n\n**![Reference style for long line image which is itself an example of a long line with content][image]**\n\n[image]: https://example.com \"Title text for long line image example using reference style for image details\"\n\n<!--\nLong lines inside HTML comments should also produce a violation of the line-length rule. {MD013}\n-->\n\n<!--\nLong lines inside HTML comments should also produce a violation of the line-length rule. {MD013}\nLong lines inside HTML comments should also produce a violation of the line-length rule. {MD013}\n-->\n\n<!-- Long lines inside HTML comments should also produce a violation of the line-length rule. {MD013} -->\n\nLong lines inside HTML comments should also <!-- produce a violation of the line-length rule. {MD013} -->\n\n<https://example.com/long-line-comprised-entirely-of-an-autolink-long-line-comprised-entirely-of-an-autolink>\n\nhttps://example.com/long-line-comprised-entirely-of-a-bare-link-long-line-comprised-entirely-of-a-bare-link\n\nLong <https://example.com/line-comprised-mostly-of-an-autolink-long-line-comprised-mostly-of-an-autolink> {MD013}\n\nLong https://example.com/long-line-comprised-mostly-of-a-bare-link-long-line-comprised-mostly-of-a-bare-link {MD013}\n\n<!-- markdownlint-configure-file {\n  \"no-bare-urls\": false\n} -->\n"
+}

@@ -1,0 +1,24 @@
+{
+ "errors": [
+  {
+   "lineNumber": 49,
+   "ruleNames": [
+    "MD047",
+    "single-trailing-newline"
+   ],
+   "ruleDescription": "Files should end with a single newline character",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Lists Incomplete\n\nText\n\n- Item\n-\n\nText\n\n-\n- Item\n\nText\n\n- Item\n-\n- Item\n\nText\n\n- Item\n-\n-\n\nText\n\n1. Item\n1.\n\nText\n\n1.\n1. Item\n\nText\n\n1. Item\n1.\n1. Item\n\nText\n\n1. Item\n1.\n1.\n\nText\n\n{MD047}\n"
+}

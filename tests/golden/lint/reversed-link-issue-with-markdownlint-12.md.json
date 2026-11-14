@@ -1,0 +1,41 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(?<1>\\[^\"'\\]*)[\"']",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    18
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 18,
+    "insertText": "[?<1>\\[^\"'\\]*](\"')"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 2; Actual: 3; Too many cells, extra data will be missing",
+   "errorContext": null,
+   "errorRange": [
+    42,
+    16
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# reversed-link-issue-with-markdownlint-12\n\n|Pattern|Description|\n|-------------|-----------------|\n|`(?:\\[\"'\\][?<1>\\[^\"'\\]*](\"')|(?<1>\\S+))`|{MD011}{MD056}|\n\n|Pattern|Description|\n|-------------|-----------------|\n|`(?:\\[\"'\\](?<1>\\[^\"'\\]*)[\"']\\|(?<1>\\S+))`|...|\n"
+}

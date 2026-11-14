@@ -1,0 +1,38 @@
+{
+ "errors": [
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 10",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: fenced; Actual: indented",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading\n\n```js\nif (true) {\n    console.log(\"true\");\n    if (false) {\n        console.log(\"false\");\n    }\n}\n```\n\n```js\nif (true) {\n\tconsole.log(\"true\");\n\tif (false) {\n\t\tconsole.log(\"false\");\n\t}\n}\n```\n\n    if (true) {                   // {MD046}\n        console.log(\"true\");\n        if (false) {\n            console.log(\"false\");\n        }\n    }\n\n\tif (true) {\n\t\tconsole.log(\"true\");\n\t\tif (false) {\n\t\t\tconsole.log(\"false\");\n\t\t}\n\t}\n\nLine with hard tab. {MD010}\n\n<!-- markdownlint-configure-file {\n  \"no-hard-tabs\": {\n    \"code_blocks\": false\n  }\n} -->\n"
+}

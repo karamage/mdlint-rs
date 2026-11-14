@@ -1,0 +1,4983 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 24,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    33,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 32,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 24,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    33,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 32,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 24,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    33,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 24,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    33,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 24,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    33,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 24,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    33,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 32,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    32,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 31,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 24,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    33,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 5
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    24,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    24,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 25,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    33,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    32,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 28,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 34,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 5
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 34,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 34,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 34,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 42,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 42,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 42,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 42,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 42,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 42,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    27,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 44,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 44,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 44,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 44,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 44,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 31,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 44,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    37,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 36,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 49,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 49,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 49,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 49,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 49,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 49,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 50,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 50,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 50,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 50,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 50,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 50,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 51,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 51,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 51,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 51,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 51,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 51,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    27,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 52,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 52,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 52,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 52,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 52,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 31,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 52,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    37,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 36,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 53,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 53,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 53,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 53,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 53,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 53,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    32,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 31,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 58,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 58,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 7
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 58,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 58,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 5
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 58,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 58,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    32,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 25,
+    "deleteCount": 7
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 59,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 59,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 59,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 59,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 59,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 24,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 59,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 60,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 60,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 60,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 60,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 60,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 60,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    29,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 61,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 61,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 61,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 61,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 61,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 8
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 61,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 67,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 67,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 67,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 67,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 68,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 68,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 68,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 68,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 69,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 69,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 69,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 69,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 70,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 70,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 70,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    28,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 27,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 70,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    28,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 71,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 71,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 71,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 71,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 75,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 75,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 75,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 75,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 76,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 76,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 76,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 76,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 77,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 77,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 77,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 77,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 78,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 78,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 78,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    28,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 27,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 78,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    28,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 79,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 79,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 79,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 79,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 83,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 83,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 83,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 83,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 84,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 84,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 84,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 84,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 85,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 85,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 85,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 85,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 86,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 86,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 86,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    28,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 27,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 86,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    28,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 105,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 106,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    26,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 25,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 107,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 107,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 108,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 109,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 109,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 127,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 128,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 129,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 131,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the right for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 131,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Table Column Style - Tight\n\n## Aligned / Edge Pipes\n\n|Heading|Heading|Heading|\n|-------|---------|-------|\n|Text|Text text|Text|\n|Text|Text text|Text|\n|Text|Text text|Text|\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n|Heading|Heading|Heading|\n|-------|--------|-------|\n|Text|Text text|Text|\n|Text|Text text|Text|\n|Text|Text tex|Text|\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n## Aligned / No Edge Pipes\n\nHeading|Heading|Heading\n-------|---------|-------\nText|Text text|Text\nText|Text text|Text\nText|Text text|Text\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\nHeading|Heading|Heading\n-------|--------|--------\nText|Text text|Text\nText|Text text|Text\nText|Text tex|Text\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n## Compact / Edge Pipes\n\n|Heading|Heading|Heading|\n|-------|-------|-------|\n|Text|Text text|Text|\n|Text text|Text text text|Text|\n|Text|Text|Text|\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n|Heading|Heading|Heading|\n|-|-|-|\n|Text|Text text|Text|\n|Text text|Text text text|Text|\n|Text|Text|Text|\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n|Heading|Heading|Heading|\n|-|---|-|\n|Text|Text text|Text|\n|Text|Text|Text|\n|Text|Text|Text|\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n## Compact / No Edge Pipes\n\nHeading|Heading|Heading\n-------|-------|-------\nText|Text text|Text\nText text|Text text text|Text\nText|Text|Text\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\nHeading|Heading|Heading\n--|--|--\nText|Text text|Text\nText text|Text text text|Text\nText|Text|Text\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\nHeading|Heading|Heading\n--|---|--\nText|Text text|Text\nText text|Text text text|Text\nText|Text|Text\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n## Tight / Edge Pipes\n\n|Heading|Heading|Heading|\n|-------|-------|-------|\n|Text|Text text|Text|\n|Text text|Text text text|Text|\n|Text|Text|Text|\n\n|Heading|Heading|Heading|\n|--|--|--|\n|Text|Text text|Text|\n|Text text|Text text text|Text|\n|Text|Text|Text|\n\n|Heading|Heading|Heading|\n|-------|-------|-------|\n|Text|Text text|Text|\n|Text text|Text text text|Text|\n|Text|Text|Text|\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n## Tight / No Edge Pipes\n\nHeading|Heading|Heading\n-------|-------|-------\nText|Text text|Text\nText text|Text text text|Text\nText|Text|Text\n\nHeading|Heading|Heading\n--|--|--\nText|Text text|Text\nText text|Text text text|Text\nText|Text|Text\n\nHeading|Heading|Heading\n-------|-------|-------\nText|Text text|Text\nText text|Text text text|Text\nText|Text|Text\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-2}\n\n<!-- markdownlint-configure-file {\n  \"table-column-style\": {\n    \"style\": \"tight\"\n  },\n  \"table-pipe-style\": false\n} -->\n"
+}

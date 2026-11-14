@@ -1,0 +1,31 @@
+lineEndingBlank 1:1-2:1
+atxHeading 2:1-2:35
+  atxHeadingSequence 2:1-2:2
+  whitespace 2:2-2:3
+  atxHeadingText 2:3-2:35
+    data 2:3-2:35
+lineEnding 2:35-3:1
+lineEndingBlank 3:1-4:1
+atxHeading 4:1-4:14
+  atxHeadingSequence 4:1-4:3
+  whitespace 4:3-4:4
+  atxHeadingText 4:4-4:14
+    data 4:4-4:14
+lineEnding 4:14-5:1
+lineEndingBlank 5:1-6:1
+content 6:1-6:5
+  paragraph 6:1-6:5
+    data 6:1-6:5
+lineEnding 6:5-7:1
+lineEndingBlank 7:1-8:1
+htmlFlow 8:1-12:6
+  htmlFlowData 8:1-8:35
+  lineEnding 8:35-9:1
+  htmlFlowData 9:1-9:30
+  lineEnding 9:30-10:1
+  htmlFlowData 10:1-10:34
+  lineEnding 10:34-11:1
+  htmlFlowData 11:1-11:4
+  lineEnding 11:4-12:1
+  htmlFlowData 12:1-12:6
+lineEnding 12:6-13:1

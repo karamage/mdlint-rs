@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "Text\n\n<!-- Comment -->\n\nText\n\n<p>HTML</p>\n\nText\n\n- List item\n\n<h1>Heading</h1>\n\nText\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": {\n    \"allow_preamble\": true\n  },\n  \"no-inline-html\": false\n} -->\n"
+}

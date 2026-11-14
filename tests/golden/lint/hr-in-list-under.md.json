@@ -1,0 +1,83 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ___; Actual: ---",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ___; Actual: ***",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ___; Actual: - ---",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ___; Actual: ***",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ___; Actual: ---",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ___; Actual: * ***",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# HR in List, Under\n\n___\n\n---\n\n***\n\n{MD035:5} {MD035:7}\n\n<!-- markdownlint-disable blanks-around-lists ul-style -->\n\n- list\n- ---\n- list\n- ***\n- list\n- ___\n- list\n\n{MD035:14} {MD035:16}\n\n* list\n* ---\n* list\n* ***\n* list\n* ___\n* list\n\n{MD035:24} {MD035:26}\n"
+}

@@ -1,0 +1,205 @@
+{
+ "errors": [
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 0,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 93,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: (4); Actual: (5)",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    6
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 95,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: (4); Actual: (3)",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 0,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 0,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 107,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 5; Actual: 6",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    9
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 110,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 5; Actual: 6",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    9
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 114,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 0,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 118,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 6; Actual: 5",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    8
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 0,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 122,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 6; Actual: 7",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 127,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 0,
+    "insertText": " "
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# List Alignment\n\n## Leading Spaces\n\n 1. One\n 2. Two\n 3. Three\n 4. Four\n 5. Five\n 6. Six\n 7. Seven\n 8. Eight\n 9. Nine\n10. Ten\n11. Eleven\n12. Twelve\n\n## Leading Zeroes\n\n01. One\n02. Two\n03. Three\n04. Four\n05. Five\n06. Six\n07. Seven\n08. Eight\n09. Nine\n10. Ten\n11. Eleven\n12. Twelve\n\n## Double Leading Zeroes\n\n001. One\n002. Two\n003. Three\n\n## Nested Lists\n\n- Item\n- Item\n  01. One\n  02. Two\n  03. Three\n  04. Four\n  05. Five\n  06. Six\n  07. Seven\n  08. Eight\n  09. Nine\n  10. Ten\n  11. Eleven\n  12. Twelve\n- Item\n- Item\n   1. One\n   2. Two\n   3. Three\n   4. Four\n   5. Five\n   6. Six\n   7. Seven\n   8. Eight\n   9. Nine\n  10. Ten\n  11. Eleven\n  12. Twelve\n- Item\n- Item\n\n## Another Nested List\n\n01. One\n02. Two\n    01. One\n    02. Two\n03. Three\n04. Four\n\n## Leading Spaces Errors\n\n  1. One\n  2. Two\n  3. Three\n  4. Four\n  5. Five {MD005}\n  6. Six\n  7. Seven\n  8. Eight\n  9. Nine\n 10. Ten\n 11. Eleven {MD005}\n 12. Twelve\n 13. Thirteen {MD005}\n 14. Fourteen\n\n## Leading Spaces Errors with Nesting\n\n  1. One\n  2. Two {MD005}\n  3. Three\n     1. One\n     2. Two\n     3. Three\n     4. Four\n     5. Five {MD005}\n     6. Six\n     7. Seven\n     8. Eight {MD005}\n     9. Nine\n     10. Ten\n  4. Four\n  5. Five {MD005}\n  6. Six\n      1. One\n      2. Two\n      3. Three {MD005}\n      4. Four\n      5. Five\n      6. Six\n      7. Seven {MD005}\n      8. Eight\n      9. Nine\n     10. Ten\n  7. Seven\n  8. Eight {MD005}\n  9. Nine\n 10. Ten\n"
+}

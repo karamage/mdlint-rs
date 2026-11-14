@@ -1,0 +1,1749 @@
+{
+ "errors": [
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    32,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    24,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    32,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    27,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 40,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 40,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 40,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    37,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 46,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 46,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 46,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    27,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 48,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 48,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 48,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    37,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 49,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 49,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 49,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 55,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 55,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 56,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 56,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 56,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    29,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 65,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 65,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 66,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 66,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    28,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 67,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 67,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 72,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 73,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 73,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 74,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 74,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    28,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 75,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 75,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 80,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 80,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 81,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 82,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 82,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    28,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 83,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 83,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 91,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 91,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 91,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 92,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 92,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    26,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 92,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 93,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 93,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 93,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 98,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 98,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 98,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 99,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 99,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 99,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 100,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 100,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    26,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 100,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 106,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 107,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 107,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 108,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 108,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    27,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 108,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    32,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 109,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 109,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 117,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 117,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 118,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 118,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    25,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 119,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 119,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 124,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 124,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 125,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 125,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 126,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 126,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    25,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 127,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 127,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 132,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 133,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 133,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 134,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 134,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    25,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 135,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 135,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Table Column Style - Aligned\n\n## Aligned / Edge Pipes\n\n| Heading | Heading   | Heading |\n| ------- | --------- | ------- |\n| Text    | Text text | Text    |\n| Text    | Text text | Text    |\n| Text    | Text text | Text    |\n\n| Heading | Heading   | Heading |\n| ------- | -------- | ------- |\n| Text    | Text text | Text    |\n| Text     | Text text | Text   |\n| Text    | Text tex | Text    |\n\n{MD060:-5} {MD060:-3} {MD060:-2}\n\n## Aligned / No Edge Pipes\n\nHeading | Heading   | Heading\n------- | --------- | -------\nText    | Text text | Text\nText    | Text text | Text\nText    | Text text | Text\n\nHeading | Heading   | Heading\n------- | -------- | --------\nText    | Text text | Text\nText     | Text text | Text\nText    | Text tex | Text\n\n{MD060:-5} {MD060:-3} {MD060:-2}\n\n## Compact / Edge Pipes\n\n| Heading | Heading | Heading |\n| ------- | ------- | ------- |\n| Text | Text text | Text |\n| Text text | Text text text | Text |\n| Text | Text | Text |\n\n{MD060:-4} {MD060:-3} {MD060:-2}\n\n| Heading | Heading | Heading |\n| - | - | - |\n| Text | Text text | Text |\n| Text text | Text text text | Text |\n| Text | Text | Text |\n\n{MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n| Heading | Heading  | Heading |\n| -       |  ---     | -       |\n| Text    | Text text | Text  |\n|  Text |  Text  |   Text   |\n| Text  |  Text |        Text |\n\n{MD060:-4} {MD060:-3} {MD060:-2}\n\n## Compact / No Edge Pipes\n\nHeading | Heading | Heading\n------- | ------- | -------\nText | Text text | Text\nText text | Text text text | Text\nText | Text | Text\n\n{MD060:-4} {MD060:-3} {MD060:-2}\n\nHeading | Heading | Heading\n-- | -- | --\nText | Text text | Text\nText text | Text text text | Text\nText | Text | Text\n\n{MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\nHeading | Heading  | Heading\n-- |  ---  | --\nText    | Text text |  Text\nText text | Text text text | Text\nText  | Text |  Text\n\n{MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n## Tight / Edge Pipes\n\n|Heading|Heading|Heading|\n|-------|-------|-------|\n|Text|Text text|Text|\n|Text text|Text text text|Text|\n|Text|Text|Text|\n\n{MD060:-4} {MD060:-3} {MD060:-2}\n\n|Heading|Heading|Heading|\n|--|--|--|\n|Text|Text text|Text|\n|Text text|Text text text|Text|\n|Text|Text|Text|\n\n{MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n|Heading|Heading |Heading|\n|-------|-------|------- |\n| Text|Text text |Text|\n|Text text |Text text text|Text|\n|Text| Text |Text|\n\n{MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n## Tight / No Edge Pipes\n\nHeading|Heading|Heading\n-------|-------|-------\nText|Text text|Text\nText text|Text text text|Text\nText|Text|Text\n\n{MD060:-4} {MD060:-3} {MD060:-2}\n\nHeading|Heading|Heading\n--|--|--\nText|Text text|Text\nText text|Text text text|Text\nText|Text|Text\n\n{MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\nHeading|Heading |Heading\n-------|-------| -------\nText |Text text|Text\nText text|Text text text|Text\nText| Text |Text\n\n{MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n<!-- markdownlint-configure-file {\n  \"table-column-style\": {\n    \"style\": \"aligned\"\n  },\n  \"table-pipe-style\": false\n} -->\n"
+}

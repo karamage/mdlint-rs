@@ -1,0 +1,21 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 100; Actual: 111",
+   "errorContext": null,
+   "errorRange": [
+    101,
+    11
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# long_lines_100\n\nThis is a very very very very very very very very long line over 80 chars but less than 100\n\nThis is a very very very very very very very very very very long line over 80 chars, and also over 100. {MD013}\n\nThis is a very very very very very very very very very long line that is exactly 100 characters long\n\nThis line however, while very long, doesn't have whitespace after the 100th columnwhichallowsforURLsandotherlongthings.\n\n<!-- markdownlint-configure-file {\n  \"line-length\": {\n    \"line_length\": 100\n  }\n} -->\n"
+}

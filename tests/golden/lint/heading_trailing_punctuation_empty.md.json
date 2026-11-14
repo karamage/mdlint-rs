@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Heading Trailing Punctuation\n\n## Heading .\n\n## Heading ,\n\n## Heading ;\n\n## Heading :\n\n## Heading !\n\n## Heading ?\n\n<!-- markdownlint-configure-file {\n  \"no-trailing-punctuation\": {\n    \"punctuation\": \"\"\n  }\n} -->\n"
+}

@@ -1,0 +1,18 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD043",
+    "required-headings"
+   ],
+   "ruleDescription": "Required heading structure",
+   "errorDetail": "Expected: ## Second Heading; Actual: ## SECOND HEADING",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Title\n\n## First Heading\n\n## SECOND HEADING\n\n{MD043:5}\n\n### Random heading\n\n## Third Heading\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"# Title\",\n      \"## First Heading\",\n      \"## Second Heading\",\n      \"*\",\n      \"## Third Heading\"\n    ],\n    \"match_case\": true\n  }\n} -->\n"
+}

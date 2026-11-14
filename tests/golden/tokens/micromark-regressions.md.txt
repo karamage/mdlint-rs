@@ -1,0 +1,36 @@
+atxHeading 1:1-1:24
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:24
+    data 1:3-1:24
+lineEnding 1:24-2:1
+lineEndingBlank 2:1-3:1
+atxHeading 3:1-3:55
+  atxHeadingSequence 3:1-3:3
+  whitespace 3:3-3:4
+  atxHeadingText 3:4-3:55
+    autolink 3:4-3:55
+      autolinkMarker 3:4-3:5
+      autolinkProtocol 3:5-3:54
+      autolinkMarker 3:54-3:55
+lineEnding 3:55-4:1
+lineEndingBlank 4:1-5:1
+listUnordered 5:1-7:1
+  listItemPrefix 5:1-5:3
+    listItemMarker 5:1-5:2
+    listItemPrefixWhitespace 5:2-5:3
+  content 5:3-5:12
+    paragraph 5:3-5:12
+      data 5:3-5:12
+  lineEnding 5:12-6:3
+  listItemIndent 6:1-6:3
+  directiveContainer 6:3-7:1
+    directiveContainerFence 6:3-6:15
+      directiveContainerSequence 6:3-6:6
+      directiveContainerName 6:6-6:15
+    lineEnding 6:15-7:1
+lineEnding 7:1-8:1
+content 8:1-8:5
+  paragraph 8:1-8:5
+    data 8:1-8:5
+lineEnding 8:5-9:1

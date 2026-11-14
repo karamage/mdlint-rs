@@ -1,0 +1,218 @@
+{
+ "errors": [
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD001",
+    "heading-increment"
+   ],
+   "ruleDescription": "Heading levels should only increment by one level at a time",
+   "errorDetail": "Expected: h4; Actual: h5",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD024",
+    "no-duplicate-heading"
+   ],
+   "ruleDescription": "Multiple headings with the same content",
+   "errorDetail": null,
+   "errorContext": "B",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD024",
+    "no-duplicate-heading"
+   ],
+   "ruleDescription": "Multiple headings with the same content",
+   "errorDetail": null,
+   "errorContext": "C",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD024",
+    "no-duplicate-heading"
+   ],
+   "ruleDescription": "Multiple headings with the same content",
+   "errorDetail": null,
+   "errorContext": "G",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD024",
+    "no-duplicate-heading"
+   ],
+   "ruleDescription": "Multiple headings with the same content",
+   "errorDetail": null,
+   "errorContext": "E",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD024",
+    "no-duplicate-heading"
+   ],
+   "ruleDescription": "Multiple headings with the same content",
+   "errorDetail": null,
+   "errorContext": "A",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 51,
+   "ruleNames": [
+    "MD024",
+    "no-duplicate-heading"
+   ],
+   "ruleDescription": "Multiple headings with the same content",
+   "errorDetail": null,
+   "errorContext": "B",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 55,
+   "ruleNames": [
+    "MD024",
+    "no-duplicate-heading"
+   ],
+   "ruleDescription": "Multiple headings with the same content",
+   "errorDetail": null,
+   "errorContext": "Heading duplicate content sibl...",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 73,
+   "ruleNames": [
+    "MD024",
+    "no-duplicate-heading"
+   ],
+   "ruleDescription": "Multiple headings with the same content",
+   "errorDetail": null,
+   "errorContext": "BB",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 94,
+   "ruleNames": [
+    "MD024",
+    "no-duplicate-heading"
+   ],
+   "ruleDescription": "Multiple headings with the same content",
+   "errorDetail": null,
+   "errorContext": "BBB",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 100,
+   "ruleNames": [
+    "MD024",
+    "no-duplicate-heading"
+   ],
+   "ruleDescription": "Multiple headings with the same content",
+   "errorDetail": null,
+   "errorContext": "Headings",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD025",
+    "single-title",
+    "single-h1"
+   ],
+   "ruleDescription": "Multiple top-level headings in the same document",
+   "errorDetail": null,
+   "errorContext": "A",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD025",
+    "single-title",
+    "single-h1"
+   ],
+   "ruleDescription": "Multiple top-level headings in the same document",
+   "errorDetail": null,
+   "errorContext": "A",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 55,
+   "ruleNames": [
+    "MD025",
+    "single-title",
+    "single-h1"
+   ],
+   "ruleDescription": "Multiple top-level headings in the same document",
+   "errorDetail": null,
+   "errorContext": "Heading duplicate content sibl...",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 59,
+   "ruleNames": [
+    "MD025",
+    "single-title",
+    "single-h1"
+   ],
+   "ruleDescription": "Multiple top-level headings in the same document",
+   "errorDetail": null,
+   "errorContext": "AA",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 78,
+   "ruleNames": [
+    "MD025",
+    "single-title",
+    "single-h1"
+   ],
+   "ruleDescription": "Multiple top-level headings in the same document",
+   "errorDetail": null,
+   "errorContext": "BB",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading duplicate content siblings only\n\n# A\n\n{MD025:3}\n\n## B\n\n### C\n\n## B\n\n{MD024:11}\n\n### C\n\n## D\n\n### C\n\n### E\n\n### C\n\n{MD024:23}\n\n##### F\n\n{MD001:27}\n\n#### G\n\n##### F\n\n#### G\n\n{MD024:35}\n\n### E\n\n{MD024:39}\n\n# A\n\n{MD024:43} {MD025:43}\n\n## B\n\n### C\n\n## B\n\n{MD024:51}\n\n# Heading duplicate content siblings only\n\n{MD024:55} {MD025:55}\n\nAA\n==\n\n{MD025:59}\n\nAA\n--\n\nBB\n--\n\nCC\n--\n\nBB\n--\n\n{MD024:73}\n\nBB\n==\n\n{MD025:78}\n\nBB\n--\n\n## AAA ##\n\n### BBB ###\n\n## BBB ##\n\n### BBB ###\n\n## BBB ##\n\n{MD024:94}\n\n## Headings <!-- that differ -->\n\n## Headings <!-- in comments -->\n\n{MD024:-2}\n\n<!-- markdownlint-configure-file {\n  \"heading-style\": false,\n  \"no-duplicate-heading\": {\n    \"siblings_only\": true\n  }\n} -->\n"
+}

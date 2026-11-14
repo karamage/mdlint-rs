@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Lists with Fenced Code, Tight\n\n- Item\n\n  ```text\n  fence\n  ```\n\n- Item\n  - Item\n\n    ```text\n    fence\n    ```\n\n- Item\n\nText\n\n- Item\n  ```text\n  fence\n  ```\n- Item\n  - Item\n    ```text\n    fence\n    ```\n- Item\n\nText\n\n1. Item\n\n   ```text\n   fence\n   ```\n\n1. Item\n   1. Item\n\n      ```text\n      fence\n      ```\n\n1. Item\n\nText\n\n1. Item\n   ```text\n   fence\n   ```\n1. Item\n   1. Item\n      ```text\n      fence\n      ```\n1. Item\n\n<!-- markdownlint-configure-file {\n  \"blanks-around-fences\": {\n    \"list_items\": false\n  }\n} -->\n"
+}

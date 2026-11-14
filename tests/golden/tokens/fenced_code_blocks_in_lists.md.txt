@@ -1,0 +1,119 @@
+atxHeading 1:1-1:11
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:11
+    data 1:3-1:11
+lineEnding 1:11-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-3:18
+  paragraph 3:1-3:18
+    data 3:1-3:18
+lineEnding 3:18-4:1
+lineEndingBlank 4:1-5:1
+listUnordered 5:1-13:29
+  listItemPrefix 5:1-5:3
+    listItemMarker 5:1-5:2
+    listItemPrefixWhitespace 5:2-5:3
+  content 5:3-5:22
+    paragraph 5:3-5:22
+      data 5:3-5:22
+  lineEnding 5:22-6:1
+  lineEndingBlank 6:1-7:1
+  listItemIndent 7:1-7:3
+  linePrefix 7:3-7:5
+  codeFenced 7:5-9:8
+    codeFencedFence 7:5-7:14
+      codeFencedFenceSequence 7:5-7:8
+      codeFencedFenceInfo 7:8-7:14
+        data 7:8-7:14
+    lineEnding 7:14-8:3
+    listItemIndent 8:1-8:3
+    linePrefix 8:3-8:5
+    codeFlowValue 8:5-8:47
+    lineEnding 8:47-9:3
+    listItemIndent 9:1-9:3
+    codeFencedFence 9:3-9:8
+      linePrefix 9:3-9:5
+      codeFencedFenceSequence 9:5-9:8
+  lineEnding 9:8-10:1
+  lineEndingBlank 10:1-11:1
+  listItemIndent 11:1-11:3
+  linePrefix 11:3-11:5
+  content 11:5-11:24
+    paragraph 11:5-11:24
+      data 11:5-11:24
+  lineEnding 11:24-12:1
+  lineEndingBlank 12:1-13:1
+  listItemPrefix 13:1-13:3
+    listItemMarker 13:1-13:2
+    listItemPrefixWhitespace 13:2-13:3
+  content 13:3-13:29
+    paragraph 13:3-13:29
+      data 13:3-13:29
+lineEnding 13:29-14:1
+lineEndingBlank 14:1-15:1
+content 15:1-15:23
+  paragraph 15:1-15:23
+    data 15:1-15:23
+lineEnding 15:23-16:1
+lineEndingBlank 16:1-17:1
+codeIndented 17:1-19:41
+  linePrefix 17:1-17:5
+  codeFlowValue 17:5-17:32
+  lineEnding 17:32-18:1
+  lineEnding 18:1-19:1
+  linePrefix 19:1-19:5
+  codeFlowValue 19:5-19:41
+lineEnding 19:41-20:1
+lineEndingBlank 20:1-21:1
+content 21:1-21:27
+  paragraph 21:1-21:27
+    data 21:1-21:27
+lineEnding 21:27-22:1
+lineEndingBlank 22:1-23:1
+codeIndented 23:1-26:8
+  linePrefix 23:1-23:5
+  codeFlowValue 23:5-23:12
+  lineEnding 23:12-24:1
+  linePrefix 24:1-24:5
+  codeFlowValue 24:5-24:37
+  lineEnding 24:37-25:1
+  linePrefix 25:1-25:5
+  codeFlowValue 25:5-25:40
+  lineEnding 25:40-26:1
+  linePrefix 26:1-26:5
+  codeFlowValue 26:5-26:8
+lineEnding 26:8-27:1
+lineEndingBlank 27:1-28:1
+content 28:1-28:13
+  paragraph 28:1-28:13
+    data 28:1-28:13
+lineEnding 28:13-29:1
+lineEndingBlank 29:1-30:1
+codeFenced 30:1-36:4
+  codeFencedFence 30:1-30:8
+    codeFencedFenceSequence 30:1-30:4
+    codeFencedFenceInfo 30:4-30:8
+      data 30:4-30:8
+  lineEnding 30:8-31:1
+  codeFlowValue 31:1-31:21
+  lineEnding 31:21-32:1
+  lineEnding 32:1-33:1
+  codeFlowValue 33:1-33:68
+  lineEnding 33:68-34:1
+  lineEnding 34:1-35:1
+  codeFlowValue 35:1-35:16
+  lineEnding 35:16-36:1
+  codeFencedFence 36:1-36:4
+    codeFencedFenceSequence 36:1-36:4
+lineEnding 36:4-37:1
+lineEndingBlank 37:1-38:1
+content 38:1-38:4
+  paragraph 38:1-38:4
+    data 38:1-38:4
+lineEnding 38:4-39:1
+lineEndingBlank 39:1-40:1
+content 40:1-40:11
+  paragraph 40:1-40:11
+    data 40:1-40:11
+lineEnding 40:11-41:1

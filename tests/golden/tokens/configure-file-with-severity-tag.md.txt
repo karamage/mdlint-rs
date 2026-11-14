@@ -1,0 +1,230 @@
+atxHeading 1:1-1:35
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:35
+    data 1:3-1:35
+lineEnding 1:35-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-3:21
+  paragraph 3:1-3:21
+    data 3:1-3:6
+    data 3:6-3:7
+    data 3:7-3:12
+    data 3:12-3:13
+    data 3:13-3:21
+lineEnding 3:21-4:1
+lineEndingBlank 4:1-5:1
+content 5:1-5:21
+  paragraph 5:1-5:21
+    data 5:1-5:6
+    codeText 5:6-5:13
+      codeTextSequence 5:6-5:7
+      codeTextData 5:7-5:12
+      codeTextSequence 5:12-5:13
+    data 5:13-5:21
+lineEnding 5:21-6:1
+lineEndingBlank 6:1-7:1
+content 7:1-7:24
+  paragraph 7:1-7:24
+    data 7:1-7:6
+    link 7:6-7:16
+      label 7:6-7:13
+        labelMarker 7:6-7:7
+        labelText 7:7-7:12
+          data 7:7-7:12
+        labelMarker 7:12-7:13
+      resource 7:13-7:16
+        resourceMarker 7:13-7:14
+        resourceDestination 7:14-7:15
+          resourceDestinationRaw 7:14-7:15
+            resourceDestinationString 7:14-7:15
+              data 7:14-7:15
+        resourceMarker 7:15-7:16
+    data 7:16-7:24
+lineEnding 7:24-8:1
+lineEndingBlank 8:1-9:1
+listUnordered 9:1-9:12
+  listItemPrefix 9:1-9:3
+    listItemMarker 9:1-9:2
+    listItemPrefixWhitespace 9:2-9:3
+  content 9:3-9:12
+    paragraph 9:3-9:12
+      data 9:3-9:12
+lineEnding 9:12-10:1
+lineEndingBlank 10:1-11:1
+content 11:1-11:23
+  paragraph 11:1-11:23
+    data 11:1-11:12
+    data 11:12-11:13
+    data 11:13-11:23
+lineEnding 11:23-12:1
+lineEndingBlank 12:1-13:1
+listOrdered 13:1-13:21
+  listItemPrefix 13:1-13:4
+    listItemValue 13:1-13:2
+    listItemMarker 13:2-13:3
+    listItemPrefixWhitespace 13:3-13:4
+  content 13:4-13:21
+    paragraph 13:4-13:21
+      data 13:4-13:21
+lineEnding 13:21-14:1
+lineEndingBlank 14:1-15:1
+htmlFlow 15:1-15:30
+  htmlFlowData 15:1-15:30
+lineEnding 15:30-16:1
+lineEndingBlank 16:1-17:1
+content 17:1-17:13
+  paragraph 17:1-17:13
+    data 17:1-17:6
+    data 17:6-17:7
+    data 17:7-17:12
+    data 17:12-17:13
+lineEnding 17:13-18:1
+lineEndingBlank 18:1-19:1
+content 19:1-19:13
+  paragraph 19:1-19:13
+    data 19:1-19:6
+    codeText 19:6-19:13
+      codeTextSequence 19:6-19:7
+      codeTextData 19:7-19:12
+      codeTextSequence 19:12-19:13
+lineEnding 19:13-20:1
+lineEndingBlank 20:1-21:1
+content 21:1-21:16
+  paragraph 21:1-21:16
+    data 21:1-21:6
+    link 21:6-21:16
+      label 21:6-21:13
+        labelMarker 21:6-21:7
+        labelText 21:7-21:12
+          data 21:7-21:12
+        labelMarker 21:12-21:13
+      resource 21:13-21:16
+        resourceMarker 21:13-21:14
+        resourceDestination 21:14-21:15
+          resourceDestinationRaw 21:14-21:15
+            resourceDestinationString 21:14-21:15
+              data 21:14-21:15
+        resourceMarker 21:15-21:16
+lineEnding 21:16-22:1
+lineEndingBlank 22:1-23:1
+listUnordered 23:1-23:12
+  listItemPrefix 23:1-23:3
+    listItemMarker 23:1-23:2
+    listItemPrefixWhitespace 23:2-23:3
+  content 23:3-23:12
+    paragraph 23:3-23:12
+      data 23:3-23:12
+lineEnding 23:12-24:1
+lineEndingBlank 24:1-25:1
+content 25:1-25:15
+  paragraph 25:1-25:15
+    data 25:1-25:12
+    data 25:12-25:13
+    data 25:13-25:15
+lineEnding 25:15-26:1
+lineEndingBlank 26:1-27:1
+listOrdered 27:1-27:13
+  listItemPrefix 27:1-27:4
+    listItemValue 27:1-27:2
+    listItemMarker 27:2-27:3
+    listItemPrefixWhitespace 27:3-27:4
+  content 27:4-27:13
+    paragraph 27:4-27:13
+      data 27:4-27:13
+lineEnding 27:13-28:1
+lineEndingBlank 28:1-29:1
+htmlFlow 29:1-29:30
+  htmlFlowData 29:1-29:30
+lineEnding 29:30-30:1
+lineEndingBlank 30:1-31:1
+content 31:1-31:21
+  paragraph 31:1-31:21
+    data 31:1-31:6
+    data 31:6-31:7
+    data 31:7-31:12
+    data 31:12-31:13
+    data 31:13-31:21
+lineEnding 31:21-32:1
+lineEndingBlank 32:1-33:1
+content 33:1-33:21
+  paragraph 33:1-33:21
+    data 33:1-33:6
+    codeText 33:6-33:13
+      codeTextSequence 33:6-33:7
+      codeTextData 33:7-33:12
+      codeTextSequence 33:12-33:13
+    data 33:13-33:21
+lineEnding 33:21-34:1
+lineEndingBlank 34:1-35:1
+content 35:1-35:24
+  paragraph 35:1-35:24
+    data 35:1-35:6
+    link 35:6-35:16
+      label 35:6-35:13
+        labelMarker 35:6-35:7
+        labelText 35:7-35:12
+          data 35:7-35:12
+        labelMarker 35:12-35:13
+      resource 35:13-35:16
+        resourceMarker 35:13-35:14
+        resourceDestination 35:14-35:15
+          resourceDestinationRaw 35:14-35:15
+            resourceDestinationString 35:14-35:15
+              data 35:14-35:15
+        resourceMarker 35:15-35:16
+    data 35:16-35:24
+lineEnding 35:24-36:1
+lineEndingBlank 36:1-37:1
+listUnordered 37:1-37:12
+  listItemPrefix 37:1-37:3
+    listItemMarker 37:1-37:2
+    listItemPrefixWhitespace 37:2-37:3
+  content 37:3-37:12
+    paragraph 37:3-37:12
+      data 37:3-37:12
+lineEnding 37:12-38:1
+lineEndingBlank 38:1-39:1
+content 39:1-39:23
+  paragraph 39:1-39:23
+    data 39:1-39:12
+    data 39:12-39:13
+    data 39:13-39:23
+lineEnding 39:23-40:1
+lineEndingBlank 40:1-41:1
+listOrdered 41:1-41:21
+  listItemPrefix 41:1-41:4
+    listItemValue 41:1-41:2
+    listItemMarker 41:2-41:3
+    listItemPrefixWhitespace 41:3-41:4
+  content 41:4-41:21
+    paragraph 41:4-41:21
+      data 41:4-41:21
+lineEnding 41:21-42:1
+lineEndingBlank 42:1-43:1
+htmlFlow 43:1-50:6
+  htmlFlowData 43:1-43:35
+  lineEnding 43:35-44:1
+  htmlFlowData 44:1-44:20
+  lineEnding 44:20-45:1
+  htmlFlowData 45:1-45:23
+  lineEnding 45:23-46:1
+  htmlFlowData 46:1-46:21
+  lineEnding 46:21-47:1
+  htmlFlowData 47:1-47:19
+  lineEnding 47:19-48:1
+  htmlFlowData 48:1-48:22
+  lineEnding 48:22-49:1
+  htmlFlowData 49:1-49:16
+  lineEnding 49:16-50:1
+  htmlFlowData 50:1-50:6
+lineEnding 50:6-51:1
+undefinedReferenceShortcut 11:12-11:15
+  undefinedReference 11:12-11:15
+    data 11:13-11:14
+undefinedReferenceShortcut 25:12-25:15
+  undefinedReference 25:12-25:15
+    data 25:13-25:14
+undefinedReferenceShortcut 39:12-39:15
+  undefinedReference 39:12-39:15
+    data 39:13-39:14

@@ -1,0 +1,37 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD059",
+    "descriptive-link-text"
+   ],
+   "ruleDescription": "Link text should be descriptive",
+   "errorDetail": null,
+   "errorContext": "[Go here]",
+   "errorRange": [
+    2,
+    7
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD059",
+    "descriptive-link-text"
+   ],
+   "ruleDescription": "Link text should be descriptive",
+   "errorDetail": null,
+   "errorContext": "[this]",
+   "errorRange": [
+    40,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Descriptive Link Text Override\n\n[Go here](https://example.com/javascript/about) {MD059}\n\n[Learn more](https://example.com/javascript/about).\n\n[Click here](https://example.com/javascript/about).\n\nTo learn more, go [here!](https://example.com/site).\n\nTo learn more, go to this [link!](https://example.com/links).\n\nIf you need additional guidance, read [this](https://example.com/links). {MD059}\n\n[link][url]\n\n[url]: https://example.com\n\n<!-- markdownlint-configure-file {\n  \"descriptive-link-text\": {\n    \"prohibited_texts\": [ \"go here\", \"THIS\" ]\n  }\n} -->\n"
+}

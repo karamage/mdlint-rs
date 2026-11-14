@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Bare List Markers\n\n## Ordered 1/1/1\n\n1.\n1.\n1.\n\n## Ordered 1/2/3\n\n1.\n2.\n3.\n\n## Unordered *\n\n*\n*\n*\n\n## Unordered +\n\n+\n+\n+\n\n## Unordered -\n\n-\n-\n-\n\n<!-- markdownlint-disable-file ul-style -->\n"
+}

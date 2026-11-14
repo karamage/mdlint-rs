@@ -1,0 +1,125 @@
+linePrefix 1:1-1:2
+atxHeading 1:2-1:11
+  atxHeadingSequence 1:2-1:3
+  whitespace 1:3-1:4
+  atxHeadingText 1:4-1:11
+    data 1:4-1:11
+lineEnding 1:11-2:1
+content 2:1-2:5
+  paragraph 2:1-2:5
+    data 2:1-2:5
+lineEnding 2:5-3:1
+lineEndingBlank 3:1-4:1
+atxHeading 4:1-4:10
+  atxHeadingSequence 4:1-4:2
+  whitespace 4:2-4:3
+  atxHeadingText 4:3-4:10
+    data 4:3-4:10
+lineEnding 4:10-5:1
+lineEndingBlank 5:1-6:1
+atxHeading 6:1-6:28
+  atxHeadingSequence 6:1-6:3
+  whitespace 6:3-6:4
+  atxHeadingText 6:4-6:28
+    data 6:4-6:28
+lineEnding 6:28-7:1
+lineEndingBlank 7:1-8:1
+blockQuote 8:1-8:27
+  blockQuotePrefix 8:1-8:3
+    blockQuoteMarker 8:1-8:2
+    blockQuotePrefixWhitespace 8:2-8:3
+  linePrefix 8:3-8:4
+  content 8:4-8:27
+    paragraph 8:4-8:27
+      data 8:4-8:27
+lineEnding 8:27-9:1
+lineEndingBlank 9:1-10:1
+blockQuote 10:1-10:19
+  blockQuotePrefix 10:1-10:3
+    blockQuoteMarker 10:1-10:2
+    blockQuotePrefixWhitespace 10:2-10:3
+  content 10:3-10:19
+    paragraph 10:3-10:19
+      data 10:3-10:19
+lineEnding 10:19-11:1
+lineEndingBlank 11:1-12:1
+listOrdered 12:1-13:25
+  listItemPrefix 12:1-12:4
+    listItemValue 12:1-12:2
+    listItemMarker 12:2-12:3
+    listItemPrefixWhitespace 12:3-12:4
+  content 12:4-12:9
+    paragraph 12:4-12:9
+      data 12:4-12:9
+  lineEnding 12:9-13:1
+  listItemPrefix 13:1-13:5
+    listItemValue 13:1-13:2
+    listItemMarker 13:2-13:3
+    listItemPrefixWhitespace 13:3-13:5
+  content 13:5-13:25
+    paragraph 13:5-13:25
+      data 13:5-13:25
+lineEnding 13:25-14:1
+lineEndingBlank 14:1-15:1
+blockQuote 15:1-19:53
+  blockQuotePrefix 15:1-15:3
+    blockQuoteMarker 15:1-15:2
+    blockQuotePrefixWhitespace 15:2-15:3
+  blockQuote 15:3-19:53
+    blockQuotePrefix 15:3-15:5
+      blockQuoteMarker 15:3-15:4
+      blockQuotePrefixWhitespace 15:4-15:5
+    linePrefix 15:5-15:6
+    content 15:6-15:51
+      paragraph 15:6-15:51
+        data 15:6-15:51
+    lineEnding 15:51-16:4
+    blockQuotePrefix 16:1-16:3
+      blockQuoteMarker 16:1-16:2
+      blockQuotePrefixWhitespace 16:2-16:3
+    blockQuotePrefix 16:3-16:4
+      blockQuoteMarker 16:3-16:4
+    lineEndingBlank 16:4-17:1
+    blockQuotePrefix 17:1-17:3
+      blockQuoteMarker 17:1-17:2
+      blockQuotePrefixWhitespace 17:2-17:3
+    blockQuotePrefix 17:3-17:5
+      blockQuoteMarker 17:3-17:4
+      blockQuotePrefixWhitespace 17:4-17:5
+    blockQuote 17:5-19:53
+      blockQuotePrefix 17:5-17:7
+        blockQuoteMarker 17:5-17:6
+        blockQuotePrefixWhitespace 17:6-17:7
+      linePrefix 17:7-17:8
+      content 17:8-17:53
+        paragraph 17:8-17:53
+          data 17:8-17:53
+      lineEnding 17:53-18:6
+      blockQuotePrefix 18:1-18:3
+        blockQuoteMarker 18:1-18:2
+        blockQuotePrefixWhitespace 18:2-18:3
+      blockQuotePrefix 18:3-18:5
+        blockQuoteMarker 18:3-18:4
+        blockQuotePrefixWhitespace 18:4-18:5
+      blockQuotePrefix 18:5-18:6
+        blockQuoteMarker 18:5-18:6
+      lineEndingBlank 18:6-19:1
+      blockQuotePrefix 19:1-19:3
+        blockQuoteMarker 19:1-19:2
+        blockQuotePrefixWhitespace 19:2-19:3
+      linePrefix 19:3-19:4
+      blockQuotePrefix 19:4-19:6
+        blockQuoteMarker 19:4-19:5
+        blockQuotePrefixWhitespace 19:5-19:6
+      blockQuotePrefix 19:6-19:8
+        blockQuoteMarker 19:6-19:7
+        blockQuotePrefixWhitespace 19:7-19:8
+      content 19:8-19:53
+        paragraph 19:8-19:53
+          data 19:8-19:53
+lineEnding 19:53-20:1
+lineEndingBlank 20:1-21:1
+content 21:1-21:50
+  paragraph 21:1-21:50
+    data 21:1-21:50
+lineEnding 21:50-22:1

@@ -1,0 +1,389 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 6,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "2. ```text",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 6,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 9,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "3. ```text",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 9,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 18,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 18,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "- ```text",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 18,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 20,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 21,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "- ```text",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 21,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": ">    ```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 30,
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> 2. ```text",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 30,
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": ">    ```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 33,
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> 3. ```text",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 33,
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": ">   ```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 42,
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 42,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> - ```text",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 42,
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 44,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": ">   ```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 45,
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> - ```text",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 45,
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 53,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> >    ```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 54,
+    "insertText": "> >\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 54,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> > 2. ```text",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 54,
+    "insertText": "> >\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 56,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> >    ```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 57,
+    "insertText": "> >\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> > 3. ```text",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 57,
+    "insertText": "> >\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 65,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> >   ```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 66,
+    "insertText": "> >\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 66,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> > - ```text",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 66,
+    "insertText": "> >\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 68,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> >   ```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 69,
+    "insertText": "> >\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 69,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> > - ```text",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 69,
+    "insertText": "> >\n"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Blanks Around Fences In Lists\n\n1. ```text\n   Text\n   ```\n\n2. ```text\n   Text\n   ```\n\n3. ```text\n   Text\n   ```\n\nText\n\n- ```text\n  Text\n  ```\n\n- ```text\n  Text\n  ```\n\n- ```text\n  Text\n  ```\n\nText\n\n> 1. ```text\n>    Text\n>    ```\n>\n> 2. ```text\n>    Text\n>    ```\n>\n> 3. ```text\n>    Text\n>    ```\n\nText\n\n> - ```text\n>   Text\n>   ```\n>\n> - ```text\n>   Text\n>   ```\n>\n> - ```text\n>   Text\n>   ```\n\nText\n\n> > 1. ```text\n> >    Text\n> >    ```\n> >\n> > 2. ```text\n> >    Text\n> >    ```\n> >\n> > 3. ```text\n> >    Text\n> >    ```\n\nText\n\n> > - ```text\n> >   Text\n> >   ```\n> >\n> > - ```text\n> >   Text\n> >   ```\n> >\n> > - ```text\n> >   Text\n> >   ```\n\n{MD031:5} {MD031:6} {MD031:8} {MD031:9} {MD031:17} {MD031:18} {MD031:20}\n{MD031:21} {MD031:29} {MD031:30} {MD031:32} {MD031:33} {MD031:41} {MD031:42}\n{MD031:44} {MD031:45} {MD031:53} {MD031:54} {MD031:56} {MD031:57} {MD031:65}\n{MD031:66} {MD031:68} {MD031:69}\n"
+}

@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "<h1 align=\"center\"><img src=\"https://placekitten.com/300/150\" alt=\"A kitten\" /></h1>\n\nText\n\n<!-- markdownlint-configure-file {\n    \"no-inline-html\": false\n} -->\n"
+}

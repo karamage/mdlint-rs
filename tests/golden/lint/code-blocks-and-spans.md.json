@@ -1,0 +1,85 @@
+{
+ "errors": [
+  {
+   "lineNumber": 1,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: code; Actual: Code",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 4,
+    "insertText": "code"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: code; Actual: CODE",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 4,
+    "insertText": "code"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: code; Actual: CODE",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 4,
+    "insertText": "code"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: code; Actual: CODE",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 4,
+    "insertText": "code"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# code Blocks and Spans {MD044}\n\nText code text {MD044}\n\nText `CODE` text\n\n```lang\nCODE\n\nCODE\n```\n\n`CODE` text `CODE`\n\n    CODE\n    \n    CODE\n\nText `CODE\nCODE` text\ntext text\ntext `CODE\nCODE CODE\nCODE` text\n\nText `code {MD044}\n\nText `code {MD044}\n\n<!-- markdownlint-configure-file {\n  \"proper-names\": {\n    \"names\": [\n      \"code\"\n    ],\n    \"code_blocks\": false\n  },\n  \"code-block-style\": false\n} -->\n"
+}

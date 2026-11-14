@@ -1,0 +1,245 @@
+{
+ "errors": [
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 20,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 22,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 34,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "---\nfront: matter\n---\n\n# Front Matter with Disable-Next-Line\n\n<!-- markdownlint-disable-next-line no-inline-html -->\n<hr/>\n\n<hr/> {MD033}\n\n<!-- markdownlint-disable-next-line -->\n<hr/>\n\n<hr/> {MD033}\n<hr/> {MD033}\n<!-- markdownlint-disable-next-line -->\n<hr/>\n<hr/> {MD033}\n<hr/> {MD033}\n\n<hr/> {MD033}\n<hr/> {MD033}\n<hr/><!-- markdownlint-disable-line -->\n<hr/> {MD033}\n<hr/> {MD033}\n<hr/> <!-- markdownlint-disable-line -->\n<hr/> {MD033}\n<hr/> {MD033}\n<!-- markdownlint-disable-line --><hr/>\n<hr/> {MD033}\n<hr/> {MD033}\n<!-- markdownlint-disable-line --> <hr/>\n<hr/> {MD033}\n<hr/> {MD033}\n"
+}

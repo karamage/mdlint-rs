@@ -1,0 +1,55 @@
+atxHeading 1:1-1:10
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:10
+    data 1:3-1:10
+lineEnding 1:10-2:1
+lineEndingBlank 2:1-3:1
+table 3:1-7:9
+  tableHead 3:1-4:9
+    tableRow 3:1-3:9
+      tableHeader 3:1-3:9
+        tableCellDivider 3:1-3:2
+        whitespace 3:2-3:3
+        tableContent 3:3-3:7
+          data 3:3-3:7
+        whitespace 3:7-3:8
+        tableCellDivider 3:8-3:9
+    lineEnding 3:9-4:1
+    tableDelimiterRow 4:1-4:9
+      tableDelimiter 4:1-4:9
+        tableCellDivider 4:1-4:2
+        whitespace 4:2-4:3
+        tableContent 4:3-4:7
+          tableDelimiterFiller 4:3-4:7
+        whitespace 4:7-4:8
+        tableCellDivider 4:8-4:9
+  lineEnding 4:9-5:1
+  tableBody 5:1-7:9
+    tableRow 5:1-5:9
+      tableData 5:1-5:9
+        tableCellDivider 5:1-5:2
+        whitespace 5:2-5:3
+        tableContent 5:3-5:7
+          data 5:3-5:7
+        whitespace 5:7-5:8
+        tableCellDivider 5:8-5:9
+    lineEnding 5:9-6:1
+    tableRow 6:1-6:9
+      tableData 6:1-6:9
+        tableCellDivider 6:1-6:2
+        whitespace 6:2-6:3
+        tableContent 6:3-6:7
+          data 6:3-6:7
+        whitespace 6:7-6:8
+        tableCellDivider 6:8-6:9
+    lineEnding 6:9-7:1
+    tableRow 7:1-7:9
+      tableData 7:1-7:9
+        tableCellDivider 7:1-7:2
+        whitespace 7:2-7:3
+        tableContent 7:3-7:7
+          data 7:3-7:7
+        whitespace 7:7-7:8
+        tableCellDivider 7:8-7:9
+lineEnding 7:9-8:1

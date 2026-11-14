@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "<!--\n---\ntitle: Front Matter YAML in HTML Comment\nnot-md035: |-\n  ***\n  * * *\ndescription: |-\n  This document has YAML front matter inside an HTML comment.\n---\n-->\n\n# Front Matter YAML in HTML Comment\n\nText text text\n"
+}

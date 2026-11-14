@@ -1,0 +1,161 @@
+{
+ "errors": [
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: dash; Actual: plus",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "-"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 37,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: dash; Actual: plus",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "-"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(text)[.]",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    9
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 9,
+    "insertText": "[text](.)"
+   },
+   "severity": "warning"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(text)[.]",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    9
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 9,
+    "insertText": "[text](.)"
+   },
+   "severity": "warning"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* t",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* t",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "` text`",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "warning"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "` text`",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "warning"
+  }
+ ],
+ "fixed": "# Configure File With Severity Alias\n\nText *text* {MD037}\n\nText `text` {MD038}\n\nText [ text](.)\n\n- List item {MD004}\n\nText [text](.) {MD011}\n\n2. List item\n\n<!-- markdownlint-disable -->\n\nText * text*\n\nText ` text`\n\nText [ text](.)\n\n+ List item\n\nText (text)[.]\n\n2. List item\n\n<!-- markdownlint-restore -->\n\nText *text* {MD037}\n\nText `text` {MD038}\n\nText [ text](.)\n\n- List item {MD004}\n\nText [text](.) {MD011}\n\n2. List item\n\n<!-- markdownlint-configure-file {\n  \"default\": false,\n  \"no-space-in-emphasis\": \"error\",\n  \"no-space-in-code\": \"warning\",\n  \"no-space-in-links\": false,\n  \"ul-style\": {\n    \"severity\": \"error\",\n    \"style\": \"dash\"\n  },\n  \"no-reversed-links\": {\n    \"severity\": \"warning\"\n  },\n  \"ol-prefix\": {\n    \"enabled\": false\n  }\n} -->\n"
+}

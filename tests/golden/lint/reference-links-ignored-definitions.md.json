@@ -1,0 +1,23 @@
+{
+ "errors": [
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD053",
+    "link-image-reference-definitions"
+   ],
+   "ruleDescription": "Link and image reference definitions should be needed",
+   "errorDetail": "Unused link or image reference definition: \"oops\"",
+   "errorContext": "[oops]: https://example.com/{M...",
+   "errorRange": [
+    1,
+    35
+   ],
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Reference Links Ignored Definitions\n\nUsed reference link: [label]\n\n[label]: https://example.com/label\n[okay]: https://example.com/ignored\n[yep]: https://example.com/ignored\n\n<!-- markdownlint-configure-file {\n  \"link-image-reference-definitions\": {\n    \"ignored_definitions\": [\n      \"okay\",\n      \"yep\"\n    ]\n  }\n} -->\n"
+}

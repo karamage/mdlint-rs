@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Heading\n\nText\n\n- Item\n- Item\n\nText\n\n>- Item\n>- Item\n\nText\n\n> - Item\n> - Item\n\nText\n\n> > - Item\n> > - Item\n\nText\n"
+}

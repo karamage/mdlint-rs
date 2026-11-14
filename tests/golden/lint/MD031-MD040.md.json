@@ -1,0 +1,640 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 4,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 4,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "* List {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "* List {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 48,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com",
+   "errorRange": [
+    6,
+    19
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 19,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ---; Actual: ***",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD036",
+    "no-emphasis-as-heading"
+   ],
+   "ruleDescription": "Emphasis used instead of a heading",
+   "errorDetail": null,
+   "errorContext": "Emphasis {MD036}",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* i",
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "e *",
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* s",
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "e *",
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "e **",
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 34,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "_ s",
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "__ s",
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "e __",
+   "errorRange": [
+    26,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 62,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* i",
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 63,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "e *",
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "` inside`",
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`` inside``",
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "` code`",
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "` elements`",
+   "errorRange": [
+    27,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 27,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`` code``",
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "``  ` embedded backtick``",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "``embedded backtick`  ``",
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 38,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "` code {MD038} span`",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 44,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`code span  `",
+   "errorRange": [
+    5,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 53,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "...``code span code span code ```",
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 55,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "```` code {MD038} span code sp...",
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ inside ]",
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ inside ]",
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 60,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ space]",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 60,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[space ]",
+   "errorRange": [
+    32,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 32,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 60,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ space ]",
+   "errorRange": [
+    47,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 47,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 60,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ space ]",
+   "errorRange": [
+    53,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 53,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD040",
+    "fenced-code-language"
+   ],
+   "ruleDescription": "Fenced code blocks should have a language specified",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "```js\ndebugger;\n```\n\n* List {MD032}\n\nInline<hr/>HTML {MD033}\n\nBare <https://example.com> link {MD034}\n\n---\n***\n\n*Emphasis {MD036}*\n\nSpace *inside* emphasis {MD037}\n\nSpace `inside` code span {MD038}\n\nSpace [inside](link) text {MD039}\n\n```\n```\n\nspace ``inside`` code {MD038}\nspace `inside` of `code` elements {MD038}\n`space` inside `of` code `elements` {MD038}\nspace ``inside`` of ``code`` elements {MD038}\n`` ` embedded backtick`` {MD038}\n``embedded backtick` `` {MD038}\n\nsome *space* in *some* emphasis {MD037}\nsome *space* in *some* emphasis {MD037}\nsome *space* in **some** emphasis {MD037}\nsome _space_ in _some_ emphasis {MD037}\nsome __space__ in __some__ emphasis {MD037}\n\nText\ntext `code {MD038}\nspan` text\ntext.\n\nText\ntext `code\nspan` text {MD038}\ntext.\n\n* List {MD032}\n\n---\n\nText\ntext ```code\nspan code\nspan code``` text {MD038}\ntext\ntext text ````code {MD038}\nspan code\nspan```` text\ntext.\n\nText [space](link) text [space](link) text [space](link) text. {MD039}\n\nSpace *inside {MD037}\nmulti-line* emphasis. {MD037}\n\n {MD031:3} {MD035:11} {MD040:21}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false,\n  \"emphasis-style\": false,\n  \"strong-style\": false\n} -->\n"
+}

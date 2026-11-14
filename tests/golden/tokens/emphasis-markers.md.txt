@@ -1,0 +1,171 @@
+atxHeading 1:1-1:19
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:19
+    data 1:3-1:19
+lineEnding 1:19-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-3:35
+  paragraph 3:1-3:35
+    data 3:1-3:9
+    emphasis 3:9-3:14
+      emphasisSequence 3:9-3:10
+      emphasisText 3:10-3:13
+        data 3:10-3:13
+      emphasisSequence 3:13-3:14
+    data 3:14-3:19
+    strong 3:19-3:34
+      strongSequence 3:19-3:21
+      strongText 3:21-3:32
+        data 3:21-3:32
+      strongSequence 3:32-3:34
+    data 3:34-3:35
+lineEnding 3:35-4:1
+lineEndingBlank 4:1-5:1
+content 5:1-5:22
+  paragraph 5:1-5:22
+    data 5:1-5:9
+    emphasis 5:9-5:14
+      emphasisSequence 5:9-5:10
+      emphasisText 5:10-5:13
+        data 5:10-5:13
+      emphasisSequence 5:13-5:14
+    data 5:14-5:22
+lineEnding 5:22-6:1
+lineEndingBlank 6:1-7:1
+content 7:1-8:20
+  paragraph 7:1-8:20
+    data 7:1-7:6
+    codeText 7:6-8:6
+      codeTextSequence 7:6-7:7
+      codeTextData 7:7-7:9
+      lineEnding 7:9-8:1
+      codeTextData 8:1-8:5
+      codeTextSequence 8:5-8:6
+    data 8:6-8:7
+    emphasis 8:7-8:12
+      emphasisSequence 8:7-8:8
+      emphasisText 8:8-8:11
+        data 8:8-8:11
+      emphasisSequence 8:11-8:12
+    data 8:12-8:20
+lineEnding 8:20-9:1
+lineEndingBlank 9:1-10:1
+content 10:1-12:20
+  paragraph 10:1-12:20
+    data 10:1-10:6
+    codeText 10:6-12:6
+      codeTextSequence 10:6-10:7
+      codeTextData 10:7-10:9
+      lineEnding 10:9-11:1
+      codeTextData 11:1-11:5
+      lineEnding 11:5-12:1
+      codeTextData 12:1-12:5
+      codeTextSequence 12:5-12:6
+    data 12:6-12:7
+    emphasis 12:7-12:12
+      emphasisSequence 12:7-12:8
+      emphasisText 12:8-12:11
+        data 12:8-12:11
+      emphasisSequence 12:11-12:12
+    data 12:12-12:20
+lineEnding 12:20-13:1
+lineEndingBlank 13:1-14:1
+content 14:1-14:24
+  paragraph 14:1-14:24
+    data 14:1-14:9
+    strong 14:9-14:16
+      strongSequence 14:9-14:11
+      strongText 14:11-14:14
+        data 14:11-14:14
+      strongSequence 14:14-14:16
+    data 14:16-14:24
+lineEnding 14:24-15:1
+lineEndingBlank 15:1-16:1
+content 16:1-17:22
+  paragraph 16:1-17:22
+    data 16:1-16:6
+    codeText 16:6-17:6
+      codeTextSequence 16:6-16:7
+      codeTextData 16:7-16:9
+      lineEnding 16:9-17:1
+      codeTextData 17:1-17:5
+      codeTextSequence 17:5-17:6
+    data 17:6-17:7
+    strong 17:7-17:14
+      strongSequence 17:7-17:9
+      strongText 17:9-17:12
+        data 17:9-17:12
+      strongSequence 17:12-17:14
+    data 17:14-17:22
+lineEnding 17:22-18:1
+lineEndingBlank 18:1-19:1
+content 19:1-21:22
+  paragraph 19:1-21:22
+    data 19:1-19:6
+    codeText 19:6-21:6
+      codeTextSequence 19:6-19:7
+      codeTextData 19:7-19:9
+      lineEnding 19:9-20:1
+      codeTextData 20:1-20:5
+      lineEnding 20:5-21:1
+      codeTextData 21:1-21:5
+      codeTextSequence 21:5-21:6
+    data 21:6-21:7
+    strong 21:7-21:14
+      strongSequence 21:7-21:9
+      strongText 21:9-21:12
+        data 21:9-21:12
+      strongSequence 21:12-21:14
+    data 21:14-21:22
+lineEnding 21:22-22:1
+lineEndingBlank 22:1-23:1
+htmlFlow 23:1-23:36
+  content 23:1-23:36
+    paragraph 23:1-23:36
+      htmlText 23:1-23:4
+        htmlTextData 23:1-23:4
+      data 23:4-23:9
+      strong 23:9-23:19
+        strongSequence 23:9-23:11
+        strongText 23:11-23:17
+          data 23:11-23:17
+        strongSequence 23:17-23:19
+      data 23:19-23:20
+      emphasis 23:20-23:24
+        emphasisSequence 23:20-23:21
+        emphasisText 23:21-23:23
+          data 23:21-23:23
+        emphasisSequence 23:23-23:24
+      data 23:24-23:32
+      htmlText 23:32-23:36
+        htmlTextData 23:32-23:36
+lineEnding 23:36-24:1
+lineEndingBlank 24:1-25:1
+htmlFlow 25:1-27:5
+  content 25:1-27:5
+    paragraph 25:1-27:5
+      htmlText 25:1-25:4
+        htmlTextData 25:1-25:4
+      lineEnding 25:4-26:1
+      data 26:1-26:6
+      strong 26:6-26:16
+        strongSequence 26:6-26:8
+        strongText 26:8-26:14
+          data 26:8-26:14
+        strongSequence 26:14-26:16
+      data 26:16-26:17
+      emphasis 26:17-26:21
+        emphasisSequence 26:17-26:18
+        emphasisText 26:18-26:20
+          data 26:18-26:20
+        emphasisSequence 26:20-26:21
+      data 26:21-26:29
+      lineEnding 26:29-27:1
+      htmlText 27:1-27:5
+        htmlTextData 27:1-27:5
+lineEnding 27:5-28:1
+lineEndingBlank 28:1-29:1
+htmlFlow 29:1-29:65
+  htmlFlowData 29:1-29:65
+lineEnding 29:65-30:1

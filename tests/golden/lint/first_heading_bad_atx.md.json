@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+}

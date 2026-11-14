@@ -1,0 +1,221 @@
+{
+ "errors": [
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 5; Actual: 6",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    8
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 3; Actual: 4",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    6
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 18,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 3; Actual: 4",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    6
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 5; Actual: 6",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    8
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 3; Actual: 4",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    6
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 3; Actual: 4",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    6
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 5; Actual: 7",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    9
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2,
+    "insertText": ""
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# List Indentation start_indent/no indent\n\n * item 1\n * item 2\n   * item 2.1\n   * item 2.2\n     * item 2.2.1\n   * item 2.3\n     * item 2.3.1 {MD007}\n * item 3\n * item 4 {MD005} {MD007}\n\nText\n\n * item 1 {MD007}\n * item 2 {MD007}\n   * item 2.1 {MD007}\n   * item 2.2 {MD007}\n     * item 2.2.1 {MD007}\n\nText\n\n * item 1\n * item 2\n   * item 2.1 {MD007}\n   * item 2.2 {MD007}\n     * item 2.2.1 {MD007}\n\n<!-- markdownlint-configure-file {\n  \"ul-indent\": {\n    \"start_indented\": true,\n    \"start_indent\": 1\n  }\n} -->\n"
+}

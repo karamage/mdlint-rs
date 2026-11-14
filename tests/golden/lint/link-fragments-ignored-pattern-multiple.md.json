@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Link Fragments Ignored Pattern Multiple\n\n## Heading\n\n[Present](#heading)\n\n[Ignored](#ignored)\n\n[Missing](#missing)\n\n<!-- markdownlint-configure-file {\n  \"link-fragments\": {\n    \"ignored_pattern\": \"^igno|^missing$\"\n  }\n} -->\n"
+}

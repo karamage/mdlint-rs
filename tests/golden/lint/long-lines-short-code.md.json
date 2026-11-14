@@ -1,0 +1,53 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 92",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    12
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 30; Actual: 46",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    16
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 30; Actual: 47",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    17
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Long Lines, Short Code\n\nText text text text text text text text text text text text text text text\n\nText text text text text text text text text text text text text text text text text {MD013}\n\nText\n\n    Code code code code\n\nText\n\n    Code code code code code code code {MD013}\n\nText\n\n```text\nCode code code code code\n```\n\nText\n\n```text\nCode code code code code code code code {MD013}\n```\n\n<!-- markdownlint-configure-file {\n  \"line-length\": {\n    \"code_block_line_length\": 30\n  },\n  \"code-block-style\": false\n} -->\n"
+}

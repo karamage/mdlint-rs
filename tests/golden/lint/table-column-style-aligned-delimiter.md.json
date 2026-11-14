@@ -1,0 +1,213 @@
+{
+ "errors": [
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for option \"aligned_delimiter\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for option \"aligned_delimiter\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for option \"aligned_delimiter\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 36,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for option \"aligned_delimiter\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 50,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for option \"aligned_delimiter\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 58,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for option \"aligned_delimiter\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 72,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for option \"aligned_delimiter\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 72,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for option \"aligned_delimiter\"",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 72,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for option \"aligned_delimiter\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 80,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for option \"aligned_delimiter\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 94,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for option \"aligned_delimiter\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 94,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for option \"aligned_delimiter\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 102,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for option \"aligned_delimiter\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Table Column Style - Aligned Delimiter\n\n## Aligned / Edge Pipes\n\n| Heading | Heading   | Heading |\n| ------- | --------- | ------- |\n| Text    | Text text | Text    |\n| Text    | Text text | Text    |\n| Text    | Text text | Text    |\n\n## Aligned / No Edge Pipes\n\nHeading | Heading   | Heading\n------- | --------- | -------\nText    | Text text | Text\nText    | Text text | Text\nText    | Text text | Text\n\n## Compact / Edge Pipes\n\n| Heading | Heading | Heading |\n| ------- | ------- | ------- |\n| Text | Text text | Text |\n| Text text | Text text text | Text |\n| Text | Text | Text |\n\n| Heading | Heading | Heading |\n| - | - | - |\n| Text | Text text | Text |\n| Text text | Text text text | Text |\n| Text | Text | Text |\n\n{MD060:-5}\n\n| Heading | Heading | Heading |\n| ------- | -------- | ------ |\n| Text text | Text text text | Text |\n\n{MD060:-3}\n\n## Compact / No Edge Pipes\n\nHeading | Heading | Heading\n------- | ------- | -------\nText | Text text | Text\nText text | Text text text | Text\nText | Text | Text\n\nHeading | Heading | Heading\n-- | -- | --\nText | Text text | Text\nText text | Text text text | Text\nText | Text | Text\n\n{MD060:-5}\n\nHeading | Heading | Heading\n------- | -------- | ------\nText text | Text text text | Text\n\n{MD060:-3}\n\n## Tight / Edge Pipes\n\n|Heading|Heading|Heading|\n|-------|-------|-------|\n|Text|Text text|Text|\n|Text text|Text text text|Text|\n|Text|Text|Text|\n\n|Heading|Heading|Heading|\n|--|--|--|\n|Text|Text text|Text|\n|Text text|Text text text|Text|\n|Text|Text|Text|\n\n{MD060:-5}\n\n|Heading|Heading|Heading|\n|-------|--------|------|\n|Text text|Text text text|Text|\n\n{MD060:-3}\n\n## Tight / No Edge Pipes\n\nHeading|Heading|Heading\n-------|-------|-------\nText|Text text|Text\nText text|Text text text|Text\nText|Text|Text\n\nHeading|Heading|Heading\n--|--|--\nText|Text text|Text\nText text|Text text text|Text\nText|Text|Text\n\n{MD060:-5}\n\nHeading|Heading|Heading\n-------|--------|------\nText text|Text text text|Text\n\n{MD060:-3}\n\n<!-- markdownlint-configure-file {\n  \"table-column-style\": {\n    \"aligned_delimiter\": true\n  },\n  \"table-pipe-style\": false\n} -->\n"
+}

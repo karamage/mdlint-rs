@@ -1,0 +1,74 @@
+atxHeading 1:1-1:2
+  atxHeadingSequence 1:1-1:2
+lineEnding 1:2-2:1
+lineEndingBlank 2:1-3:1
+listUnordered 3:1-3:2
+  listItemPrefix 3:1-3:2
+    listItemMarker 3:1-3:2
+lineEnding 3:2-4:1
+content 4:1-4:34
+  paragraph 4:1-4:34
+    data 4:1-4:34
+lineEnding 4:34-5:1
+lineEndingBlank 5:1-6:1
+listOrdered 6:1-6:3
+  listItemPrefix 6:1-6:3
+    listItemValue 6:1-6:2
+    listItemMarker 6:2-6:3
+lineEnding 6:3-7:1
+content 7:1-7:34
+  paragraph 7:1-7:34
+    data 7:1-7:34
+lineEnding 7:34-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-10:18
+  paragraph 9:1-10:18
+    data 9:1-9:3
+    lineEnding 9:3-10:1
+    data 10:1-10:18
+lineEnding 10:18-11:1
+lineEndingBlank 11:1-12:1
+content 12:1-13:18
+  paragraph 12:1-13:18
+    data 12:1-12:4
+    lineEnding 12:4-13:1
+    data 13:1-13:18
+lineEnding 13:18-14:1
+lineEndingBlank 14:1-15:1
+listUnordered 15:1-15:4
+  listItemPrefix 15:1-15:3
+    listItemMarker 15:1-15:2
+    listItemPrefixWhitespace 15:2-15:3
+  content 15:3-15:4
+    paragraph 15:3-15:4
+      data 15:3-15:4
+lineEnding 15:4-16:1
+lineEndingBlank 16:1-17:1
+listOrdered 17:1-17:5
+  listItemPrefix 17:1-17:4
+    listItemValue 17:1-17:2
+    listItemMarker 17:2-17:3
+    listItemPrefixWhitespace 17:3-17:4
+  content 17:4-17:5
+    paragraph 17:4-17:5
+      data 17:4-17:5
+lineEnding 17:5-18:1
+lineEndingBlank 18:1-19:1
+listUnordered 19:1-19:13
+  listItemPrefix 19:1-19:4
+    listItemMarker 19:1-19:2
+    listItemPrefixWhitespace 19:2-19:4
+  content 19:4-19:13
+    paragraph 19:4-19:13
+      data 19:4-19:13
+lineEnding 19:13-20:1
+lineEndingBlank 20:1-21:1
+listOrdered 21:1-21:14
+  listItemPrefix 21:1-21:5
+    listItemValue 21:1-21:2
+    listItemMarker 21:2-21:3
+    listItemPrefixWhitespace 21:3-21:5
+  content 21:5-21:14
+    paragraph 21:5-21:14
+      data 21:5-21:14
+lineEnding 21:14-22:1

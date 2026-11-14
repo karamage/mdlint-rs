@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Lists with Commented Items\n\nText\n\n- item <!-- comment -->\n- item <!-- comment -->\n<!--\n  - commented subitem: description\n  - commented subitem: description\n-->\n- item <!-- comment -->\n- item <!-- comment -->\n\nText\n\n- item <!-- comment -->\n- item <!-- comment -->\n<!-- - commented subitem: description\n     - commented subitem: description -->\n- item <!-- comment -->\n- item <!-- comment -->\n\nText\n\n- item <!-- comment -->\n<!-- - commented subitem: description -->\n- item <!-- comment -->\n\nText\n\n- item <!-- comment -->\n- item <!-- comment -->\n<!-- - commented subitem: description -->\n<!-- - commented subitem: description -->\n- item <!-- comment -->\n- item <!-- comment -->\n\nText\n"
+}

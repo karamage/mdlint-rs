@@ -1,0 +1,215 @@
+{
+ "errors": [
+  {
+   "lineNumber": 1,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 1; Actual: 0; Below",
+   "errorContext": "# Heading",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 2,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 1,
+   "ruleNames": [
+    "MD023",
+    "heading-start-left"
+   ],
+   "ruleDescription": "Headings must start at the beginning of the line",
+   "errorDetail": null,
+   "errorContext": " # Heading",
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 4,
+   "ruleNames": [
+    "MD024",
+    "no-duplicate-heading"
+   ],
+   "ruleDescription": "Multiple headings with the same content",
+   "errorDetail": null,
+   "errorContext": "Heading",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 4,
+   "ruleNames": [
+    "MD025",
+    "single-title",
+    "single-h1"
+   ],
+   "ruleDescription": "Multiple top-level headings in the same document",
+   "errorDetail": null,
+   "errorContext": "Heading",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: '.'",
+   "errorContext": null,
+   "errorRange": [
+    27,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 27,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">  Multiple spaces {MD027}",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": "> >  Multiple spaces, multiple...",
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": "> > >  Multiple spaces, multip...",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">  > > Multiple spaces, multip...",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD028",
+    "no-blanks-blockquote"
+   ],
+   "ruleDescription": "Blank line inside blockquote",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 2; Actual: 3; Style: 1/2/3",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "2"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD030",
+    "list-marker-space"
+   ],
+   "ruleDescription": "Spaces after list markers",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading\n\nText\n\n# Heading\n\n## Another heading {MD026}\n\n> Multiple spaces {MD027}\n\n> Blank line above\n\n1. Alpha\n2. Beta {MD029} {MD030}\n\n> > Multiple spaces, multiple blockquotes {MD027}\n> >\n> > > Multiple spaces, multiple blockquotes {MD027}\n> > >\n> > > Multiple spaces, multiple blockquotes {MD027}\n\n{MD022:1} {MD023:1} {MD024:4} {MD025:4} {MD028:9}\n"
+}

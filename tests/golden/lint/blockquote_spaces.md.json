@@ -1,0 +1,233 @@
+{
+ "errors": [
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">  Foo {MD027}",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">  Bar {MD027}",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">  *foo* {MD027}",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">  **bar** {MD027}",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">   \"Baz\" {MD027}",
+   "errorRange": [
+    3,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">   `qux` {MD027}",
+   "errorRange": [
+    3,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">  Foo {MD027}",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">  Bar {MD027}",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": " >  Text {MD027}",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 37,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": "  >  Text {MD027}",
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": "   >  Text {MD027}",
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">  ",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# blockquote_spaces\n\nSome text\n\n> Hello world\n> Foo {MD027}\n> Bar {MD027}\n\nThis tests other things embedded in the blockquote:\n\n- foo\n\n> *Hello world*\n> *foo* {MD027}\n> **bar** {MD027}\n> \"Baz\" {MD027}\n> `qux` {MD027}\n> *foo* more text\n> **bar** more text\n> 'baz' more text\n> `qux` more text\n>\n> - foo\n\nTest the first line being indented too much:\n\n> Foo {MD027}\n> Bar {MD027}\n> Baz\n\nTest spaces before the blockquote:\n\n > Text {MD027}\n\nText\n\n  > Text {MD027}\n\nText\n\n   > Text {MD027}\n\nTest nothing in the blockquote:\n\n<!-- markdownlint-disable no-trailing-spaces -->\n\n> \n{MD027:-1}\n\n<!-- markdownlint-disable code-block-style -->\n\n> Blockquoted code blocks:\n>\n>     Code\n>     Code\n>      Code\n>\n> ```text\n> Code\n> Code\n>  Code\n> ```\n"
+}

@@ -1,0 +1,254 @@
+atxHeading 1:1-1:27
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:27
+    data 1:3-1:27
+lineEnding 1:27-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-3:5
+  paragraph 3:1-3:5
+    data 3:1-3:5
+lineEnding 3:5-4:1
+lineEndingBlank 4:1-5:1
+listUnordered 5:1-8:5
+  listItemPrefix 5:1-5:3
+    listItemMarker 5:1-5:2
+    listItemPrefixWhitespace 5:2-5:3
+  content 5:3-5:7
+    paragraph 5:3-5:7
+      data 5:3-5:7
+  lineEnding 5:7-6:3
+  listItemIndent 6:1-6:3
+  mathFlow 6:3-8:5
+    mathFlowFence 6:3-6:5
+      mathFlowFenceSequence 6:3-6:5
+    lineEnding 6:5-7:1
+    listItemIndent 7:1-7:3
+    mathFlowValue 7:3-7:11
+    lineEnding 7:11-8:1
+    listItemIndent 8:1-8:3
+    mathFlowFence 8:3-8:5
+      mathFlowFenceSequence 8:3-8:5
+lineEnding 8:5-9:1
+lineEndingBlank 9:1-10:1
+content 10:1-10:5
+  paragraph 10:1-10:5
+    data 10:1-10:5
+lineEnding 10:5-11:1
+lineEndingBlank 11:1-12:1
+listUnordered 12:1-16:5
+  listItemPrefix 12:1-12:3
+    listItemMarker 12:1-12:2
+    listItemPrefixWhitespace 12:2-12:3
+  content 12:3-12:7
+    paragraph 12:3-12:7
+      data 12:3-12:7
+  lineEnding 12:7-13:1
+  lineEndingBlank 13:1-14:1
+  listItemIndent 14:1-14:3
+  mathFlow 14:3-16:5
+    mathFlowFence 14:3-14:5
+      mathFlowFenceSequence 14:3-14:5
+    lineEnding 14:5-15:1
+    listItemIndent 15:1-15:3
+    mathFlowValue 15:3-15:11
+    lineEnding 15:11-16:1
+    listItemIndent 16:1-16:3
+    mathFlowFence 16:3-16:5
+      mathFlowFenceSequence 16:3-16:5
+lineEnding 16:5-17:1
+lineEndingBlank 17:1-18:1
+content 18:1-18:5
+  paragraph 18:1-18:5
+    data 18:1-18:5
+lineEnding 18:5-19:1
+lineEndingBlank 19:1-20:1
+listUnordered 20:1-25:5
+  listItemPrefix 20:1-20:3
+    listItemMarker 20:1-20:2
+    listItemPrefixWhitespace 20:2-20:3
+  content 20:3-20:7
+    paragraph 20:3-20:7
+      data 20:3-20:7
+  lineEnding 20:7-21:1
+  lineEndingBlank 21:1-22:1
+  listItemIndent 22:1-22:3
+  mathFlow 22:3-25:5
+    mathFlowFence 22:3-22:5
+      mathFlowFenceSequence 22:3-22:5
+    lineEnding 22:5-23:1
+    listItemIndent 23:1-23:3
+    mathFlowValue 23:3-23:11
+    lineEnding 23:11-24:1
+    listItemIndent 24:1-24:3
+    mathFlowValue 24:3-24:11
+    lineEnding 24:11-25:1
+    listItemIndent 25:1-25:3
+    mathFlowFence 25:3-25:5
+      mathFlowFenceSequence 25:3-25:5
+lineEnding 25:5-26:1
+lineEndingBlank 26:1-27:1
+content 27:1-27:5
+  paragraph 27:1-27:5
+    data 27:1-27:5
+lineEnding 27:5-28:1
+lineEndingBlank 28:1-29:1
+listUnordered 29:1-32:5
+  listItemPrefix 29:1-29:3
+    listItemMarker 29:1-29:2
+    listItemPrefixWhitespace 29:2-29:3
+  content 29:3-29:7
+    paragraph 29:3-29:7
+      data 29:3-29:7
+  lineEnding 29:7-30:1
+  lineEndingBlank 30:1-31:1
+  listItemIndent 31:1-31:3
+  mathFlow 31:3-32:5
+    mathFlowFence 31:3-31:5
+      mathFlowFenceSequence 31:3-31:5
+    lineEnding 31:5-32:1
+    listItemIndent 32:1-32:3
+    mathFlowFence 32:3-32:5
+      mathFlowFenceSequence 32:3-32:5
+lineEnding 32:5-33:1
+lineEndingBlank 33:1-34:1
+content 34:1-34:5
+  paragraph 34:1-34:5
+    data 34:1-34:5
+lineEnding 34:5-35:1
+lineEndingBlank 35:1-36:1
+listUnordered 36:1-44:7
+  listItemPrefix 36:1-36:3
+    listItemMarker 36:1-36:2
+    listItemPrefixWhitespace 36:2-36:3
+  content 36:3-36:7
+    paragraph 36:3-36:7
+      data 36:3-36:7
+  lineEnding 36:7-37:1
+  lineEndingBlank 37:1-38:1
+  listItemPrefix 38:1-38:3
+    listItemMarker 38:1-38:2
+    listItemPrefixWhitespace 38:2-38:3
+  content 38:3-38:7
+    paragraph 38:3-38:7
+      data 38:3-38:7
+  lineEnding 38:7-39:1
+  lineEndingBlank 39:1-40:1
+  listItemIndent 40:1-40:3
+  mathFlow 40:3-42:5
+    mathFlowFence 40:3-40:5
+      mathFlowFenceSequence 40:3-40:5
+    lineEnding 40:5-41:1
+    listItemIndent 41:1-41:3
+    mathFlowValue 41:3-41:11
+    lineEnding 41:11-42:1
+    listItemIndent 42:1-42:3
+    mathFlowFence 42:3-42:5
+      mathFlowFenceSequence 42:3-42:5
+  lineEnding 42:5-43:1
+  lineEndingBlank 43:1-44:1
+  listItemPrefix 44:1-44:3
+    listItemMarker 44:1-44:2
+    listItemPrefixWhitespace 44:2-44:3
+  content 44:3-44:7
+    paragraph 44:3-44:7
+      data 44:3-44:7
+lineEnding 44:7-45:1
+lineEndingBlank 45:1-46:1
+content 46:1-46:5
+  paragraph 46:1-46:5
+    data 46:1-46:5
+lineEnding 46:5-47:1
+lineEndingBlank 47:1-48:1
+listUnordered 48:1-50:5
+  listItemPrefix 48:1-48:3
+    listItemMarker 48:1-48:2
+    listItemPrefixWhitespace 48:2-48:3
+  mathFlow 48:3-50:5
+    mathFlowFence 48:3-48:5
+      mathFlowFenceSequence 48:3-48:5
+    lineEnding 48:5-49:1
+    listItemIndent 49:1-49:3
+    mathFlowValue 49:3-49:11
+    lineEnding 49:11-50:1
+    listItemIndent 50:1-50:3
+    mathFlowFence 50:3-50:5
+      mathFlowFenceSequence 50:3-50:5
+lineEnding 50:5-51:1
+lineEndingBlank 51:1-52:1
+content 52:1-52:5
+  paragraph 52:1-52:5
+    data 52:1-52:5
+lineEnding 52:5-53:1
+lineEndingBlank 53:1-54:1
+listUnordered 54:1-54:13
+  listItemPrefix 54:1-54:3
+    listItemMarker 54:1-54:2
+    listItemPrefixWhitespace 54:2-54:3
+  content 54:3-54:13
+    paragraph 54:3-54:13
+      mathText 54:3-54:13
+        mathTextSequence 54:3-54:4
+        mathTextData 54:4-54:12
+        mathTextSequence 54:12-54:13
+lineEnding 54:13-55:1
+lineEndingBlank 55:1-56:1
+content 56:1-56:5
+  paragraph 56:1-56:5
+    data 56:1-56:5
+lineEnding 56:5-57:1
+lineEndingBlank 57:1-58:1
+listUnordered 58:1-59:13
+  listItemPrefix 58:1-58:3
+    listItemMarker 58:1-58:2
+    listItemPrefixWhitespace 58:2-58:3
+  content 58:3-58:7
+    paragraph 58:3-58:7
+      data 58:3-58:7
+  lineEnding 58:7-59:1
+  listItemPrefix 59:1-59:3
+    listItemMarker 59:1-59:2
+    listItemPrefixWhitespace 59:2-59:3
+  content 59:3-59:13
+    paragraph 59:3-59:13
+      mathText 59:3-59:13
+        mathTextSequence 59:3-59:4
+        mathTextData 59:4-59:12
+        mathTextSequence 59:12-59:13
+lineEnding 59:13-60:1
+lineEndingBlank 60:1-61:1
+content 61:1-61:5
+  paragraph 61:1-61:5
+    data 61:1-61:5
+lineEnding 61:5-62:1
+lineEndingBlank 62:1-63:1
+listUnordered 63:1-65:7
+  listItemPrefix 63:1-63:3
+    listItemMarker 63:1-63:2
+    listItemPrefixWhitespace 63:2-63:3
+  content 63:3-63:7
+    paragraph 63:3-63:7
+      data 63:3-63:7
+  lineEnding 63:7-64:1
+  listItemPrefix 64:1-64:3
+    listItemMarker 64:1-64:2
+    listItemPrefixWhitespace 64:2-64:3
+  content 64:3-64:13
+    paragraph 64:3-64:13
+      mathText 64:3-64:13
+        mathTextSequence 64:3-64:4
+        mathTextData 64:4-64:12
+        mathTextSequence 64:12-64:13
+  lineEnding 64:13-65:1
+  listItemPrefix 65:1-65:3
+    listItemMarker 65:1-65:2
+    listItemPrefixWhitespace 65:2-65:3
+  content 65:3-65:7
+    paragraph 65:3-65:7
+      data 65:3-65:7
+lineEnding 65:7-66:1
+lineEndingBlank 66:1-67:1
+content 67:1-67:5
+  paragraph 67:1-67:5
+    data 67:1-67:5
+lineEnding 67:5-68:1

@@ -1,0 +1,31 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD003",
+    "heading-style"
+   ],
+   "ruleDescription": "Heading style",
+   "errorDetail": "Expected: atx_closed; Actual: atx",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD003",
+    "heading-style"
+   ],
+   "ruleDescription": "Heading style",
+   "errorDetail": "Expected: atx_closed; Actual: setext",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading 1 #\n\n## Heading 2 {MD003}\n\nHeading 3 {MD003}\n-----------------\n\n<!-- markdownlint-configure-file {\n  \"heading-style\": {\n    \"style\": \"atx_closed\"\n  }\n} -->\n"
+}

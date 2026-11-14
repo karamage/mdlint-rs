@@ -1,0 +1,18 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD043",
+    "required-headings"
+   ],
+   "ruleDescription": "Required heading structure",
+   "errorDetail": "Expected: # Second; Actual: # Third {MD043}",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# First\n\n# Third {MD043}\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"# First\",\n      \"^\",\n      \"# Second\"\n    ]\n  },\n  \"single-title\": false\n} -->\n"
+}

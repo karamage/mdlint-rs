@@ -1,0 +1,105 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 34,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Proper names in links\n\nJavaScript {MD044}\n\nLearn about JavaScript here: https://example.com/javascript/about\n\nLearn about JavaScript here: <https://example.com/javascript/about>\n\nLearn about [JavaScript](https://example.com/javascript/about).\n\nLearn about [JavaScript](wiki/javascript/about).\n\nLearn about [JavaScript](wiki/javascript).\n\nLearn about [JavaScript](javascript/about).\n\nLearn about [JavaScript](javascript).\n\nLearn about [JavaScript][js].\n\nLearn about [JavaScript][example-js].\n\nLearn about [JavaScript][javascript].\n\nLearn about [JavaScript][js]. {MD044}\n\nLearn about [JavaScript][example-js]. {MD044}\n\nLearn about [JavaScript]. {MD044}\n\n[js]: https://example.com/javascript/about\n [example-js]: javascript\n   [javascript]: https://example.com/js\n    [JavaScript]: https://example.com/js {MD044}\n\n<!-- markdownlint-configure-file {\n  \"proper-names\": {\n    \"names\": [\n      \"JavaScript\"\n    ]\n  },\n  \"no-bare-urls\": false\n} -->\n"
+}

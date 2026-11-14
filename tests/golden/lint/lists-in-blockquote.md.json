@@ -1,0 +1,1393 @@
+{
+ "errors": [
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 64,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 65,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 66,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 67,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 68,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 69,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 70,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 71,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 72,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 76,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 77,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 78,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 79,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 85,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 86,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 89,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 90,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 91,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 96,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 97,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 98,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 99,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 100,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 122,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 123,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 140,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 141,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 67,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 7; Actual: 8",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    10
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 68,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 5; Actual: 6",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 72,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 9; Actual: 10",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    12
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 79,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 8; Actual: 9",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    11
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 86,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 6; Actual: 7",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 6; Actual: 7",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 90,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 8; Actual: 9",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    11
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 91,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 8; Actual: 9",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    11
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 97,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 6; Actual: 7",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 98,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 6; Actual: 7",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 100,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 8; Actual: 9",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    11
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 8; Actual: 9",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    11
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 106,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 109,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 2; Actual: 3",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 114,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 116,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 2; Actual: 3",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 185,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 4; Actual: 5",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    7
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 188,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 6; Actual: 7",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 67,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 2; Actual: 3",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 68,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 0; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    8
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 72,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 4; Actual: 5",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    12
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 79,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 2; Actual: 3",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    11
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 185,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 0; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    7
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 188,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 2; Actual: 3",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    9
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 68,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": "   >  * Item {MD004} {MD005} {...",
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 86,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": "  >  > - Item {MD004} {MD005} ...",
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 90,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": "  > >  > - Item {MD004} {MD005...",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 91,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": "  >  > > - Item {MD004} {MD005...",
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 97,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": "  >  > - Item {MD004} {MD005} ...",
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 100,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": "  > >  > - Item {MD004} {MD005...",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": "  >  > > - Item {MD004} {MD005...",
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 185,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": "  >  + list in blockquote {MD0...",
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD030",
+    "list-marker-space"
+   ],
+   "ruleDescription": "Spaces after list markers",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD030",
+    "list-marker-space"
+   ],
+   "ruleDescription": "Spaces after list markers",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 60,
+   "ruleNames": [
+    "MD030",
+    "list-marker-space"
+   ],
+   "ruleDescription": "Spaces after list markers",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 66,
+   "ruleNames": [
+    "MD030",
+    "list-marker-space"
+   ],
+   "ruleDescription": "Spaces after list markers",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 78,
+   "ruleNames": [
+    "MD030",
+    "list-marker-space"
+   ],
+   "ruleDescription": "Spaces after list markers",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> + Item {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 53,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> + Item {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 54,
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 96,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> > - Item {MD004} {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "  > >\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 98,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> > - Item {MD004} {MD005} {MD...",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 99,
+    "insertText": "   > >\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 99,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> > > - Item {MD004} {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "  > > >\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 114,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> + Item {MD005} {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 115,
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 115,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": ">>+ Item {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": ">>\n"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Lists in Blockquote\n\n> 1. The simplest ordered list in blockquote\n\nText\n\n> + The simplest unordered list in blockquote\n\nText\n\n>1. Item\n\nText\n\n>+ Item\n\nText\n\n>1. Item {MD030}\n\nText\n\n>+ Item {MD030}\n\nText\n\n> 1. Item\n>    1. Item\n\nText\n\n> + Item {MD004}\n>   + Item {MD004}\n\nText\n\n> Text\n>\n> + Item\n> + Item\n>\n> Text\n\nText\n\n> Text\n>\n> + Item {MD032}\n> + Item\n\nText\n\n> + Item\n> + Item {MD032}\n>\n> ---\n\nText\n\n   > 1. Item\n   >    1. Item\n   >    1. Item {MD030}\n\nText\n\n   > + Item {MD004}\n   >   + Item {MD004}\n   >   + Item {MD004} {MD030}\n   >   + Item {MD004} {MD005} {MD007}\n   > + Item {MD004} {MD005} {MD007} {MD027}\n   > + Item {MD004}\n   >   + Item {MD004}\n   >     + Item {MD004}\n   >     + Item {MD004} {MD005} {MD007}\n\nText\n\n  > > + Item {MD004}\n  > >   + Item {MD004}\n  > >   + Item {MD004} {MD030}\n  > >   + Item {MD004} {MD005} {MD007}\n\nText\n\n  > Text\n  >\n  > > + Item {MD004}\n  > > + Item {MD004} {MD005} {MD027}\n   > > + Item {MD004} {MD005}\n   > >\n  > > > + Item {MD004}\n  > > > + Item {MD004} {MD005} {MD027}\n  > > > + Item {MD004} {MD005} {MD027}\n\nText\n\n  > Text\n  > >\n  > > + Item {MD004} {MD032}\n  > > + Item {MD004} {MD005} {MD027}\n   > > + Item {MD004} {MD005} {MD032}\n  > > >\n  > > > + Item {MD004} {MD032}\n  > > > + Item {MD004} {MD005} {MD027}\n  > > > + Item {MD004} {MD005} {MD027}\n\nText\n\n>+ Item\n> + Item {MD005}\n>>\n>>+ Item\n>> + Item {MD005}\n\nText\n\n>+ Item\n> + Item {MD005} {MD032}\n>>\n>>+ Item {MD032}\n>> + Item {MD005}\n\nText\n\n> Quoted text\n>\n> + A list {MD004}\n> + of items {MD004}\n>\n> More quoted text\n\nText\n\n> Quoted text\n>\n> > + A list\n> > + of items\n>\n> More quoted text\n\nText\n\n> Quoted text\n>\n> > + A list {MD004}\n> > + of items {MD004}\n> >\n> > More quoted text\n\nText\n\n+ List\n  > blockquote in list\n  >\n  > + list in blockquote in list\n\nText\n\n+ List\n  Text\n\n  > + list in blockquote\n  > + list in blockquote\n\n  Text\n\n  > + list in blockquote\n\n  Text\n+ List\n\n  Text\n\n  > + list in blockquote\n\n  Text\n+ List\n\n  > + list in blockquote\n  >   + sublist in blockquote\n  > + list in blockquote\n  >   + sublist in blockquote\n\nText\n\n+ List\n  Text\n\n  > + list in blockquote\n  > + list in blockquote {MD005} {MD007} {MD027}\n  > + list in blockquote\n  >   + sublist in blockquote\n  >   + sublist in blockquote {MD005} {MD007}\n"
+}

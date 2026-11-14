@@ -1,0 +1,139 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 5",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "n *",
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "n *",
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "n *",
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "n *",
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`in `",
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`in `",
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading\n\nhard tab {MD010}\n\nspace *in* emphasis {MD037}\n\nspace `in ` code\n\n<!-- markdownlint-disable no-hard-tabs -->\n\nhard\ttab\n\nspace *in* emphasis {MD037}\n\nspace `in ` code\n\n<!-- markdownlint-enable no-space-in-code -->\n\nhard\ttab\n\nspace *in* emphasis {MD037}\n\nspace `in` code {MD038}\n\n<!-- markdownlint-enable-file no-hard-tabs -->\n<!-- markdownlint-disable-file no-space-in-code -->\n\nhard\ttab\n\nspace *in* emphasis {MD037}\n\nspace `in` code {MD038}\n\n<!-- markdownlint-configure-file {\n  \"no-hard-tabs\": false\n} -->\n"
+}

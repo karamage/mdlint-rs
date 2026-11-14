@@ -1,0 +1,31 @@
+{
+ "errors": [
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD036",
+    "no-emphasis-as-heading"
+   ],
+   "ruleDescription": "Emphasis used instead of a heading",
+   "errorDetail": null,
+   "errorContext": "Emphasis as heading {MD036}",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD036",
+    "no-emphasis-as-heading"
+   ],
+   "ruleDescription": "Emphasis used instead of a heading",
+   "errorDetail": null,
+   "errorContext": "Emphasis as heading {MD036}",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Simplified examples from issue #26\n\n* Item\n* **Emphasized item**\n* Item\n\n_Emphasis as heading {MD036}_\n\n1. **Emphasized item**\n   * Item\n   * Item\n1. **Emphasized item**\n   * Item\n   * **Emphasized item**\n     * Item\n\n**Emphasis as heading {MD036}**\n"
+}

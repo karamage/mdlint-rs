@@ -1,0 +1,45 @@
+{
+ "errors": [
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "<https://example.com>",
+   "errorRange": [
+    6,
+    21
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 21,
+    "insertText": "[https://example.com](https://example.com)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 50,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "<user@example.com>",
+   "errorRange": [
+    6,
+    18
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 18,
+    "insertText": "[user@example.com](user@example.com)"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Link Style No URL Inline Not Possible\n\nText [https://example.com](https://example.com) text\n\nText ![https://example.com](https://example.com) text\n\nText [https://example.com](<https://example.com>) text\n\nText ![https://example.com](<https://example.com>) text\n\nText [https://example.com](https://example.com/page \"title\") text\n\nText ![https://example.com](https://example.com/page \"title\") text\n\nText [https://example.com](https://example.com \"title\") text\n\nText ![https://example.com](https://example.com \"title\") text\n\nText [https://example.com][url] text\n\nText ![https://example.com][url] text\n\nText [https://example.com][url-title] text\n\nText ![https://example.com][url-title] text\n\nText [https://example.com](https://example.com) text {MD054}\n\n[url]: https://example.com\n[url-title]: https://example.com \"title\"\n\nText [link](https://example.com) text\n\nText ![link](https://example.com) text\n\nText [link][url] text\n\nText ![link][url] text\n\nText [url][] text\n\nText ![url][] text\n\nText [url] text\n\nText ![url] text\n\nText [file.md](file.md) text\n\nText [user@example.com](user@example.com) text {MD054}\n\nText [user@example.com](user@example.com) text\n\nText [user@example.com][email] text\n\nText [email][] text\n\nText [email] text\n\n[email]: user@example.com\n\n<!-- markdownlint-configure-file {\n  \"descriptive-link-text\": false,\n  \"link-image-style\": {\n    \"autolink\": false,\n    \"url_inline\": false\n  }\n} -->\n"
+}

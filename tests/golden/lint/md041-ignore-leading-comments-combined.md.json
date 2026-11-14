@@ -1,0 +1,24 @@
+{
+ "errors": [
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 5",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    5
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 5
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading # <!-- markdownlint-disable no-hard-tabs -->\n\nText text text\n\nEmbedded\ttab\n\nText text text\n\nTrailing space {MD009}\n\nText text text\n\n<!-- markdownlint-configure-file {\n  \"first-line-h1\": true\n} -->\n"
+}

@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# MD052 Invalid Range Bug\n\n* [0, N)\n* `inputs[0][d]`\n* `inputs[k]`\n"
+}

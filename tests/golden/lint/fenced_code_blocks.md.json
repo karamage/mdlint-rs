@@ -1,0 +1,31 @@
+{
+ "errors": [
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD040",
+    "fenced-code-language"
+   ],
+   "ruleDescription": "Fenced code blocks should have a language specified",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD048",
+    "code-fence-style"
+   ],
+   "ruleDescription": "Code fence style",
+   "errorDetail": "Expected: backtick; Actual: tilde",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# fenced_code_blocks\n\nThis is a GFM-style fenced code block:\n\n``` bash\n#!/bin/bash\n\n# Print something to stdout:\necho \"Hello\"\necho \"World\"\n```\n\nThis is a kramdown-style fenced code block:\n\n~~~ bash\n#!/bin/bash\n\n# Print something to stdout:\necho \"Hello\"\necho \"World\"\n~~~\n\nNone of the above should trigger any heading related rules.\n\n```\nCode block without a language specifier\n```\n\n{MD040:25} {MD048:15}\n"
+}

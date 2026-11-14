@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# One\n\n## Two\n\n### THREE\n\n## four\n\n## Five\n\n### SiX\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"% One\",\n      \"%% T.o\",\n      \"%%% [a-zA-Z]{4,}\",\n      \"%% \\\\S+\",\n      \"%% [Ff]ive\",\n      \"%%% six\"\n    ]\n  }\n} -->\n"
+}

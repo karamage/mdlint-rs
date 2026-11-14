@@ -1,0 +1,96 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ***; Actual: ___",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ***; Actual: ---",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ***; Actual: ---",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ***; Actual: ___",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ***; Actual: * * *",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ***; Actual: ---",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ***; Actual: ___",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# HR in Blockquote, Star\n\n***\n\n___\n\n---\n\n{MD035:5} {MD035:7}\n\n> Text\n>\n> ---\n>\n> ***\n>\n> ___\n>\n> Text\n\n{MD035:13} {MD035:17}\n\n* * *\n\n> Text\n>\n> > Text\n> >\n> > ---\n> >\n> > ***\n> >\n> > ___\n> >\n> > Text\n>\n> Text\n\n{MD035:23} {MD035:29} {MD035:33}\n"
+}

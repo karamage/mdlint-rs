@@ -1,0 +1,373 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: em",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: em",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: p",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: em",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: em",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: em",
+   "errorContext": null,
+   "errorRange": [
+    36,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: em",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: em",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: em",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 37,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: em",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: em",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: em",
+   "errorContext": null,
+   "errorRange": [
+    56,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: em",
+   "errorContext": null,
+   "errorRange": [
+    35,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 49,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: problem",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 55,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: problem",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 61,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: em",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 84,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: em",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 90,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: a",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    18
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 91,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: img",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    39
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: foo-bar-baz",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    13
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 109,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: details",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 116,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: details",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 120,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: custom-element",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    35
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Detailed HTML Results\n\nText\n\n<em>Block block {MD033}</em>\n\nText <em>inline inline {MD033}</em> text\n\nText\n\n<strong>Block block</strong>\n\nText <strong>inline inline</strong> text\n\nText\n\n<p>\nBlock  {MD033:17}\nblock <em>block {MD033}</em> block\nblock\nblock <strong>block</strong> block\nblock\nblock <em>block</em> block <strong>block</strong> block {MD033}\nblock <strong>block</strong> block <em>block</em> block {MD033}\n</p>\n\nText\n\n<strong><em>Block</em> block {MD033}</strong>\n\nText <strong><em>inline</em> inline {MD033}</strong> text\n\nText\n\n<em><strong>Block</strong> block {MD033}</em>\n\nText <em><strong>inline</strong> inline {MD033}</em> text\n\nText\n\nText <em>inline</em> text <strong>inline</strong> text <em>inline</em> text {MD033}\n\nText <strong>inline</strong> text <em>inline</em> text <strong>inline</strong> {MD033}\n\nText\n\n\\<not>Block block\\</not>\n\n\\\\<problem>Block block {MD033}\\\\</problem>\n\n<not\\>Block block</not\\>\n\nText \\<not>inline inline\\</not> text\n\nText \\\\<problem>inline inline {MD033}\\\\</problem> text\n\nText <not\\>inline inline</not\\> text\n\nText\n\n> Text <em>inline inline {MD033}</em> text\n> text <strong>inline inline</strong> text\n\nText\n\n    Text <em>inline inline</em> text\n    text <strong>inline inline</strong> text\n\nText\n\n```html\nText <em>inline inline</em> text\ntext <strong>inline inline</strong> text\n```\n\nText\n\n`<em>`\n\nText ``<em>`` text\n\nText `<em>` text ``<em>`` text ```<em>``` text\n\nText `<em>` text <em>inline {MD033}</em> text\n\nText ``text <em> text`` text\n\nText\n\nText <a href=\"#anchor\">inline {MD033}</a> text\ntext <img src=\"src.png\" alt=\"Description\" /> text {MD033}\n\nText\n\n<name@example.com> is an email autolink.\n\nAnother email autolink: <first+last@ex.exa-mple.com>.\n\nText\n\n<foo-bar-baz> is an HTML element. {MD033}\n\nBut <foo.bar.baz> is not an autolink or HTML element.\nAnd neither is <foo_bar>.\nNor <123abc>.\n\nText\n\n<details>\n\n{MD033:109}\n\n\t<details>\n\n- Item\n\t<details>\n\n{MD033:116}\n\n<custom-element attribute1=\"value1\"\n                attribute2=\"value2\" />\n\n{MD033:120}\n\nText <!-- <commented-out html=\"tag\"> --> text.\n\n<!-- markdownlint-configure-file {\n  \"no-hard-tabs\": false,\n  \"no-inline-html\": {\n    \"allowed_elements\": [\n      \"strong\"\n    ]\n  },\n  \"code-block-style\": false\n} -->\n"
+}

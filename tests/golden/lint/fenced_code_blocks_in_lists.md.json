@@ -1,0 +1,31 @@
+{
+ "errors": [
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: fenced; Actual: indented",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: fenced; Actual: indented",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# test doc\n\nthis is some text\n\n* This is a list item\n\n    ```fenced\n    this is a code block within the list item.\n    ```\n\n    with more text here\n\n* and another list item here\n\nAnd another paragraph.\n\n    But this code block {MD046}\n\n    is *NOT* in a list and should error.\n\nAnd in addition to that...\n\n    ```text\n    This code block is both indented\n    and fenced and should *also* error.\n    ```\n\nAnd finally:\n\n```text\nThis is a code block\n\n    And this is a code block in a code block and should *not* error\n\nMore stuff here\n```\n\nall\n\n{MD046:23}\n"
+}

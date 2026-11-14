@@ -1,0 +1,9 @@
+[package]
+name = "mdl-micromark"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "micromark-compatible Markdown tokenizer (vendored and adapted from markdown-rs)"
+
+[dependencies]
+unicode-id = { version = "0.3", features = ["no_std"] }

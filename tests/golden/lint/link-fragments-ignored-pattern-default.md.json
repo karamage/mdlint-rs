@@ -1,0 +1,37 @@
+{
+ "errors": [
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Ignored](#ignored)",
+   "errorRange": [
+    1,
+    19
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Missing](#missing)",
+   "errorRange": [
+    1,
+    19
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Link Fragments Ignored Pattern Default\n\n## Heading\n\n[Present](#heading)\n\n[Ignored](#ignored) {MD051}\n\n[Missing](#missing) {MD051}\n"
+}

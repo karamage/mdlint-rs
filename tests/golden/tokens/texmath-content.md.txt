@@ -1,0 +1,161 @@
+atxHeading 1:1-1:18
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:18
+    data 1:3-1:18
+lineEnding 1:18-2:1
+lineEndingBlank 2:1-3:1
+atxHeading 3:1-3:10
+  atxHeadingSequence 3:1-3:3
+  whitespace 3:3-3:4
+  atxHeadingText 3:4-3:10
+    data 3:4-3:10
+lineEnding 3:10-4:1
+lineEndingBlank 4:1-5:1
+content 5:1-5:24
+  paragraph 5:1-5:24
+    data 5:1-5:6
+    mathText 5:6-5:19
+      mathTextSequence 5:6-5:7
+      mathTextPadding 5:7-5:8
+      mathTextData 5:8-5:17
+      mathTextPadding 5:17-5:18
+      mathTextSequence 5:18-5:19
+    data 5:19-5:24
+lineEnding 5:24-6:1
+lineEndingBlank 6:1-7:1
+content 7:1-7:26
+  paragraph 7:1-7:26
+    data 7:1-7:6
+    mathText 7:6-7:21
+      mathTextSequence 7:6-7:8
+      mathTextPadding 7:8-7:9
+      mathTextData 7:9-7:18
+      mathTextPadding 7:18-7:19
+      mathTextSequence 7:19-7:21
+    data 7:21-7:26
+lineEnding 7:26-8:1
+lineEndingBlank 8:1-9:1
+atxHeading 9:1-9:9
+  atxHeadingSequence 9:1-9:3
+  whitespace 9:3-9:4
+  atxHeadingText 9:4-9:9
+    data 9:4-9:9
+lineEnding 9:9-10:1
+lineEndingBlank 10:1-11:1
+mathFlow 11:1-13:3
+  mathFlowFence 11:1-11:3
+    mathFlowFenceSequence 11:1-11:3
+  lineEnding 11:3-12:1
+  mathFlowValue 12:1-12:10
+  lineEnding 12:10-13:1
+  mathFlowFence 13:1-13:3
+    mathFlowFenceSequence 13:1-13:3
+lineEnding 13:3-14:1
+lineEndingBlank 14:1-15:1
+content 15:1-15:5
+  paragraph 15:1-15:5
+    data 15:1-15:5
+lineEnding 15:5-16:1
+lineEndingBlank 16:1-17:1
+mathFlow 17:1-19:3
+  mathFlowFence 17:1-17:3
+    mathFlowFenceSequence 17:1-17:3
+  lineEnding 17:3-18:1
+  mathFlowValue 18:1-18:14
+  lineEnding 18:14-19:1
+  mathFlowFence 19:1-19:3
+    mathFlowFenceSequence 19:1-19:3
+lineEnding 19:3-20:1
+lineEndingBlank 20:1-21:1
+atxHeading 21:1-21:11
+  atxHeadingSequence 21:1-21:3
+  whitespace 21:3-21:4
+  atxHeadingText 21:4-21:11
+    data 21:4-21:11
+lineEnding 21:11-22:1
+lineEndingBlank 22:1-23:1
+mathFlow 23:1-33:3
+  mathFlowFence 23:1-23:3
+    mathFlowFenceSequence 23:1-23:3
+  lineEnding 23:3-24:1
+  lineEnding 24:1-25:1
+  mathFlowValue 25:1-25:27
+  lineEnding 25:27-26:1
+  lineEnding 26:1-27:1
+  mathFlowValue 27:1-27:27
+  lineEnding 27:27-28:1
+  lineEnding 28:1-29:1
+  mathFlowValue 29:1-29:44
+  lineEnding 29:44-30:1
+  lineEnding 30:1-31:1
+  mathFlowValue 31:1-31:21
+  lineEnding 31:21-32:1
+  lineEnding 32:1-33:1
+  mathFlowFence 33:1-33:3
+    mathFlowFenceSequence 33:1-33:3
+lineEnding 33:3-34:1
+lineEndingBlank 34:1-35:1
+content 35:1-35:31
+  paragraph 35:1-35:31
+    data 35:1-35:6
+    mathText 35:6-35:26
+      mathTextSequence 35:6-35:7
+      mathTextPadding 35:7-35:8
+      mathTextData 35:8-35:24
+      mathTextPadding 35:24-35:25
+      mathTextSequence 35:25-35:26
+    data 35:26-35:31
+lineEnding 35:31-36:1
+lineEndingBlank 36:1-37:1
+content 37:1-37:31
+  paragraph 37:1-37:31
+    data 37:1-37:6
+    mathText 37:6-37:26
+      mathTextSequence 37:6-37:7
+      mathTextPadding 37:7-37:8
+      mathTextData 37:8-37:24
+      mathTextPadding 37:24-37:25
+      mathTextSequence 37:25-37:26
+    data 37:26-37:31
+lineEnding 37:31-38:1
+lineEndingBlank 38:1-39:1
+content 39:1-39:48
+  paragraph 39:1-39:48
+    data 39:1-39:6
+    mathText 39:6-39:43
+      mathTextSequence 39:6-39:7
+      mathTextPadding 39:7-39:8
+      mathTextData 39:8-39:41
+      mathTextPadding 39:41-39:42
+      mathTextSequence 39:42-39:43
+    data 39:43-39:48
+lineEnding 39:48-40:1
+lineEndingBlank 40:1-41:1
+content 41:1-41:25
+  paragraph 41:1-41:25
+    data 41:1-41:6
+    mathText 41:6-41:20
+      mathTextSequence 41:6-41:7
+      mathTextPadding 41:7-41:8
+      mathTextData 41:8-41:18
+      mathTextPadding 41:18-41:19
+      mathTextSequence 41:19-41:20
+    data 41:20-41:25
+lineEnding 41:25-42:1
+lineEndingBlank 42:1-43:1
+htmlFlow 43:1-49:6
+  htmlFlowData 43:1-43:35
+  lineEnding 43:35-44:1
+  htmlFlowData 44:1-44:20
+  lineEnding 44:20-45:1
+  htmlFlowData 45:1-45:15
+  lineEnding 45:15-46:1
+  htmlFlowData 46:1-46:19
+  lineEnding 46:19-47:1
+  htmlFlowData 47:1-47:6
+  lineEnding 47:6-48:1
+  htmlFlowData 48:1-48:4
+  lineEnding 48:4-49:1
+  htmlFlowData 49:1-49:6
+lineEnding 49:6-50:1

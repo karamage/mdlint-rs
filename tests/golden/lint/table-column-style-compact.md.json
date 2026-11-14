@@ -1,0 +1,3463 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    33,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    33,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    33,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    33,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    33,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    32,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 28,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 34,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 53,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 54,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 6
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 54,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 54,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 54,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    32,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 25,
+    "deleteCount": 6
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 55,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 55,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 56,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 56,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 56,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 56,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 56,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    29,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 7
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 75,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 76,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 76,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 77,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 77,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 79,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 79,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 85,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 85,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 85,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 85,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 85,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 85,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    25,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 25,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 86,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 86,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 86,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 86,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 86,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 86,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    25,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 25,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 88,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 88,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 88,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 88,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    26,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 88,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    26,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 27,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 88,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 31,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 89,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 89,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 89,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 89,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 89,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 89,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 93,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 93,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 93,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 93,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 93,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 93,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    25,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 25,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 94,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 94,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 94,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 94,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 94,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 94,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 95,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 95,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 95,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 95,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 95,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 95,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 96,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 96,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 96,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 96,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    26,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 96,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    26,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 27,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 96,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 31,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 97,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 97,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 97,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 97,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 97,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 97,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    26,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 102,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 102,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 102,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 102,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 102,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 103,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 103,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 103,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 103,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 104,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 104,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 104,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    27,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 27,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 104,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    27,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 28,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 104,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    32,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 32,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 105,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 105,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 105,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 105,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 111,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 111,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 111,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 111,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 112,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 112,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 112,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 112,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 113,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 113,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 113,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 113,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 114,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 114,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 114,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    25,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 25,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 114,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    25,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 115,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 115,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 115,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 115,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 119,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 119,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 119,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 119,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 120,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 120,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 120,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 120,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 121,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 121,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 121,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 121,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 122,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 122,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 122,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    25,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 25,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 122,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    25,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 123,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 123,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 123,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 123,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 127,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 127,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 127,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 128,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 128,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 128,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 129,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 129,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 129,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 130,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 130,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 130,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    25,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 25,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 130,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    25,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 131,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 131,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the right for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "insertText": " "
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Table Column Style - Compact\n\n## Aligned / Edge Pipes\n\n| Heading | Heading | Heading |\n| ------- | --------- | ------- |\n| Text | Text text | Text |\n| Text | Text text | Text |\n| Text | Text text | Text |\n\n{MD060:-6} {MD060:-4} {MD060:-3} {MD060:-2}\n\n| Heading | Heading | Heading |\n| ------- | -------- | ------- |\n| Text | Text text | Text |\n| Text | Text text | Text |\n| Text | Text tex | Text |\n\n{MD060:-6} {MD060:-4} {MD060:-3} {MD060:-2}\n\n## Aligned / No Edge Pipes\n\nHeading | Heading | Heading\n------- | --------- | -------\nText | Text text | Text\nText | Text text | Text\nText | Text text | Text\n\n{MD060:-6} {MD060:-4} {MD060:-3} {MD060:-2}\n\nHeading | Heading | Heading\n------- | -------- | --------\nText | Text text | Text\nText | Text text | Text\nText | Text tex | Text\n\n{MD060:-6} {MD060:-4} {MD060:-3} {MD060:-2}\n\n## Compact / Edge Pipes\n\n| Heading | Heading | Heading |\n| ------- | ------- | ------- |\n| Text | Text text | Text |\n| Text text | Text text text | Text |\n| Text | Text | Text |\n\n| Heading | Heading | Heading |\n| - | - | - |\n| Text | Text text | Text |\n| Text text | Text text text | Text |\n| Text | Text | Text |\n\n| Heading | Heading | Heading |\n| - | --- | - |\n| Text | Text text | Text |\n| Text | Text | Text |\n| Text | Text | Text |\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n## Compact / No Edge Pipes\n\nHeading | Heading | Heading\n------- | ------- | -------\nText | Text text | Text\nText text | Text text text | Text\nText | Text | Text\n\nHeading | Heading | Heading\n-- | -- | --\nText | Text text | Text\nText text | Text text text | Text\nText | Text | Text\n\nHeading | Heading | Heading\n-- | --- | --\nText | Text text | Text\nText text | Text text text | Text\nText | Text | Text\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-2}\n\n## Tight / Edge Pipes\n\n| Heading | Heading | Heading |\n| ------- | ------- | ------- |\n| Text | Text text | Text |\n| Text text | Text text text | Text |\n| Text | Text | Text |\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n| Heading | Heading | Heading |\n| -- | -- | -- |\n| Text | Text text | Text |\n| Text text | Text text text | Text |\n| Text | Text | Text |\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n| Heading | Heading | Heading |\n| ------- | ------- | ------- |\n| Text | Text text | Text |\n| Text text | Text text text | Text |\n| Text | Text | Text |\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n## Tight / No Edge Pipes\n\nHeading | Heading | Heading\n------- | ------- | -------\nText | Text text | Text\nText text | Text text text | Text\nText | Text | Text\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\nHeading | Heading | Heading\n-- | -- | --\nText | Text text | Text\nText text | Text text text | Text\nText | Text | Text\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\nHeading | Heading | Heading\n------- | ------- | -------\nText | Text text | Text\nText text | Text text text | Text\nText | Text | Text\n\n{MD060:-6} {MD060:-5} {MD060:-4} {MD060:-3} {MD060:-2}\n\n<!-- markdownlint-configure-file {\n  \"table-column-style\": {\n    \"style\": \"compact\"\n  },\n  \"table-pipe-style\": false\n} -->\n"
+}

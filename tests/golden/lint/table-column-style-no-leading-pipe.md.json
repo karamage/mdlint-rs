@@ -1,0 +1,779 @@
+{
+ "errors": [
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 18,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 20,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 22,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 40,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 42,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 44,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 50,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 52,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 54,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 60,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 62,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 64,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 74,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 76,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 78,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 84,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 86,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 88,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 94,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 96,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 98,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 106,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 108,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 110,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 116,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 118,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 120,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 126,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 128,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 130,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe is missing space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 140,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 142,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 144,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 150,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 152,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 154,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 160,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 162,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 164,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Table Column Style No Leading Pipe\n\n## Auto-detected as \"aligned\"\n\n### Not fixable (no fixes for aligned style)\n\nHH |\n--|\nTT |\n++|\nTT |\n**|\nTT |\n\n{MD060:-3} {MD060:-5} {MD060:-7}\n\n HH |\n --|\n TT |\n ++|\n TT |\n **|\n TT |\n\n{MD060:-3} {MD060:-5} {MD060:-7}\n\n> HH |\n> --|\n> TT |\n> ++|\n> TT |\n> **|\n> TT |\n\n{MD060:-3} {MD060:-5} {MD060:-7}\n\n### Not fixable (adding space creates unordered list)\n\nH |\n-|\nT |\n+|\nT |\n*|\nT |\n\n{MD060:-3} {MD060:-5} {MD060:-7}\n\n H |\n -|\n T |\n +|\n T |\n *|\n T |\n\n{MD060:-3} {MD060:-5} {MD060:-7}\n\n> H |\n> -|\n> T |\n> +|\n> T |\n> *|\n> T |\n\n{MD060:-3} {MD060:-5} {MD060:-7}\n\n## Auto-detected as \"compact\"\n\n### Fixable\n\nHeader |\n-- |\nText |\n++ |\nText |\n** |\nText |\n\n{MD060:-3} {MD060:-5} {MD060:-7}\n\n Header |\n -- |\n Text |\n ++ |\n Text |\n ** |\n Text |\n\n{MD060:-3} {MD060:-5} {MD060:-7}\n\n> Header |\n> -- |\n> Text |\n> ++ |\n> Text |\n> ** |\n> Text |\n\n{MD060:-3} {MD060:-5} {MD060:-7}\n\n### Not fixable (adding space creates unordered list)\n\nHeader |\n-|\nText |\n+|\nText |\n*|\nText |\n\n{MD060:-3} {MD060:-5} {MD060:-7}\n\n Header |\n -|\n Text |\n +|\n Text |\n *|\n Text |\n\n{MD060:-3} {MD060:-5} {MD060:-7}\n\n> Header |\n> -|\n> Text |\n> +|\n> Text |\n> *|\n> Text |\n\n{MD060:-3} {MD060:-5} {MD060:-7}\n\n## Auto-detected as \"tight\"\n\n### Fixable\n\nHeader|\n--|\nText|\n++|\nText|\n**|\nText|\n\n{MD060:-3} {MD060:-5} {MD060:-7}\n\n Header|\n --|\n Text|\n ++|\n Text|\n **|\n Text|\n\n{MD060:-3} {MD060:-5} {MD060:-7}\n\n> Header|\n> --|\n> Text|\n> ++|\n> Text|\n> **|\n> Text|\n\n{MD060:-3} {MD060:-5} {MD060:-7}\n\n### Not a table (space creates unordered list)\n\n```markdown\nHeader|\n- |\nText|\n+ |\nText|\n* |\nText|\n```\n\n<!-- markdownlint-disable-file no-duplicate-heading -->\n"
+}

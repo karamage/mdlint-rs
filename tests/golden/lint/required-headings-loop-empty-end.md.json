@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Heading\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"# Heading\",\n      \"^\",\n      \"^\"\n    ]\n  }\n} -->\n"
+}

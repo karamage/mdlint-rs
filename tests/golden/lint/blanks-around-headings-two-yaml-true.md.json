@@ -1,0 +1,20 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 2; Actual: 1; Above",
+   "errorContext": "## Subheading",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "---\ntitle: Blanks Around Headings Two YAML True\n---\n\n\n## Subheading\n\nText {MD022:-2}\n\n<!-- markdownlint-configure-file {\n  \"blanks-around-headings\": {\n    \"lines_above\": 2,\n    \"include_front_matter\": true\n  }\n} -->\n"
+}

@@ -1,0 +1,121 @@
+{
+ "errors": [
+  {
+   "lineNumber": 116,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/footnote",
+   "errorRange": [
+    7,
+    28
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 28,
+    "insertText": "<https://example.com/footnote>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"missing\"",
+   "errorContext": "[missing]",
+   "errorRange": [
+    20,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"missing\"",
+   "errorContext": "[missing]",
+   "errorRange": [
+    10,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"missing\"",
+   "errorContext": "[missing]",
+   "errorRange": [
+    26,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 67,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"missing\"",
+   "errorContext": "![missing]",
+   "errorRange": [
+    10,
+    10
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 69,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"missing\"",
+   "errorContext": "![missing]",
+   "errorRange": [
+    26,
+    10
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 85,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"^2\"",
+   "errorContext": "[^2]",
+   "errorRange": [
+    8,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Reference Links and Images (Shortcuts)\n\n## Shortcut Handling\n\nValidates the shortcut: [shortcut]\n\n[shortcut]: https://example.com/shortcut\n\nMissing reference: [missing] {MD052}\n\n## Valid Links\n\nFull reference link: [text][label]\n\nCollapsed reference link: [label][]\n\nShortcut reference link: [label]\n\nSame line: [text][label] [label][] [label]\n\nMixed case: [TEXT][LABEL] [LABEL][] [LABEL]\n\nWith nested brackets: [t\\[ex\\]t][label]\n\nShortcut inline code span: [`code`]\n\nShortcut ending in colon: [colon]:\n\n## Invalid Links\n\nMissing: [missing] {MD052}\n\n> Missing in blockquote: [missing] {MD052}\n\n## Non-Links\n\nCode span: `[code]`\n\nEscaped left: \\[escaped]\n\nEscaped right: [escaped\\]\n\nEscaped both: \\[escaped\\]\n\nUnmatched [ in text\n\nUnmatched ] in text\n\n## Valid Images\n\nFull style: ![text][image0]\n\nCollapsed style: ![image1][]\n\nShortcut style: ![image2]\n\nImage in link: [![text][image3]](link) [![image4][]](link) [![image5]](link)\n\nImage in shortcut link: [![text][image6]][unique6] [![image7][]][unique7] [![image8]][unique8]\n\nWrapped in brackets: \\[![text][unique9]\\]\n\nEmbedded \\[in ![text][unique10] brackets\\]\n\n## Invalid Images\n\nMissing: ![missing] {MD052}\n\n> Missing in blockquote: ![missing] {MD052}\n\n## Non-Images\n\nEscaped left: !\\[escaped]\n\nEscaped right: ![escaped\\]\n\nEscaped both: !\\[escaped\\]\n\n## Valid Footnotes\n\nFootnote[^1]\n\n## Invalid Footnotes\n\nMissing[^2] {MD052}\n\n## GitHub Flavored Markdown Task List Items\n\n- [ ] Unchecked task list item\n- [x] Checked task list item\n\n- [x] alpha\n  - [ ] beta\n  - [x] charlie\n- [ ] delta\n\n## Valid Labels\n\n[label]: https://example.com/label\n[image0]: https://example.com/image0\n[image1]: https://example.com/image1\n[image2]: https://example.com/image2\n[image3]: https://example.com/image3\n[image4]: https://example.com/image4\n[image5]: https://example.com/image5\n[image6]: https://example.com/image6\n[image7]: https://example.com/image7\n[image8]: https://example.com/image8\n[`code`]: https://example.com/code\n[colon]: https://example.com/colon\n[unique6]: https://example.com/unique6\n[unique7]: https://example.com/unique7\n[unique8]: https://example.com/unique8\n[unique9]: https://example.com/unique9\n[unique10]: https://example.com/unique10\n[^1]: <https://example.com/footnote> {MD034}\n\n<!-- markdownlint-configure-file {\n  \"reference-links-images\": {\n    \"shortcut_syntax\": true\n  }\n} -->\n"
+}

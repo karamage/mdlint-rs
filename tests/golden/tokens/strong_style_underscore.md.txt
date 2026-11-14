@@ -1,0 +1,124 @@
+atxHeading 1:1-1:26
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:26
+    data 1:3-1:26
+lineEnding 1:26-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-3:17
+  paragraph 3:1-3:17
+    strong 3:1-3:9
+      strongSequence 3:1-3:3
+      strongText 3:3-3:7
+        data 3:3-3:7
+      strongSequence 3:7-3:9
+    data 3:9-3:17
+lineEnding 3:17-4:1
+lineEndingBlank 4:1-5:1
+content 5:1-5:17
+  paragraph 5:1-5:17
+    data 5:1-5:6
+    strong 5:6-5:12
+      strongSequence 5:6-5:8
+      strongText 5:8-5:10
+        data 5:8-5:10
+      strongSequence 5:10-5:12
+    data 5:12-5:17
+lineEnding 5:17-6:1
+lineEndingBlank 6:1-7:1
+content 7:1-7:17
+  paragraph 7:1-7:17
+    data 7:1-7:9
+    strong 7:9-7:17
+      strongSequence 7:9-7:11
+      strongText 7:11-7:15
+        data 7:11-7:15
+      strongSequence 7:15-7:17
+lineEnding 7:17-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-9:16
+  paragraph 9:1-9:16
+    strong 9:1-9:9
+      strongSequence 9:1-9:3
+      strongText 9:3-9:7
+        data 9:3-9:7
+      strongSequence 9:7-9:9
+    data 9:9-9:16
+lineEnding 9:16-10:1
+lineEndingBlank 10:1-11:1
+content 11:1-11:16
+  paragraph 11:1-11:16
+    data 11:1-11:6
+    strong 11:6-11:12
+      strongSequence 11:6-11:8
+      strongText 11:8-11:10
+        data 11:8-11:10
+      strongSequence 11:10-11:12
+    data 11:12-11:16
+lineEnding 11:16-12:1
+lineEndingBlank 12:1-13:1
+content 13:1-13:16
+  paragraph 13:1-13:16
+    data 13:1-13:9
+    strong 13:9-13:16
+      strongSequence 13:9-13:11
+      strongText 13:11-13:14
+        data 13:11-13:14
+      strongSequence 13:14-13:16
+lineEnding 13:16-14:1
+lineEndingBlank 14:1-15:1
+content 15:1-15:33
+  paragraph 15:1-15:33
+    data 15:1-15:33
+lineEnding 15:33-16:1
+lineEndingBlank 16:1-17:1
+content 17:1-19:57
+  paragraph 17:1-19:57
+    data 17:1-17:32
+    lineEnding 17:32-18:1
+    data 18:1-18:6
+    strong 18:6-18:16
+      strongSequence 18:6-18:8
+      strongText 18:8-18:14
+        data 18:8-18:14
+      strongSequence 18:14-18:16
+    data 18:16-18:29
+    strong 18:29-18:39
+      strongSequence 18:29-18:31
+      strongText 18:31-18:37
+        data 18:31-18:37
+      strongSequence 18:37-18:39
+    data 18:39-18:41
+    strong 18:41-18:51
+      strongSequence 18:41-18:43
+      strongText 18:43-18:49
+        data 18:43-18:49
+      strongSequence 18:49-18:51
+    data 18:51-18:57
+    lineEnding 18:57-19:1
+    data 19:1-19:6
+    data 19:6-19:8
+    data 19:8-19:14
+    data 19:14-19:16
+    data 19:16-19:29
+    data 19:29-19:31
+    data 19:31-19:37
+    data 19:37-19:39
+    data 19:39-19:41
+    data 19:41-19:43
+    data 19:43-19:49
+    data 19:49-19:51
+    data 19:51-19:57
+lineEnding 19:57-20:1
+lineEndingBlank 20:1-21:1
+htmlFlow 21:1-25:6
+  htmlFlowData 21:1-21:35
+  lineEnding 21:35-22:1
+  htmlFlowData 22:1-22:20
+  lineEnding 22:20-23:1
+  htmlFlowData 23:1-23:26
+  lineEnding 23:26-24:1
+  htmlFlowData 24:1-24:4
+  lineEnding 24:4-25:1
+  htmlFlowData 25:1-25:6
+lineEnding 25:6-26:1

@@ -1,0 +1,20 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD012",
+    "no-multiple-blanks"
+   ],
+   "ruleDescription": "Multiple consecutive blank lines",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# consecutive_blank_lines\n\nSome text\n\nSome text {MD012:5}\n\n    This is a code block\n\n\n    with two blank lines in it\n\nSome more text\n"
+}

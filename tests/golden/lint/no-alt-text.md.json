@@ -1,0 +1,226 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD045",
+    "no-alt-text"
+   ],
+   "ruleDescription": "Images should have alternate text (alt text)",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    1,
+    14
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD045",
+    "no-alt-text"
+   ],
+   "ruleDescription": "Images should have alternate text (alt text)",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    1,
+    22
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD045",
+    "no-alt-text"
+   ],
+   "ruleDescription": "Images should have alternate text (alt text)",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    30,
+    14
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD045",
+    "no-alt-text"
+   ],
+   "ruleDescription": "Images should have alternate text (alt text)",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    40,
+    12
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD045",
+    "no-alt-text"
+   ],
+   "ruleDescription": "Images should have alternate text (alt text)",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    50,
+    10
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD045",
+    "no-alt-text"
+   ],
+   "ruleDescription": "Images should have alternate text (alt text)",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    39,
+    14
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD045",
+    "no-alt-text"
+   ],
+   "ruleDescription": "Images should have alternate text (alt text)",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 37,
+   "ruleNames": [
+    "MD045",
+    "no-alt-text"
+   ],
+   "ruleDescription": "Images should have alternate text (alt text)",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    1,
+    25
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD045",
+    "no-alt-text"
+   ],
+   "ruleDescription": "Images should have alternate text (alt text)",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    33,
+    23
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 48,
+   "ruleNames": [
+    "MD045",
+    "no-alt-text"
+   ],
+   "ruleDescription": "Images should have alternate text (alt text)",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 52,
+   "ruleNames": [
+    "MD045",
+    "no-alt-text"
+   ],
+   "ruleDescription": "Images should have alternate text (alt text)",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 65,
+   "ruleNames": [
+    "MD045",
+    "no-alt-text"
+   ],
+   "ruleDescription": "Images should have alternate text (alt text)",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    37,
+    21
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 68,
+   "ruleNames": [
+    "MD045",
+    "no-alt-text"
+   ],
+   "ruleDescription": "Images should have alternate text (alt text)",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    3,
+    23
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 75,
+   "ruleNames": [
+    "MD045",
+    "no-alt-text"
+   ],
+   "ruleDescription": "Images should have alternate text (alt text)",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    24,
+    42
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Images with and without alternate text\n\n![Alternate text](image.jpg)\n\n![](image.jpg) {MD045}\n\n![Alternate text](image.jpg \"Title\")\n\n![](image.jpg \"Title\") {MD045}\n\nImage without alternate text ![](image.jpg) in a sentence. {MD045}\n\nReference image with alternate text ![Alternate text][notitle]\n\nReference image without alternate text ![][notitle] {MD045}\n\nReference image with alternate text and title ![Alternate text][title]\n\nReference image without alternate text and title ![][title] {MD045}\n\nLink to image with alternate text [![Alternate text](image.jpg)](image.jpg)\n\nLink to image without alternate text [![](image.jpg)](image.jpg) {MD045}\n\nMulti-line image with alternate text ![Alternate text](image.jpg \"Title\"\n)\n\nMulti-line image without alternate text ![](image.jpg \"Title\"\n) {MD045:28}\n\n<!-- markdownlint-disable no-inline-html -->\n\nImage tag with alt attribute set to text\n<img src=\"image.png\" alt=\"Descriptive text\" />\n\nImage tag with alt attribute not set\n<img src=\"image.png\" alt> {MD045}\n\nImage tag with alt attribute set to decorative with an empty double-quote string\n<img src=\"image.png\" alt=\"\" />\n\nImage tag with alt attribute set to decorative with an empty single-quote string\n<img src=\"image.png\" alt='' />\n\nImage tag with no alt attribute <img src=\"image.png\" /> {MD045}\n\nMulti-line image tag with no alt text\n<img\n  src=\"image.png\"> {MD045:48}\n\nMulti-line image tag with alt attribute not set\n<img\n  src=\"image.png\"\n  alt> {MD045:52}\n\nMulti-line image tag with alt text\n<img\n  src=\"image.png\"\n  alt=\"Description\"\n  >\n\nUppercase image tag with alt attribute set\n<IMG SRC=\"cat.png\" ALT=\"Descriptive text\">\n\nUppercase image tag with no alt set <IMG SRC=\"cat.png\" /> {MD045}\n\n<p>\n  <img src=\"image.png\" /> {MD045}\n</p>\n\nNo alt attribute is okay when the image is hidden from assistive technology:\n<img src=\"image.png\" aria-hidden=\"true\"/>\n<img src=\"image.png\" ARIA-HIDDEN=\"TRUE\" />\n\nBut not when disabled: <img src=\"image.png\" aria-hidden=\"false\"/> {MD045}\n\nMulti-line image tag aria-hidden:\n<img\n  src=\"image.png\"\n  aria-hidden=\"true\"\n  />\n\n<!-- markdownlint-restore no-inline-html -->\n\n[notitle]: image.jpg\n[title]: image.jpg \"Title\"\n"
+}

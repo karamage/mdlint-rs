@@ -1,0 +1,24 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    28,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 28,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# code-block-trailing-spaces\n\nText\n\nTwo trailing spaces {MD009}\n\nText\n\n    Indented code block\n\n    Statement\n        Indented statement\n    \n    Statement\n        Indented statement\n\n    Two trailing spaces  \n\nText\n\n```text\nFenced code block\n\n    Statement\n        Indented statement\n    \n    Statement\n        Indented statement\n\n    Two trailing spaces  \n```\n\nText\n\n<!-- markdownlint-configure-file\n{\n  \"no-trailing-spaces\": { \"strict\": true },\n  \"code-block-style\": false\n}\n-->\n"
+}

@@ -1,0 +1,227 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(reversed)[link]",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    16
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 16,
+    "insertText": "[reversed](link)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(reversed)[link]",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    16
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 16,
+    "insertText": "[reversed](link)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD012",
+    "no-multiple-blanks"
+   ],
+   "ruleDescription": "Multiple consecutive blank lines",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 99",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    19
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 40; Actual: 62",
+   "errorContext": null,
+   "errorRange": [
+    41,
+    22
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD014",
+    "commands-show-output"
+   ],
+   "ruleDescription": "Dollar signs used before commands without showing output",
+   "errorDetail": null,
+   "errorContext": "$ command with no output {MD01...",
+   "errorRange": [
+    5,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD018",
+    "no-missing-space-atx"
+   ],
+   "ruleDescription": "No space after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "##No space A {MD018}",
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD019",
+    "no-multiple-space-atx"
+   ],
+   "ruleDescription": "Multiple spaces after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "##  Multiple spaces B {MD019}",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 18,
+   "ruleNames": [
+    "MD020",
+    "no-missing-space-closed-atx"
+   ],
+   "ruleDescription": "No space inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "##No space C {MD020} ##",
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 23,
+    "insertText": "## No space C {MD020} ##"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 20,
+   "ruleNames": [
+    "MD020",
+    "no-missing-space-closed-atx"
+   ],
+   "ruleDescription": "No space inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "## No space D {MD020}##",
+   "errorRange": [
+    21,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 23,
+    "insertText": "## No space D {MD020} ##"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 22,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "##  Multiple spaces E {MD021} ...",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "... Multiple spaces F {MD021}  ##",
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Top level heading\n\n<!-- markdownlint-disable MD003 -->\n\nA [reversed](link) example. {MD011}\n\n123456789 123456789 123456789 123456789 123456789 123456789 123456789 123456789 123456789 123456789\n\n## 123456789 123456789 123456789 123456789 123456789 123456789\n\n    command with no output {MD014}\n\n## No space A {MD018}\n\n## Multiple spaces B {MD019}\n\n## No space C {MD020} ##\n\n## No space D {MD020} ##\n\n## Multiple spaces E {MD021} ##\n\n## Multiple spaces F {MD021} ##\n\n*Another* [reversed](link) example. {MD011}\n\n{MD012:7} {MD013:8} {MD013:10}\n\n<!-- markdownlint-configure-file {\n  \"line-length\": {\n    \"heading_line_length\": 40\n  }\n} -->\n"
+}

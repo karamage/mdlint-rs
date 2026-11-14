@@ -1,0 +1,39 @@
+atxHeading 1:1-1:28
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:28
+    data 1:3-1:28
+lineEnding 1:28-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-3:91
+  paragraph 3:1-3:91
+    data 3:1-3:19
+    link 3:19-3:90
+      label 3:19-3:41
+        labelMarker 3:19-3:20
+        labelText 3:20-3:40
+          data 3:20-3:40
+        labelMarker 3:40-3:41
+      resource 3:41-3:90
+        resourceMarker 3:41-3:42
+        resourceDestination 3:42-3:89
+          resourceDestinationRaw 3:42-3:89
+            resourceDestinationString 3:42-3:89
+              data 3:42-3:89
+        resourceMarker 3:89-3:90
+    data 3:90-3:91
+lineEnding 3:91-4:1
+lineEndingBlank 4:1-5:1
+htmlFlow 5:1-10:6
+  htmlFlowData 5:1-5:35
+  lineEnding 5:35-6:1
+  htmlFlowData 6:1-6:24
+  lineEnding 6:24-7:1
+  htmlFlowData 7:1-7:20
+  lineEnding 7:20-8:1
+  htmlFlowData 8:1-8:44
+  lineEnding 8:44-9:1
+  htmlFlowData 9:1-9:4
+  lineEnding 9:4-10:1
+  htmlFlowData 10:1-10:6
+lineEnding 10:6-11:1

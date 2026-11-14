@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "+++\ndate = \"2017-01-26T22:17:00+02:00\"\nalternate = \"My document title and heading\"\n+++\n\nSome plain text here.\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": {\n    \"front_matter_title\": \"^\\\\s*alternate\\\\s*=\"\n  }\n} -->\n"
+}

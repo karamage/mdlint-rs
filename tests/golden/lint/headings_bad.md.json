@@ -1,0 +1,31 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD001",
+    "heading-increment"
+   ],
+   "ruleDescription": "Heading levels should only increment by one level at a time",
+   "errorDetail": "Expected: h2; Actual: h3",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD001",
+    "heading-increment"
+   ],
+   "ruleDescription": "Heading levels should only increment by one level at a time",
+   "errorDetail": "Expected: h3; Actual: h4",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading\n\n### Heading 3 {MD001}\n\n## Heading 2\n\n#### Heading 4 {MD001}\n\n<p>\n###### Not heading\n</p>\n\n<!-- markdownlint-disable-file no-inline-html -->\n"
+}

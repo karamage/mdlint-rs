@@ -1,0 +1,65 @@
+{
+ "errors": [
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: .NET; Actual: .net",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 4,
+    "insertText": ".NET"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: NET.; Actual: net.",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 4,
+    "insertText": "NET."
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: .NET.; Actual: .net.",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    5
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 5,
+    "insertText": ".NET."
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Proper Names Non-Word Boundaries\n\nText .NET text.\n\nText NET. text.\n\nText .NET. text.\n\nText .NET text. {MD044}\n\nText NET. text. {MD044}\n\nText .NET. text. {MD044}\n\n<!-- markdownlint-configure-file {\n  \"proper-names\": {\n    \"names\": [\n      \".NET.\",\n      \".NET\",\n      \"NET.\"\n    ]\n  }\n} -->\n"
+}

@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Heading\n\nSample text.\n<!-- markdownlint-disable letters-e-x -->\nSample text.\n<!-- markdownlint-enable LETTERS-E-X -->\nSample text.\n<!-- markdownlint-disable TeSt -->\nSample text.\n<!-- markdownlint-enable TEST -->\n\n> Blockquote\n"
+}

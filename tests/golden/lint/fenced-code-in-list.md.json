@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Heading\n\n- Item\n\n  ```javascript\n  debugger;\n\n\n  debugger;\n  ```\n\n  text\n\n- Item\n\n  - Subitem\n\n    ```javascript\n    debugger;\n\n\n    debugger;\n    ```\n\n    text\n\n  - Subitem\n\n- Item\n\n  - Subitem\n\n    ```javascript\n    debugger; debugger; debugger; debugger; debugger; debugger; debugger; debugger; debugger; debugger;\n    ```\n\n<!-- markdownlint-configure-file {\n  \"line-length\": {\n    \"code_blocks\": false\n  }\n} -->\n"
+}

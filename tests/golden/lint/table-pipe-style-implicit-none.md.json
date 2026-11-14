@@ -1,0 +1,197 @@
+{
+ "errors": [
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: no_leading_or_trailing; Actual: leading_and_trailing; Unexpected leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: no_leading_or_trailing; Actual: leading_and_trailing; Unexpected trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: no_leading_or_trailing; Actual: leading_and_trailing; Unexpected leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: no_leading_or_trailing; Actual: leading_and_trailing; Unexpected trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: no_leading_or_trailing; Actual: leading_and_trailing; Unexpected leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: no_leading_or_trailing; Actual: leading_and_trailing; Unexpected trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: no_leading_or_trailing; Actual: leading_only; Unexpected leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 18,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: no_leading_or_trailing; Actual: leading_only; Unexpected leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: no_leading_or_trailing; Actual: leading_only; Unexpected leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: no_leading_or_trailing; Actual: trailing_only; Unexpected trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: no_leading_or_trailing; Actual: trailing_only; Unexpected trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: no_leading_or_trailing; Actual: trailing_only; Unexpected trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Table Pipe Style Implicit None\n\n## Style: none\n\nTable | Heading\n----- | -------\nCell  | Cell\n\n## Style: both {MD055:+2} {MD055:+3} {MD055:+4}\n\n| Table | Heading |\n| ----- | ------- |\n| Cell  | Cell    |\n\n## Style: leading {MD055:+2} {MD055:+3} {MD055:+4}\n\n| Table | Heading\n| ----- | -------\n| Cell  | Cell\n\n## Style: trailing {MD055:+2} {MD055:+3} {MD055:+4}\n\nTable | Heading |\n----- | ------- |\nCell  | Cell    |\n"
+}

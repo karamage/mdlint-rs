@@ -1,0 +1,183 @@
+atxHeading 1:1-1:23
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:23
+    data 1:3-1:23
+lineEnding 1:23-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-3:171
+  paragraph 3:1-3:171
+    data 3:1-3:9
+    autolink 3:9-3:171
+      autolinkMarker 3:9-3:10
+      autolinkProtocol 3:10-3:170
+      autolinkMarker 3:170-3:171
+lineEnding 3:171-4:1
+lineEndingBlank 4:1-5:1
+htmlFlow 5:1-5:128
+  htmlFlowData 5:1-5:128
+lineEnding 5:128-6:1
+lineEndingBlank 6:1-7:1
+thematicBreak 7:1-7:4
+  thematicBreakSequence 7:1-7:4
+lineEnding 7:4-8:1
+lineEndingBlank 8:1-9:1
+atxHeading 9:1-9:19
+  atxHeadingSequence 9:1-9:2
+  whitespace 9:2-9:3
+  atxHeadingText 9:3-9:19
+    data 9:3-9:19
+lineEnding 9:19-10:1
+lineEndingBlank 10:1-11:1
+atxHeading 11:1-11:18
+  atxHeadingSequence 11:1-11:3
+  whitespace 11:3-11:4
+  atxHeadingText 11:4-11:18
+    data 11:4-11:18
+lineEnding 11:18-12:1
+lineEndingBlank 12:1-13:1
+atxHeading 13:1-13:60
+  atxHeadingSequence 13:1-13:3
+  whitespace 13:3-13:4
+  atxHeadingText 13:4-13:60
+    data 13:4-13:17
+    emphasis 13:17-13:26
+      emphasisSequence 13:17-13:18
+      emphasisText 13:18-13:25
+        data 13:18-13:25
+      emphasisSequence 13:25-13:26
+    data 13:26-13:60
+lineEnding 13:60-14:1
+content 14:1-14:151
+  paragraph 14:1-14:151
+    data 14:1-14:151
+lineEnding 14:151-15:1
+lineEndingBlank 15:1-16:1
+atxHeading 16:1-16:42
+  atxHeadingSequence 16:1-16:3
+  whitespace 16:3-16:4
+  atxHeadingText 16:4-16:42
+    data 16:4-16:42
+lineEnding 16:42-17:1
+lineEndingBlank 17:1-18:1
+content 18:1-18:7
+  paragraph 18:1-18:7
+    data 18:1-18:7
+lineEnding 18:7-19:1
+lineEndingBlank 19:1-20:1
+atxHeading 20:1-20:42
+  atxHeadingSequence 20:1-20:3
+  whitespace 20:3-20:4
+  atxHeadingText 20:4-20:42
+    data 20:4-20:42
+lineEnding 20:42-21:1
+lineEndingBlank 21:1-22:1
+content 22:1-22:7
+  paragraph 22:1-22:7
+    data 22:1-22:7
+lineEnding 22:7-23:1
+lineEndingBlank 23:1-24:1
+atxHeading 24:1-24:38
+  atxHeadingSequence 24:1-24:2
+  whitespace 24:2-24:3
+  atxHeadingText 24:3-24:38
+    data 24:3-24:38
+lineEnding 24:38-25:1
+lineEndingBlank 25:1-26:1
+content 26:1-26:58
+  paragraph 26:1-26:58
+    data 26:1-26:29
+    link 26:29-26:57
+      label 26:29-26:40
+        labelMarker 26:29-26:30
+        labelText 26:30-26:39
+          data 26:30-26:39
+        labelMarker 26:39-26:40
+      resource 26:40-26:57
+        resourceMarker 26:40-26:41
+        resourceDestination 26:41-26:56
+          resourceDestinationRaw 26:41-26:56
+            resourceDestinationString 26:41-26:56
+              data 26:41-26:56
+        resourceMarker 26:56-26:57
+    data 26:57-26:58
+lineEnding 26:58-27:1
+lineEndingBlank 27:1-28:1
+content 28:1-28:97
+  paragraph 28:1-28:97
+    data 28:1-28:30
+    link 28:30-28:96
+      label 28:30-28:41
+        labelMarker 28:30-28:31
+        labelText 28:31-28:40
+          data 28:31-28:40
+        labelMarker 28:40-28:41
+      resource 28:41-28:96
+        resourceMarker 28:41-28:42
+        resourceDestination 28:42-28:95
+          resourceDestinationRaw 28:42-28:95
+            resourceDestinationString 28:42-28:95
+              data 28:42-28:95
+        resourceMarker 28:95-28:96
+    data 28:96-28:97
+lineEnding 28:97-29:1
+lineEndingBlank 29:1-30:1
+blockQuote 30:1-30:106
+  blockQuotePrefix 30:1-30:3
+    blockQuoteMarker 30:1-30:2
+    blockQuotePrefixWhitespace 30:2-30:3
+  content 30:3-30:106
+    paragraph 30:3-30:106
+      data 30:3-30:35
+      link 30:35-30:106
+        label 30:35-30:46
+          labelMarker 30:35-30:36
+          labelText 30:36-30:45
+            data 30:36-30:45
+          labelMarker 30:45-30:46
+        resource 30:46-30:106
+          resourceMarker 30:46-30:47
+          resourceDestination 30:47-30:105
+            resourceDestinationRaw 30:47-30:105
+              resourceDestinationString 30:47-30:105
+                data 30:47-30:105
+          resourceMarker 30:105-30:106
+lineEnding 30:106-31:1
+lineEndingBlank 31:1-32:1
+content 32:1-32:92
+  paragraph 32:1-32:92
+    data 32:1-32:39
+    link 32:39-32:91
+      label 32:39-32:50
+        labelMarker 32:39-32:40
+        labelText 32:40-32:49
+          data 32:40-32:49
+        labelMarker 32:49-32:50
+      resource 32:50-32:91
+        resourceMarker 32:50-32:51
+        resourceDestination 32:51-32:90
+          resourceDestinationRaw 32:51-32:90
+            resourceDestinationString 32:51-32:90
+              data 32:51-32:90
+        resourceMarker 32:90-32:91
+    data 32:91-32:92
+lineEnding 32:92-33:1
+lineEndingBlank 33:1-34:1
+content 34:1-34:95
+  paragraph 34:1-34:95
+    data 34:1-34:40
+    link 34:40-34:94
+      label 34:40-34:51
+        labelMarker 34:40-34:41
+        labelText 34:41-34:50
+          data 34:41-34:50
+        labelMarker 34:50-34:51
+      resource 34:51-34:94
+        resourceMarker 34:51-34:52
+        resourceDestination 34:52-34:93
+          resourceDestinationRaw 34:52-34:93
+            resourceDestinationString 34:52-34:93
+              data 34:52-34:93
+        resourceMarker 34:93-34:94
+    data 34:94-34:95
+lineEnding 34:95-35:1

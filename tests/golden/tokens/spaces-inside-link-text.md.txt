@@ -1,0 +1,185 @@
+atxHeading 1:1-1:26
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:26
+    data 1:3-1:26
+lineEnding 1:26-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-3:39
+  paragraph 3:1-3:39
+    link 3:1-3:31
+      label 3:1-3:9
+        labelMarker 3:1-3:2
+        labelText 3:2-3:8
+          data 3:2-3:8
+        labelMarker 3:8-3:9
+      resource 3:9-3:31
+        resourceMarker 3:9-3:10
+        resourceDestination 3:10-3:30
+          resourceDestinationRaw 3:10-3:30
+            resourceDestinationString 3:10-3:30
+              data 3:10-3:30
+        resourceMarker 3:30-3:31
+    data 3:31-3:39
+lineEnding 3:39-4:1
+lineEndingBlank 4:1-5:1
+content 5:1-5:41
+  paragraph 5:1-5:41
+    link 5:1-5:33
+      label 5:1-5:11
+        labelMarker 5:1-5:2
+        labelText 5:2-5:10
+          data 5:2-5:10
+        labelMarker 5:10-5:11
+      resource 5:11-5:33
+        resourceMarker 5:11-5:12
+        resourceDestination 5:12-5:32
+          resourceDestinationRaw 5:12-5:32
+            resourceDestinationString 5:12-5:32
+              data 5:12-5:32
+        resourceMarker 5:32-5:33
+    data 5:33-5:41
+lineEnding 5:41-6:1
+lineEndingBlank 6:1-7:1
+content 7:1-7:41
+  paragraph 7:1-7:41
+    link 7:1-7:33
+      label 7:1-7:11
+        labelMarker 7:1-7:2
+        labelText 7:2-7:10
+          data 7:2-7:3
+          codeText 7:3-7:9
+            codeTextSequence 7:3-7:4
+            codeTextData 7:4-7:8
+            codeTextSequence 7:8-7:9
+          data 7:9-7:10
+        labelMarker 7:10-7:11
+      resource 7:11-7:33
+        resourceMarker 7:11-7:12
+        resourceDestination 7:12-7:32
+          resourceDestinationRaw 7:12-7:32
+            resourceDestinationString 7:12-7:32
+              data 7:12-7:32
+        resourceMarker 7:32-7:33
+    data 7:33-7:41
+lineEnding 7:41-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-9:41
+  paragraph 9:1-9:41
+    link 9:1-9:33
+      label 9:1-9:11
+        labelMarker 9:1-9:2
+        labelText 9:2-9:10
+          data 9:2-9:3
+          emphasis 9:3-9:9
+            emphasisSequence 9:3-9:4
+            emphasisText 9:4-9:8
+              data 9:4-9:8
+            emphasisSequence 9:8-9:9
+          data 9:9-9:10
+        labelMarker 9:10-9:11
+      resource 9:11-9:33
+        resourceMarker 9:11-9:12
+        resourceDestination 9:12-9:32
+          resourceDestinationRaw 9:12-9:32
+            resourceDestinationString 9:12-9:32
+              data 9:12-9:32
+        resourceMarker 9:32-9:33
+    data 9:33-9:41
+lineEnding 9:41-10:1
+lineEndingBlank 10:1-11:1
+content 11:1-11:43
+  paragraph 11:1-11:43
+    link 11:1-11:35
+      label 11:1-11:13
+        labelMarker 11:1-11:2
+        labelText 11:2-11:12
+          data 11:2-11:3
+          strong 11:3-11:11
+            strongSequence 11:3-11:5
+            strongText 11:5-11:9
+              data 11:5-11:9
+            strongSequence 11:9-11:11
+          data 11:11-11:12
+        labelMarker 11:12-11:13
+      resource 11:13-11:35
+        resourceMarker 11:13-11:14
+        resourceDestination 11:14-11:34
+          resourceDestinationRaw 11:14-11:34
+            resourceDestinationString 11:14-11:34
+              data 11:14-11:34
+        resourceMarker 11:34-11:35
+    data 11:35-11:43
+lineEnding 11:43-12:1
+lineEndingBlank 12:1-13:1
+content 13:1-13:46
+  paragraph 13:1-13:46
+    link 13:1-13:38
+      label 13:1-13:16
+        labelMarker 13:1-13:2
+        labelText 13:2-13:15
+          data 13:2-13:15
+        labelMarker 13:15-13:16
+      resource 13:16-13:38
+        resourceMarker 13:16-13:17
+        resourceDestination 13:17-13:37
+          resourceDestinationRaw 13:17-13:37
+            resourceDestinationString 13:17-13:37
+              data 13:17-13:37
+        resourceMarker 13:37-13:38
+    data 13:38-13:46
+lineEnding 13:46-14:1
+lineEndingBlank 14:1-15:1
+content 15:1-15:46
+  paragraph 15:1-15:46
+    link 15:1-15:38
+      label 15:1-15:16
+        labelMarker 15:1-15:2
+        labelText 15:2-15:15
+          data 15:2-15:8
+          codeText 15:8-15:14
+            codeTextSequence 15:8-15:9
+            codeTextData 15:9-15:13
+            codeTextSequence 15:13-15:14
+          data 15:14-15:15
+        labelMarker 15:15-15:16
+      resource 15:16-15:38
+        resourceMarker 15:16-15:17
+        resourceDestination 15:17-15:37
+          resourceDestinationRaw 15:17-15:37
+            resourceDestinationString 15:17-15:37
+              data 15:17-15:37
+        resourceMarker 15:37-15:38
+    data 15:38-15:46
+lineEnding 15:46-16:1
+lineEndingBlank 16:1-17:1
+content 17:1-17:46
+  paragraph 17:1-17:46
+    link 17:1-17:38
+      label 17:1-17:16
+        labelMarker 17:1-17:2
+        labelText 17:2-17:15
+          data 17:2-17:3
+          emphasis 17:3-17:9
+            emphasisSequence 17:3-17:4
+            emphasisText 17:4-17:8
+              data 17:4-17:8
+            emphasisSequence 17:8-17:9
+          data 17:9-17:15
+        labelMarker 17:15-17:16
+      resource 17:16-17:38
+        resourceMarker 17:16-17:17
+        resourceDestination 17:17-17:37
+          resourceDestinationRaw 17:17-17:37
+            resourceDestinationString 17:17-17:37
+              data 17:17-17:37
+        resourceMarker 17:37-17:38
+    data 17:38-17:46
+lineEnding 17:46-18:1
+lineEndingBlank 18:1-19:1
+htmlFlow 19:1-21:6
+  htmlFlowData 19:1-19:35
+  lineEnding 19:35-20:1
+  htmlFlowData 20:1-20:33
+  lineEnding 20:33-21:1
+  htmlFlowData 21:1-21:6

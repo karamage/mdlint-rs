@@ -1,0 +1,44 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: -  -  -; Actual: ---",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: -  -  -; Actual: - - -",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: -  -  -; Actual: ***",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# HR Style Custom\n\nText\n\n---\n{MD035:5}\n\nText\n\n- - -\n{MD035:10}\n\nText\n\n-  -  -\n\nText\n\n***\n{MD035:19}\n\nText\n\n<!-- markdownlint-configure-file {\n  \"hr-style\": {\n    \"style\": \"-  -  -\"\n  }\n} -->\n"
+}

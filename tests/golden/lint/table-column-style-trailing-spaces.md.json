@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Table Column Style - Trailing Spaces\n\n## Aligned\n\n| Heading | Heading   | Heading |\n| ------- | --------- | ------- |\n| Text    | Text text | Text    |\n| Text    | Text text | Text    | \n| Text    | Text text | Text    |  \n| Text    | Text text | Text    |   \n\n## Compact\n\n| Heading | Heading | Heading |\n| --- | --- | --- |\n| Text | Text text | Text |\n| Text | Text text | Text | \n| Text | Text text | Text |  \n| Text | Text text | Text |   \n\n## Tight\n\n|Heading|Heading|Heading|\n|---|---|---|\n|Text|Text text|Text|\n|Text|Text text|Text| \n|Text|Text text|Text|  \n|Text|Text text|Text|   \n\n<!-- markdownlint-configure-file {\n  \"table-column-style\": {\n    \"style\": \"any\"\n  },\n  \"no-trailing-spaces\": false\n} -->\n"
+}

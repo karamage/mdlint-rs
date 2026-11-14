@@ -1,0 +1,1890 @@
+{
+ "errors": [
+  {
+   "lineNumber": 380,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: b",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    3
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 382,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: p",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 386,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: p",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    39
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 388,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: img",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    41
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 390,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: p",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    24
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* e",
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s *",
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "** s",
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "g **",
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "*** s",
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s ***",
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 31,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "_ e",
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s _",
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "__ s",
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "g __",
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "___ s",
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s ___",
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 31,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* b",
+   "errorRange": [
+    26,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s *",
+   "errorRange": [
+    42,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 42,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "** b",
+   "errorRange": [
+    27,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 27,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "g **",
+   "errorRange": [
+    41,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 41,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "*** b",
+   "errorRange": [
+    43,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 43,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s ***",
+   "errorRange": [
+    70,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 70,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "_ b",
+   "errorRange": [
+    26,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s _",
+   "errorRange": [
+    42,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 42,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 37,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "__ b",
+   "errorRange": [
+    27,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 27,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 37,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "g __",
+   "errorRange": [
+    41,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 41,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "___ b",
+   "errorRange": [
+    43,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 43,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s ___",
+   "errorRange": [
+    70,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 70,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* b",
+   "errorRange": [
+    36,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 36,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s *",
+   "errorRange": [
+    52,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 52,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "_ b",
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 31,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s _",
+   "errorRange": [
+    47,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 47,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* b",
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s *",
+   "errorRange": [
+    27,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 27,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s *",
+   "errorRange": [
+    27,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 27,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* b",
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 49,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "n _",
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 51,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* w",
+   "errorRange": [
+    25,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 25,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "** S",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 59,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "*** S",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 61,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "_ E",
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 63,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "__ S",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 65,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "___ S",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 67,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s *",
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 69,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "g **",
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 71,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s ***",
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 73,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s _",
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 75,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "g __",
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 77,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s ___",
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 79,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* e",
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 81,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "** s",
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 83,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "*** s",
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 85,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "_ e",
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "__ s",
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 89,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "___ s",
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 91,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s *",
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 93,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "g **",
+   "errorRange": [
+    29,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 95,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s ***",
+   "errorRange": [
+    43,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 43,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 97,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s _",
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 99,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "g __",
+   "errorRange": [
+    29,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s ___",
+   "errorRange": [
+    43,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 43,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 103,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "e **",
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 103,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "n **",
+   "errorRange": [
+    26,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 103,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "t **",
+   "errorRange": [
+    43,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 43,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 105,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "** a",
+   "errorRange": [
+    41,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 41,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 105,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "t **",
+   "errorRange": [
+    44,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 44,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 107,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* a",
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 107,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "s *",
+   "errorRange": [
+    23,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 111,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* i",
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 112,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "m *",
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 113,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* i",
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 113,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "m *",
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 116,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* s",
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 117,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "e *",
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 118,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* t",
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 118,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "e *",
+   "errorRange": [
+    19,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 127,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "*** s",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 133,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "** i",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 135,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "h ***",
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 137,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "h *",
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 139,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "g **",
+   "errorRange": [
+    19,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 145,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "** *",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 147,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* i",
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 149,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "** *",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 155,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* **",
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 161,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* **",
+   "errorRange": [
+    19,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 163,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "h *",
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 167,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* e",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 169,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "h *",
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 171,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "** s",
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 173,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "g **",
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 353,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* t",
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 354,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "t *",
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 356,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "_ t",
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 357,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "t _",
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 380,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* H",
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 380,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "L *",
+   "errorRange": [
+    26,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 390,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* H",
+   "errorRange": [
+    35,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 35,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 390,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "L *",
+   "errorRange": [
+    40,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 40,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading\n\n<!-- markdownlint-disable-file descriptive-link-text emphasis-style line-length strong-style -->\n\nLine with *Normal emphasis*\n\nLine with **Normal strong**\n\nLine with ***Normal strong and emphasis***\n\nLine with _Normal emphasis_\n\nLine with __Normal strong__\n\nLine with ___Normal strong and emphasis___\n\nBroken *emphasis* with spaces in {MD037}\n\nBroken **strong** with spaces in {MD037}\n\nBroken ***strong and emphasis*** with spaces in {MD037}\n\nBroken _emphasis_ with spaces in {MD037}\n\nBroken __strong__ with spaces in {MD037}\n\nBroken ___strong and emphasis___ with spaces in {MD037}\n\nMixed *ok emphasis* and *broken emphasis* {MD037}\n\nMixed **ok strong** and **broken strong** {MD037}\n\nMixed ***ok strong and emphasis*** and ***broken strong and emphasis*** {MD037}\n\nMixed _ok emphasis_ and _broken emphasis_ {MD037}\n\nMixed __ok strong__ and __broken strong__ {MD037}\n\nMixed ___ok strong and emphasis___ and ___broken strong and emphasis___ {MD037}\n\nMixed *ok emphasis* **ok strong** *broken emphasis* {MD037}\n\nMultiple *broken emphasis* _broken emphasis_ {MD037}\n\nOne-sided *broken emphasis* {MD037}\n\nOne-sided *broken emphasis* {MD037}\n\nWill _flag on_words with underscores before them. {MD037}\n\nThe same goes for words*with asterisks* after them. {MD037}\n\nBut not with escaped\\* asterisks\\* \\_and \\_underscores.\n\n* Emphasis* with left space is recognized as a list\n\n**Strong** with left space {MD037}\n\n***Strong and emphasis*** with left space {MD037}\n\n_Emphasis_ with left space {MD037}\n\n__Strong__ with left space {MD037}\n\n___Strong and emphasis___ with left space {MD037}\n\n*Emphasis* with right space {MD037}\n\n**Strong** with right space {MD037}\n\n***Strong and emphasis*** with right space {MD037}\n\n_Emphasis_ with right space {MD037}\n\n__Strong__ with right space {MD037}\n\n___Strong and emphasis___ with right space {MD037}\n\n{MD037} Left space *emphasis*\n\n{MD037} Left space **strong**\n\n{MD037} Left space ***strong and emphasis***\n\n{MD037} Left space _emphasis_\n\n{MD037} Left space __strong__\n\n{MD037} Left space ___strong and emphasis___\n\n{MD037} Right space *emphasis*\n\n{MD037} Right space **strong**\n\n{MD037} Right space ***strong and emphasis***\n\n{MD037} Right space _emphasis_\n\n{MD037} Right space __strong__\n\n{MD037} Right space ___strong and emphasis___\n\n**Multiple** spaces **in** emphasis **at** once. {MD037}\n\n**Multiple ** spaces ** in** emphasis **at** once. {MD037}\n\nThis is *an ambiguous* scenario {MD037}\n\n* List item *with emphasis* on the\n  first and *second lines*.\n* List *item* {MD037}\n* List *item* {MD037}\n* List *item* {MD037}\n* List item with\n  *hanging* emphasis\n  and *some* lines {MD037}\n  with *space* problems {MD037}\n  throughout *the* content {MD037}\n\nUncommon scenarios from the CommonMark specification (and some variations):\n***strong emph***\n***strong** in emph*\n***emph* in strong**\n**in strong *emph***\n*in emph **strong***\n\n***strong emph*** {MD037}\n\n*** strong** in emph* {possible MD037}\n\n*** emph* in strong** {possible MD037}\n\n**in strong *emph*** {MD037}\n\n***strong emph*** {MD037}\n\n***strong** in emph* {MD037}\n\n***emph* in strong** {MD037}\n\n**in strong *emph *** {possible MD037}\n\n*in emph **strong *** {possible MD037}\n\n***strong emph*** {MD037}\n\n** *strong**in emph* {MD037}\n\n***emph* in strong** {MD037}\n\n**in strong * emph*** (internal spaces are not detected)\n\n*in emph ** strong*** (internal spaces are not detected)\n\n***strong emph*** {MD037}\n\n***strong ** in emph* (internal spaces are not detected)\n\n***emph * in strong** (internal spaces are not detected)\n\n**in strong *emph*** {MD037}\n\n*in emph**strong* ** {MD037}\n\nText *emph***strong** text\n\nText *emph***strong** text {MD037}\n\nText *emph***strong** text {MD037}\n\nText *emph***strong** text {MD037}\n\nText *emph***strong** text {MD037}\n\n```markdown\nViolations * are * allowed in code blocks where emphasis does not apply.\n```\n\nEmphasis `inside * code * blocks` is okay.\n\nEmphasis `* inside` code `blocks *` is okay.\n\nEmphasis `inside *` code `* blocks` is okay.\n\nEmphasis `inside _ code _ blocks` is okay.\n\nEmphasis `_ inside` code `blocks _` is okay.\n\nEmphasis `inside _` code `_ blocks` is okay.\n\nMixed `code_span` scenarios are _also_ okay.\n\nMixed `code*span` scenarios are *also* okay.\n\nMixed `code*span` scenarios are _also_ okay.\n\nMixed `code_span` scenarios are *also* okay.\n\n[Link](under_score) followed by _underscore_\n\n[Link](un_der_score) followed by _underscore_\n\n[Link](un_der_sco_re) followed by _underscore_\n\n[Link](star*star) followed by *star*\n\n* [Link](star*star) followed by *star*\n\nText [Link](under_score) text _underscore_ text [Link](st*ar) text *star* text\n\n[Link [link] link](under_score) followed by _underscore_\n\n**under_score** text *under_score*\n\n*under_score* text **under_score**\n\n__star*star__ text _star*star_\n\n_star*star_ text __star*star__\n\n*_emphasis* text *emphasis*\n\n*emphasis_* text *emphasis*\n\n*emphasis* text *_emphasis*\n\n*emphasis* text *emphasis_*\n\ntext \\\\*emphasis* text *emphasis* text\n\ntext *emphasis\\\\* text *emphasis* text\n\ntext *emphasis* text \\\\*emphasis* text\n\ntext *emphasis* text *emphasis\\\\* text\n\ntext *star*_underscore_ text **star**_underscore_ text\n\ntext **star**_underscore_ text *star*_underscore_ text\n\ntext **star**_underscore_ text **star**_underscore_ text\n\ntext *star*_underscore_ text *star*__underscore__ text\n\ntext *star*__underscore__ text *star*_underscore_ text\n\ntext *star*__underscore__ text *star*__underscore__ text\n\ntext _underscore_*star* text __underscore__*star* text\n\ntext __underscore__*star* text _underscore_*star* text\n\ntext __underscore__*star* text __underscore__*star* text\n\ntext _underscore_*star* text _underscore_**star** text\n\ntext _underscore_**star** text _underscore_*star* text\n\ntext _underscore_**star** text _underscore_**star** text\n\n> * List with *emphasis* in blockquote\n>\n> > * List with *emphasis* in blockquote\n\n`* text *`\n\n`** text **`\n\n`*** text ***`\n\n`**** text ****`\n\n`***** text *****`\n\n`****** text ******`\n\n`******* text *******`\n\nunder_score\n_underscore_\n\nst*ar\n*star*\n\nunder_score\n*star*\n\nst*ar\n_underscore_\n\n*star*\n_underscore_\n\n_underscore_\n*star*\n\n_underscore\n_*star*\n\n*star\n*_underscore_\n\n[reference_link]\n_first_ and _second_\n\n[reference_link]\n*first* and *second*\n\n[reference*link]\n_first_ and _second_\n\n[reference*link]\n*first* and *second*\n\ntext [reference_link] under _ score text\n\ntext [reference*link] star * star text\n\n[reference_link]: https://example.com\n[reference*link]: https://example.com\n\n***text\n*text*\n***\n\n*** text\n*text*\n***\n\n*** text\n\\*text\\*\n***\n\n*** text\n**text**\n***\n\n| Table | Table |\n| ----- | ----- |\n| star  | x * y |\n| under | x _ y |\n\n| Table | Table |\n| ----- | ----- |\n| star  | x * y |\n| star  | x * y |\n| under | x _ y |\n| under | x _ y |\n\n| Table | Table                     |\n| ----- | ------------------------- |\n| star  | text *text* text          |\n| star  | text *text* text {MD037} |\n| star  | text *text* text {MD037} |\n| under | text _text_ text          |\n| under | text _text_ text {MD037} |\n| under | text _text_ text {MD037} |\n\n| Table | Table |\n| ----- | ----- |\n| x * y | x * y |\n| x** y | x** y |\n| x _ y | x _ y |\n| x__ y | x__ y |\n\n```yaml /* autogenerated */\n# YAML...\n```\n\nnew_value from *old_value* and *older_value*.\n\n:ballot_box_with_check: _Emoji syntax_\n\nsome_snake_case_function() is _called_\n\n_~/.ssh/id_rsa_ and _emphasis_\n\nPartial *em*phasis of a *wo*rd.\n\nEmphasis <b>inside *HTML* content</b> {MD033} {MD037}\n\n<p> {MD033}\nEmphasis inside * HTML * content\n</p>\n\nEmphasis <p data=\"inside * attribute * content\"></p> {MD033}\n\nEmphasis <img alt=\"inside * attribute * content\"/> {MD033}\n\nEmphasis <p data=\"* attribute *\">*HTML*</p> {MD033} {MD037}\n\nEmbedded underscore is okay:\nText _emphas_i_s_ text _emphasis_\n"
+}

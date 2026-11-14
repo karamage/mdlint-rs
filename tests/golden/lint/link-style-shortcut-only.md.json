@@ -1,0 +1,463 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[url](https://example.com)",
+   "errorRange": [
+    6,
+    26
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "![url](https://example.com)",
+   "errorRange": [
+    6,
+    27
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[url](<https://example.com>)",
+   "errorRange": [
+    6,
+    28
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "![url](<https://example.com>)",
+   "errorRange": [
+    6,
+    29
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[url](https://example.com \"tit...",
+   "errorRange": [
+    6,
+    34
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "![url](https://example.com \"ti...",
+   "errorRange": [
+    6,
+    35
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[url](https://example.com",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 18,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "![url](https://example.com",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[text][url]",
+   "errorRange": [
+    6,
+    11
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "![text][url]",
+   "errorRange": [
+    6,
+    12
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[url][]",
+   "errorRange": [
+    6,
+    7
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "![url][]",
+   "errorRange": [
+    6,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "<https://example.com>",
+   "errorRange": [
+    6,
+    21
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[url](https://example.com/embe...",
+   "errorRange": [
+    6,
+    46
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[url](https://example.com/back...",
+   "errorRange": [
+    6,
+    44
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "<https://example.com/embedded\\...",
+   "errorRange": [
+    6,
+    41
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 49,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "<https://example.com/backslash...",
+   "errorRange": [
+    6,
+    41
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 55,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[url](<https://example.com/emb...",
+   "errorRange": [
+    6,
+    43
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[url](<https://example.com/emb...",
+   "errorRange": [
+    6,
+    43
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 59,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[url](https://example.com/\\(pa...",
+   "errorRange": [
+    6,
+    37
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 61,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[url](https://example.com/pa(r...",
+   "errorRange": [
+    6,
+    37
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 63,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[url](relative/path)",
+   "errorRange": [
+    6,
+    20
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 65,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[url](#fragment)",
+   "errorRange": [
+    6,
+    16
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 67,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "<https://example.com/pa)re(ns>",
+   "errorRange": [
+    6,
+    30
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 69,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[url](https://example.com/an>g...",
+   "errorRange": [
+    6,
+    35
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 71,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "<user@example.com>",
+   "errorRange": [
+    6,
+    18
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 73,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[user@example.com](user@exampl...",
+   "errorRange": [
+    6,
+    36
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 75,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[user@example.com][email]",
+   "errorRange": [
+    6,
+    25
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 77,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[email][]",
+   "errorRange": [
+    6,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Link Style Shortcut Only\n\nText [url](https://example.com) text {MD054}\n\nText ![url](https://example.com) text {MD054}\n\nText [url](<https://example.com>) text {MD054}\n\nText ![url](<https://example.com>) text {MD054}\n\nText [url](https://example.com \"title\") text {MD054}\n\nText ![url](https://example.com \"title\") text {MD054}\n\nText {MD054} [url](https://example.com\n\"title\") text\n\nText {MD054} ![url](https://example.com\n\"title\") text\n\nText [text][url] text {MD054}\n\nText ![text][url] text {MD054}\n\nText [url][] text {MD054}\n\nText ![url][] text {MD054}\n\nText [url] text\n\nText ![url] text\n\nText <https://example.com> text {MD054}\n\n[url]: https://example.com \"title\"\n\n[undefined]\n\nText [url](https://example.com/embedded\\3backslash) text {MD054}\n\nText [url](https://example.com/backslash\\[escape) text {MD054}\n\nText [embedded-backslash] text\n\nText [backslash-escape] text\n\nText <https://example.com/embedded\\3backslash> text {MD054}\n\nText <https://example.com/backslash[no-escape> text {MD054}\n\n[embedded-backslash]: https://example.com/embedded\\3backslash\n\n[backslash-escape]: https://example.com/backslash\\[escape\n\nText [url](<https://example.com/embedded space>) text {MD054}\n\nText [url](<https://example.com/embedded)paren>) text {MD054}\n\nText [url](https://example.com/\\(parens\\)) text {MD054}\n\nText [url](https://example.com/pa(re(ns))) text {MD054}\n\nText [url](relative/path) text {MD054}\n\nText [url](#fragment) text {MD054}\n\nText <https://example.com/pa)re(ns> text {MD054}\n\nText [url](https://example.com/an>g<le>) text {MD054}\n\nText <user@example.com> text {MD054}\n\nText [user@example.com](user@example.com) text {MD054}\n\nText [user@example.com][email] text {MD054}\n\nText [email][] text {MD054}\n\nText [email] text\n\n[email]: user@example.com\n\n<!-- markdownlint-configure-file {\n  \"link-fragments\": false,\n  \"link-image-style\": {\n    \"autolink\": false,\n    \"inline\": false,\n    \"full\": false,\n    \"collapsed\": false\n  }\n} -->\n"
+}

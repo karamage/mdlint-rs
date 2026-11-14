@@ -1,0 +1,18 @@
+{
+ "errors": [
+  {
+   "lineNumber": 1,
+   "ruleNames": [
+    "MD043",
+    "required-headings"
+   ],
+   "ruleDescription": "Required heading structure",
+   "errorDetail": "Expected: [No heading]; Actual: # One {MD043}",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# One {MD043}\n\n## Two\n\n### Three\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": []\n  }\n} -->\n"
+}

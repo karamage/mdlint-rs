@@ -1,0 +1,861 @@
+atxHeading 1:1-1:26
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:26
+    data 1:3-1:26
+lineEnding 1:26-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-3:16
+  paragraph 3:1-3:16
+    link 3:1-3:16
+      label 3:1-3:3
+        labelMarker 3:1-3:2
+        labelText 3:2-3:2
+        labelMarker 3:2-3:3
+      resource 3:3-3:16
+        resourceMarker 3:3-3:4
+        resourceDestination 3:4-3:15
+          resourceDestinationRaw 3:4-3:15
+            resourceDestinationString 3:4-3:15
+              data 3:4-3:15
+        resourceMarker 3:15-3:16
+lineEnding 3:16-4:1
+lineEndingBlank 4:1-5:1
+content 5:1-5:20
+  paragraph 5:1-5:20
+    link 5:1-5:20
+      label 5:1-5:6
+        labelMarker 5:1-5:2
+        labelText 5:2-5:5
+          data 5:2-5:5
+        labelMarker 5:5-5:6
+      resource 5:6-5:20
+        resourceMarker 5:6-5:7
+        resourceDestination 5:7-5:19
+          resourceDestinationRaw 5:7-5:19
+            resourceDestinationString 5:7-5:19
+              data 5:7-5:19
+        resourceMarker 5:19-5:20
+lineEnding 5:20-6:1
+lineEndingBlank 6:1-7:1
+content 7:1-7:22
+  paragraph 7:1-7:22
+    link 7:1-7:22
+      label 7:1-7:8
+        labelMarker 7:1-7:2
+        labelText 7:2-7:7
+          data 7:2-7:7
+        labelMarker 7:7-7:8
+      resource 7:8-7:22
+        resourceMarker 7:8-7:9
+        resourceDestination 7:9-7:21
+          resourceDestinationRaw 7:9-7:21
+            resourceDestinationString 7:9-7:21
+              data 7:9-7:21
+        resourceMarker 7:21-7:22
+lineEnding 7:22-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-9:22
+  paragraph 9:1-9:22
+    link 9:1-9:22
+      label 9:1-9:8
+        labelMarker 9:1-9:2
+        labelText 9:2-9:7
+          codeText 9:2-9:7
+            codeTextSequence 9:2-9:3
+            codeTextData 9:3-9:6
+            codeTextSequence 9:6-9:7
+        labelMarker 9:7-9:8
+      resource 9:8-9:22
+        resourceMarker 9:8-9:9
+        resourceDestination 9:9-9:21
+          resourceDestinationRaw 9:9-9:21
+            resourceDestinationString 9:9-9:21
+              data 9:9-9:21
+        resourceMarker 9:21-9:22
+lineEnding 9:22-10:1
+lineEndingBlank 10:1-11:1
+content 11:1-11:22
+  paragraph 11:1-11:22
+    link 11:1-11:22
+      label 11:1-11:8
+        labelMarker 11:1-11:2
+        labelText 11:2-11:7
+          emphasis 11:2-11:7
+            emphasisSequence 11:2-11:3
+            emphasisText 11:3-11:6
+              data 11:3-11:6
+            emphasisSequence 11:6-11:7
+        labelMarker 11:7-11:8
+      resource 11:8-11:22
+        resourceMarker 11:8-11:9
+        resourceDestination 11:9-11:21
+          resourceDestinationRaw 11:9-11:21
+            resourceDestinationString 11:9-11:21
+              data 11:9-11:21
+        resourceMarker 11:21-11:22
+lineEnding 11:22-12:1
+lineEndingBlank 12:1-13:1
+content 13:1-13:24
+  paragraph 13:1-13:24
+    link 13:1-13:24
+      label 13:1-13:10
+        labelMarker 13:1-13:2
+        labelText 13:2-13:9
+          strong 13:2-13:9
+            strongSequence 13:2-13:4
+            strongText 13:4-13:7
+              data 13:4-13:7
+            strongSequence 13:7-13:9
+        labelMarker 13:9-13:10
+      resource 13:10-13:24
+        resourceMarker 13:10-13:11
+        resourceDestination 13:11-13:23
+          resourceDestinationRaw 13:11-13:23
+            resourceDestinationString 13:11-13:23
+              data 13:11-13:23
+        resourceMarker 13:23-13:24
+lineEnding 13:24-14:1
+lineEndingBlank 14:1-15:1
+content 15:1-15:26
+  paragraph 15:1-15:26
+    link 15:1-15:26
+      label 15:1-15:12
+        labelMarker 15:1-15:2
+        labelText 15:2-15:11
+          data 15:2-15:11
+        labelMarker 15:11-15:12
+      resource 15:12-15:26
+        resourceMarker 15:12-15:13
+        resourceDestination 15:13-15:25
+          resourceDestinationRaw 15:13-15:25
+            resourceDestinationString 15:13-15:25
+              data 15:13-15:25
+        resourceMarker 15:25-15:26
+lineEnding 15:26-16:1
+lineEndingBlank 16:1-17:1
+content 17:1-17:26
+  paragraph 17:1-17:26
+    link 17:1-17:18
+      label 17:1-17:4
+        labelMarker 17:1-17:2
+        labelText 17:2-17:3
+          data 17:2-17:3
+        labelMarker 17:3-17:4
+      resource 17:4-17:18
+        resourceMarker 17:4-17:5
+        resourceDestination 17:5-17:17
+          resourceDestinationRaw 17:5-17:17
+            resourceDestinationString 17:5-17:17
+              data 17:5-17:17
+        resourceMarker 17:17-17:18
+    data 17:18-17:26
+lineEnding 17:26-18:1
+lineEndingBlank 18:1-19:1
+content 19:1-19:29
+  paragraph 19:1-19:29
+    link 19:1-19:21
+      label 19:1-19:7
+        labelMarker 19:1-19:2
+        labelText 19:2-19:6
+          data 19:2-19:6
+        labelMarker 19:6-19:7
+      resource 19:7-19:21
+        resourceMarker 19:7-19:8
+        resourceDestination 19:8-19:20
+          resourceDestinationRaw 19:8-19:20
+            resourceDestinationString 19:8-19:20
+              data 19:8-19:20
+        resourceMarker 19:20-19:21
+    data 19:21-19:29
+lineEnding 19:29-20:1
+lineEndingBlank 20:1-21:1
+content 21:1-21:29
+  paragraph 21:1-21:29
+    link 21:1-21:21
+      label 21:1-21:7
+        labelMarker 21:1-21:2
+        labelText 21:2-21:6
+          data 21:2-21:6
+        labelMarker 21:6-21:7
+      resource 21:7-21:21
+        resourceMarker 21:7-21:8
+        resourceDestination 21:8-21:20
+          resourceDestinationRaw 21:8-21:20
+            resourceDestinationString 21:8-21:20
+              data 21:8-21:20
+        resourceMarker 21:20-21:21
+    data 21:21-21:29
+lineEnding 21:29-22:1
+lineEndingBlank 22:1-23:1
+content 23:1-23:30
+  paragraph 23:1-23:30
+    link 23:1-23:22
+      label 23:1-23:8
+        labelMarker 23:1-23:2
+        labelText 23:2-23:7
+          data 23:2-23:7
+        labelMarker 23:7-23:8
+      resource 23:8-23:22
+        resourceMarker 23:8-23:9
+        resourceDestination 23:9-23:21
+          resourceDestinationRaw 23:9-23:21
+            resourceDestinationString 23:9-23:21
+              data 23:9-23:21
+        resourceMarker 23:21-23:22
+    data 23:22-23:30
+lineEnding 23:30-24:1
+lineEndingBlank 24:1-25:1
+content 25:1-25:32
+  paragraph 25:1-25:32
+    link 25:1-25:24
+      label 25:1-25:10
+        labelMarker 25:1-25:2
+        labelText 25:2-25:9
+          data 25:2-25:9
+        labelMarker 25:9-25:10
+      resource 25:10-25:24
+        resourceMarker 25:10-25:11
+        resourceDestination 25:11-25:23
+          resourceDestinationRaw 25:11-25:23
+            resourceDestinationString 25:11-25:23
+              data 25:11-25:23
+        resourceMarker 25:23-25:24
+    data 25:24-25:32
+lineEnding 25:32-26:1
+lineEndingBlank 26:1-27:1
+content 27:1-27:32
+  paragraph 27:1-27:32
+    link 27:1-27:24
+      label 27:1-27:10
+        labelMarker 27:1-27:2
+        labelText 27:2-27:9
+          data 27:2-27:3
+          codeText 27:3-27:8
+            codeTextSequence 27:3-27:4
+            codeTextData 27:4-27:7
+            codeTextSequence 27:7-27:8
+          data 27:8-27:9
+        labelMarker 27:9-27:10
+      resource 27:10-27:24
+        resourceMarker 27:10-27:11
+        resourceDestination 27:11-27:23
+          resourceDestinationRaw 27:11-27:23
+            resourceDestinationString 27:11-27:23
+              data 27:11-27:23
+        resourceMarker 27:23-27:24
+    data 27:24-27:32
+lineEnding 27:32-28:1
+lineEndingBlank 28:1-29:1
+content 29:1-29:32
+  paragraph 29:1-29:32
+    link 29:1-29:24
+      label 29:1-29:10
+        labelMarker 29:1-29:2
+        labelText 29:2-29:9
+          data 29:2-29:3
+          emphasis 29:3-29:8
+            emphasisSequence 29:3-29:4
+            emphasisText 29:4-29:7
+              data 29:4-29:7
+            emphasisSequence 29:7-29:8
+          data 29:8-29:9
+        labelMarker 29:9-29:10
+      resource 29:10-29:24
+        resourceMarker 29:10-29:11
+        resourceDestination 29:11-29:23
+          resourceDestinationRaw 29:11-29:23
+            resourceDestinationString 29:11-29:23
+              data 29:11-29:23
+        resourceMarker 29:23-29:24
+    data 29:24-29:32
+lineEnding 29:32-30:1
+lineEndingBlank 30:1-31:1
+content 31:1-31:34
+  paragraph 31:1-31:34
+    link 31:1-31:26
+      label 31:1-31:12
+        labelMarker 31:1-31:2
+        labelText 31:2-31:11
+          data 31:2-31:3
+          strong 31:3-31:10
+            strongSequence 31:3-31:5
+            strongText 31:5-31:8
+              data 31:5-31:8
+            strongSequence 31:8-31:10
+          data 31:10-31:11
+        labelMarker 31:11-31:12
+      resource 31:12-31:26
+        resourceMarker 31:12-31:13
+        resourceDestination 31:13-31:25
+          resourceDestinationRaw 31:13-31:25
+            resourceDestinationString 31:13-31:25
+              data 31:13-31:25
+        resourceMarker 31:25-31:26
+    data 31:26-31:34
+lineEnding 31:34-32:1
+lineEndingBlank 32:1-33:1
+content 33:1-34:68
+  paragraph 33:1-34:68
+    data 33:1-33:40
+    lineEnding 33:40-34:1
+    link 34:1-34:68
+      label 34:1-34:44
+        labelMarker 34:1-34:2
+        labelText 34:2-34:43
+          image 34:2-34:43
+            label 34:2-34:19
+              labelImageMarker 34:2-34:3
+              labelMarker 34:3-34:4
+              labelText 34:4-34:18
+                data 34:4-34:18
+              labelMarker 34:18-34:19
+            resource 34:19-34:43
+              resourceMarker 34:19-34:20
+              resourceDestination 34:20-34:42
+                resourceDestinationRaw 34:20-34:42
+                  resourceDestinationString 34:20-34:42
+                    data 34:20-34:42
+              resourceMarker 34:42-34:43
+        labelMarker 34:43-34:44
+      resource 34:44-34:68
+        resourceMarker 34:44-34:45
+        resourceDestination 34:45-34:67
+          resourceDestinationRaw 34:45-34:67
+            resourceDestinationString 34:45-34:67
+              data 34:45-34:67
+        resourceMarker 34:67-34:68
+lineEnding 34:68-35:1
+lineEndingBlank 35:1-36:1
+content 36:1-38:2
+  paragraph 36:1-38:2
+    data 36:1-36:33
+    lineEnding 36:33-37:1
+    linePrefix 37:1-37:3
+    data 37:3-37:25
+    link 37:25-37:36
+      label 37:25-37:29
+        labelMarker 37:25-37:26
+        labelText 37:26-37:28
+          data 37:26-37:28
+        labelMarker 37:28-37:29
+      resource 37:29-37:36
+        resourceMarker 37:29-37:30
+        resourceDestination 37:30-37:35
+          resourceDestinationRaw 37:30-37:35
+            resourceDestinationString 37:30-37:35
+              data 37:30-37:35
+        resourceMarker 37:35-37:36
+    data 37:36-37:58
+    lineEnding 37:58-38:1
+    data 38:1-38:2
+lineEnding 38:2-39:1
+lineEndingBlank 39:1-40:1
+content 40:1-45:2
+  paragraph 40:1-45:2
+    data 40:1-40:37
+    lineEnding 40:37-41:1
+    linePrefix 41:1-41:3
+    data 41:3-41:26
+    link 41:26-41:37
+      label 41:26-41:30
+        labelMarker 41:26-41:27
+        labelText 41:27-41:29
+          data 41:27-41:29
+        labelMarker 41:29-41:30
+      resource 41:30-41:37
+        resourceMarker 41:30-41:31
+        resourceDestination 41:31-41:36
+          resourceDestinationRaw 41:31-41:36
+            resourceDestinationString 41:31-41:36
+              data 41:31-41:36
+        resourceMarker 41:36-41:37
+    data 41:37-41:59
+    lineEnding 41:59-42:1
+    linePrefix 42:1-42:3
+    data 42:3-42:31
+    lineEnding 42:31-43:1
+    linePrefix 43:1-43:3
+    data 43:3-43:26
+    link 43:26-43:37
+      label 43:26-43:30
+        labelMarker 43:26-43:27
+        labelText 43:27-43:29
+          data 43:27-43:29
+        labelMarker 43:29-43:30
+      resource 43:30-43:37
+        resourceMarker 43:30-43:31
+        resourceDestination 43:31-43:36
+          resourceDestinationRaw 43:31-43:36
+            resourceDestinationString 43:31-43:36
+              data 43:31-43:36
+        resourceMarker 43:36-43:37
+    data 43:37-43:61
+    lineEnding 43:61-44:1
+    linePrefix 44:1-44:3
+    data 44:3-44:16
+    lineEnding 44:16-45:1
+    data 45:1-45:2
+lineEnding 45:2-46:1
+lineEndingBlank 46:1-47:1
+content 47:1-49:18
+  paragraph 47:1-49:18
+    link 47:1-47:16
+      label 47:1-47:8
+        labelMarker 47:1-47:2
+        labelText 47:2-47:7
+          data 47:2-47:7
+        labelMarker 47:7-47:8
+      resource 47:8-47:16
+        resourceMarker 47:8-47:9
+        resourceDestination 47:9-47:15
+          resourceDestinationRaw 47:9-47:15
+            resourceDestinationString 47:9-47:15
+              data 47:9-47:15
+        resourceMarker 47:15-47:16
+    hardBreakTrailing 47:16-47:18
+    lineEnding 47:18-48:1
+    link 48:1-48:15
+      label 48:1-48:7
+        labelMarker 48:1-48:2
+        labelText 48:2-48:6
+          data 48:2-48:6
+        labelMarker 48:6-48:7
+      resource 48:7-48:15
+        resourceMarker 48:7-48:8
+        resourceDestination 48:8-48:14
+          resourceDestinationRaw 48:8-48:14
+            resourceDestinationString 48:8-48:14
+              data 48:8-48:14
+        resourceMarker 48:14-48:15
+    hardBreakTrailing 48:15-48:17
+    lineEnding 48:17-49:1
+    link 49:1-49:18
+      label 49:1-49:9
+        labelMarker 49:1-49:2
+        labelText 49:2-49:8
+          data 49:2-49:8
+        labelMarker 49:8-49:9
+      resource 49:9-49:18
+        resourceMarker 49:9-49:10
+        resourceDestination 49:10-49:17
+          resourceDestinationRaw 49:10-49:17
+            resourceDestinationString 49:10-49:17
+              data 49:10-49:17
+        resourceMarker 49:17-49:18
+lineEnding 49:18-50:1
+lineEndingBlank 50:1-51:1
+content 51:1-51:68
+  paragraph 51:1-51:68
+    data 51:1-51:13
+    link 51:13-51:60
+      label 51:13-51:39
+        labelMarker 51:13-51:14
+        labelText 51:14-51:38
+          data 51:14-51:38
+        labelMarker 51:38-51:39
+      resource 51:39-51:60
+        resourceMarker 51:39-51:40
+        resourceDestination 51:40-51:59
+          resourceDestinationRaw 51:40-51:59
+            resourceDestinationString 51:40-51:59
+              data 51:40-51:59
+        resourceMarker 51:59-51:60
+    data 51:60-51:68
+lineEnding 51:68-52:1
+lineEndingBlank 52:1-53:1
+content 53:1-53:69
+  paragraph 53:1-53:69
+    data 53:1-53:13
+    link 53:13-53:61
+      label 53:13-53:40
+        labelMarker 53:13-53:14
+        labelText 53:14-53:39
+          data 53:14-53:39
+        labelMarker 53:39-53:40
+      resource 53:40-53:61
+        resourceMarker 53:40-53:41
+        resourceDestination 53:41-53:60
+          resourceDestinationRaw 53:41-53:60
+            resourceDestinationString 53:41-53:60
+              data 53:41-53:60
+        resourceMarker 53:60-53:61
+    data 53:61-53:69
+lineEnding 53:69-54:1
+lineEndingBlank 54:1-55:1
+content 55:1-55:82
+  paragraph 55:1-55:82
+    data 55:1-55:13
+    link 55:13-55:74
+      label 55:13-55:53
+        labelMarker 55:13-55:14
+        labelText 55:14-55:52
+          data 55:14-55:52
+        labelMarker 55:52-55:53
+      resource 55:53-55:74
+        resourceMarker 55:53-55:54
+        resourceDestination 55:54-55:73
+          resourceDestinationRaw 55:54-55:73
+            resourceDestinationString 55:54-55:73
+              data 55:54-55:73
+        resourceMarker 55:73-55:74
+    data 55:74-55:82
+lineEnding 55:82-56:1
+lineEndingBlank 56:1-57:1
+content 57:1-58:55
+  paragraph 57:1-58:55
+    data 57:1-57:9
+    link 57:9-58:47
+      label 57:9-58:26
+        labelMarker 57:9-57:10
+        labelText 57:10-58:25
+          lineEnding 57:10-58:1
+          linePrefix 58:1-58:2
+          data 58:2-58:25
+        labelMarker 58:25-58:26
+      resource 58:26-58:47
+        resourceMarker 58:26-58:27
+        resourceDestination 58:27-58:46
+          resourceDestinationRaw 58:27-58:46
+            resourceDestinationString 58:27-58:46
+              data 58:27-58:46
+        resourceMarker 58:46-58:47
+    data 58:47-58:55
+lineEnding 58:55-59:1
+lineEndingBlank 59:1-60:1
+content 60:1-61:68
+  paragraph 60:1-61:68
+    data 60:1-60:9
+    link 60:9-61:46
+      label 60:9-61:25
+        labelMarker 60:9-60:10
+        labelText 60:10-61:24
+          lineSuffix 60:10-60:11
+          lineEnding 60:11-61:1
+          data 61:1-61:24
+        labelMarker 61:24-61:25
+      resource 61:25-61:46
+        resourceMarker 61:25-61:26
+        resourceDestination 61:26-61:45
+          resourceDestinationRaw 61:26-61:45
+            resourceDestinationString 61:26-61:45
+              data 61:26-61:45
+        resourceMarker 61:45-61:46
+    data 61:46-61:68
+lineEnding 61:68-62:1
+lineEndingBlank 62:1-63:1
+content 63:1-64:45
+  paragraph 63:1-64:45
+    data 63:1-63:9
+    link 63:9-64:23
+      label 63:9-64:2
+        labelMarker 63:9-63:10
+        labelText 63:10-64:1
+          data 63:10-63:34
+          lineSuffix 63:34-63:35
+          lineEnding 63:35-64:1
+        labelMarker 64:1-64:2
+      resource 64:2-64:23
+        resourceMarker 64:2-64:3
+        resourceDestination 64:3-64:22
+          resourceDestinationRaw 64:3-64:22
+            resourceDestinationString 64:3-64:22
+              data 64:3-64:22
+        resourceMarker 64:22-64:23
+    data 64:23-64:45
+lineEnding 64:45-65:1
+lineEndingBlank 65:1-66:1
+content 66:1-67:32
+  paragraph 66:1-67:32
+    data 66:1-66:9
+    link 66:9-67:24
+      label 66:9-67:3
+        labelMarker 66:9-66:10
+        labelText 66:10-67:2
+          data 66:10-66:34
+          lineEnding 66:34-67:1
+          linePrefix 67:1-67:2
+        labelMarker 67:2-67:3
+      resource 67:3-67:24
+        resourceMarker 67:3-67:4
+        resourceDestination 67:4-67:23
+          resourceDestinationRaw 67:4-67:23
+            resourceDestinationString 67:4-67:23
+              data 67:4-67:23
+        resourceMarker 67:23-67:24
+    data 67:24-67:32
+lineEnding 67:32-68:1
+lineEndingBlank 68:1-69:1
+content 69:1-71:54
+  paragraph 69:1-71:54
+    data 69:1-69:9
+    link 69:9-71:24
+      label 69:9-71:3
+        labelMarker 69:9-69:10
+        labelText 69:10-71:2
+          lineSuffix 69:10-69:11
+          lineEnding 69:11-70:1
+          data 70:1-70:37
+          lineEnding 70:37-71:1
+          linePrefix 71:1-71:2
+        labelMarker 71:2-71:3
+      resource 71:3-71:24
+        resourceMarker 71:3-71:4
+        resourceDestination 71:4-71:23
+          resourceDestinationRaw 71:4-71:23
+            resourceDestinationString 71:4-71:23
+              data 71:4-71:23
+        resourceMarker 71:23-71:24
+    data 71:24-71:54
+lineEnding 71:54-72:1
+lineEndingBlank 72:1-73:1
+content 73:1-75:45
+  paragraph 73:1-75:45
+    data 73:1-73:9
+    link 73:9-75:23
+      label 73:9-75:2
+        labelMarker 73:9-73:10
+        labelText 73:10-75:1
+          lineEnding 73:10-74:1
+          linePrefix 74:1-74:2
+          data 74:2-74:38
+          lineSuffix 74:38-74:39
+          lineEnding 74:39-75:1
+        labelMarker 75:1-75:2
+      resource 75:2-75:23
+        resourceMarker 75:2-75:3
+        resourceDestination 75:3-75:22
+          resourceDestinationRaw 75:3-75:22
+            resourceDestinationString 75:3-75:22
+              data 75:3-75:22
+        resourceMarker 75:22-75:23
+    data 75:23-75:45
+lineEnding 75:45-76:1
+lineEndingBlank 76:1-77:1
+content 77:1-77:8
+  paragraph 77:1-77:8
+    link 77:1-77:8
+      label 77:1-77:3
+        labelMarker 77:1-77:2
+        labelText 77:2-77:2
+        labelMarker 77:2-77:3
+      reference 77:3-77:8
+        referenceMarker 77:3-77:4
+        referenceString 77:4-77:7
+          data 77:4-77:7
+        referenceMarker 77:7-77:8
+lineEnding 77:8-78:1
+lineEndingBlank 78:1-79:1
+content 79:1-79:12
+  paragraph 79:1-79:12
+    link 79:1-79:12
+      label 79:1-79:7
+        labelMarker 79:1-79:2
+        labelText 79:2-79:6
+          data 79:2-79:6
+        labelMarker 79:6-79:7
+      reference 79:7-79:12
+        referenceMarker 79:7-79:8
+        referenceString 79:8-79:11
+          data 79:8-79:11
+        referenceMarker 79:11-79:12
+lineEnding 79:12-80:1
+lineEndingBlank 80:1-81:1
+content 81:1-81:21
+  paragraph 81:1-81:21
+    link 81:1-81:13
+      label 81:1-81:8
+        labelMarker 81:1-81:2
+        labelText 81:2-81:7
+          data 81:2-81:7
+        labelMarker 81:7-81:8
+      reference 81:8-81:13
+        referenceMarker 81:8-81:9
+        referenceString 81:9-81:12
+          data 81:9-81:12
+        referenceMarker 81:12-81:13
+    data 81:13-81:21
+lineEnding 81:21-82:1
+lineEndingBlank 82:1-83:1
+content 83:1-83:21
+  paragraph 83:1-83:21
+    link 83:1-83:13
+      label 83:1-83:8
+        labelMarker 83:1-83:2
+        labelText 83:2-83:7
+          data 83:2-83:7
+        labelMarker 83:7-83:8
+      reference 83:8-83:13
+        referenceMarker 83:8-83:9
+        referenceString 83:9-83:12
+          data 83:9-83:12
+        referenceMarker 83:12-83:13
+    data 83:13-83:21
+lineEnding 83:21-84:1
+lineEndingBlank 84:1-85:1
+content 85:1-85:22
+  paragraph 85:1-85:22
+    link 85:1-85:14
+      label 85:1-85:9
+        labelMarker 85:1-85:2
+        labelText 85:2-85:8
+          data 85:2-85:8
+        labelMarker 85:8-85:9
+      reference 85:9-85:14
+        referenceMarker 85:9-85:10
+        referenceString 85:10-85:13
+          data 85:10-85:13
+        referenceMarker 85:13-85:14
+    data 85:14-85:22
+lineEnding 85:22-86:1
+lineEndingBlank 86:1-87:1
+content 87:1-87:6
+  paragraph 87:1-87:6
+    link 87:1-87:6
+      label 87:1-87:6
+        labelMarker 87:1-87:2
+        labelText 87:2-87:5
+          data 87:2-87:5
+        labelMarker 87:5-87:6
+lineEnding 87:6-88:1
+lineEndingBlank 88:1-89:1
+content 89:1-89:15
+  paragraph 89:1-89:15
+    link 89:1-89:7
+      label 89:1-89:7
+        labelMarker 89:1-89:2
+        labelText 89:2-89:6
+          data 89:2-89:6
+        labelMarker 89:6-89:7
+    data 89:7-89:15
+lineEnding 89:15-90:1
+lineEndingBlank 90:1-91:1
+content 91:1-91:15
+  paragraph 91:1-91:15
+    link 91:1-91:7
+      label 91:1-91:7
+        labelMarker 91:1-91:2
+        labelText 91:2-91:6
+          data 91:2-91:6
+        labelMarker 91:6-91:7
+    data 91:7-91:15
+lineEnding 91:15-92:1
+lineEndingBlank 92:1-93:1
+content 93:1-93:16
+  paragraph 93:1-93:16
+    link 93:1-93:8
+      label 93:1-93:8
+        labelMarker 93:1-93:2
+        labelText 93:2-93:7
+          data 93:2-93:7
+        labelMarker 93:7-93:8
+    data 93:8-93:16
+lineEnding 93:16-94:1
+lineEndingBlank 94:1-95:1
+content 95:1-95:8
+  paragraph 95:1-95:8
+    link 95:1-95:8
+      label 95:1-95:6
+        labelMarker 95:1-95:2
+        labelText 95:2-95:5
+          data 95:2-95:5
+        labelMarker 95:5-95:6
+      reference 95:6-95:8
+        referenceMarker 95:6-95:7
+        referenceMarker 95:7-95:8
+lineEnding 95:8-96:1
+lineEndingBlank 96:1-97:1
+content 97:1-97:17
+  paragraph 97:1-97:17
+    link 97:1-97:9
+      label 97:1-97:7
+        labelMarker 97:1-97:2
+        labelText 97:2-97:6
+          data 97:2-97:6
+        labelMarker 97:6-97:7
+      reference 97:7-97:9
+        referenceMarker 97:7-97:8
+        referenceMarker 97:8-97:9
+    data 97:9-97:17
+lineEnding 97:17-98:1
+lineEndingBlank 98:1-99:1
+content 99:1-99:17
+  paragraph 99:1-99:17
+    link 99:1-99:9
+      label 99:1-99:7
+        labelMarker 99:1-99:2
+        labelText 99:2-99:6
+          data 99:2-99:6
+        labelMarker 99:6-99:7
+      reference 99:7-99:9
+        referenceMarker 99:7-99:8
+        referenceMarker 99:8-99:9
+    data 99:9-99:17
+lineEnding 99:17-100:1
+lineEndingBlank 100:1-101:1
+content 101:1-101:18
+  paragraph 101:1-101:18
+    link 101:1-101:10
+      label 101:1-101:8
+        labelMarker 101:1-101:2
+        labelText 101:2-101:7
+          data 101:2-101:7
+        labelMarker 101:7-101:8
+      reference 101:8-101:10
+        referenceMarker 101:8-101:9
+        referenceMarker 101:9-101:10
+    data 101:10-101:18
+lineEnding 101:18-102:1
+lineEndingBlank 102:1-103:1
+content 103:1-103:27
+  definition 103:1-103:27
+    definitionLabel 103:1-103:6
+      definitionLabelMarker 103:1-103:2
+      definitionLabelString 103:2-103:5
+        data 103:2-103:5
+      definitionLabelMarker 103:5-103:6
+    definitionMarker 103:6-103:7
+    lineSuffix 103:7-103:8
+    definitionDestination 103:8-103:27
+      definitionDestinationRaw 103:8-103:27
+        definitionDestinationString 103:8-103:27
+          data 103:8-103:27
+lineEnding 103:27-104:1
+lineEndingBlank 104:1-105:1
+content 105:1-105:38
+  paragraph 105:1-105:38
+    data 105:1-105:18
+    data 105:18-105:19
+    data 105:19-105:38
+lineEnding 105:38-106:1
+lineEndingBlank 106:1-107:1
+content 107:1-107:37
+  paragraph 107:1-107:37
+    data 107:1-107:12
+    image 107:12-107:37
+      label 107:12-107:26
+        labelImageMarker 107:12-107:13
+        labelMarker 107:13-107:14
+        labelText 107:14-107:25
+          data 107:14-107:25
+        labelMarker 107:25-107:26
+      resource 107:26-107:37
+        resourceMarker 107:26-107:27
+        resourceDestination 107:27-107:36
+          resourceDestinationRaw 107:27-107:36
+            resourceDestinationString 107:27-107:36
+              data 107:27-107:36
+        resourceMarker 107:36-107:37
+lineEnding 107:37-108:1
+lineEndingBlank 108:1-109:1
+htmlFlow 109:1-111:6
+  htmlFlowData 109:1-109:35
+  lineEnding 109:35-110:1
+  htmlFlowData 110:1-110:33
+  lineEnding 110:33-111:1
+  htmlFlowData 111:1-111:6
+undefinedReferenceShortcut 105:18-105:29
+  undefinedReference 105:18-105:29
+    data 105:19-105:20
+    data 105:20-105:25
+    data 105:25-105:28

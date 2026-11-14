@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "First line top level heading\n============================\n\nThis shouldn't trigger MD041\n"
+}

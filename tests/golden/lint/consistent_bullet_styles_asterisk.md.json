@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# consistent_bullet_styles_asterisk\n\n* Item\n  * Item\n  * Item\n"
+}

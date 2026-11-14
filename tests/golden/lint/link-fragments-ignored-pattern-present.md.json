@@ -1,0 +1,21 @@
+{
+ "errors": [
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Missing](#missing)",
+   "errorRange": [
+    1,
+    19
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Link Fragments Ignored Pattern Present\n\n## Heading\n\n[Present](#heading)\n\n[Ignored](#ignored)\n\n[Missing](#missing) {MD051}\n\n<!-- markdownlint-configure-file {\n  \"link-fragments\": {\n    \"ignored_pattern\": \"^igno\"\n  }\n} -->\n"
+}

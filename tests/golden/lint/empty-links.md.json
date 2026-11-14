@@ -1,0 +1,349 @@
+{
+ "errors": [
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 8",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 2,
+    "insertText": "  "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 14",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 2,
+    "insertText": "  "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text]()",
+   "errorRange": [
+    1,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text](<>)",
+   "errorRange": [
+    1,
+    10
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text]( <> )",
+   "errorRange": [
+    1,
+    12
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text](<> \"title\")",
+   "errorRange": [
+    1,
+    18
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text]( <> \"title\" )",
+   "errorRange": [
+    1,
+    20
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text](#)",
+   "errorRange": [
+    1,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text]( # )",
+   "errorRange": [
+    1,
+    11
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text](# \"title\")",
+   "errorRange": [
+    1,
+    17
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text]( # \"title\" )",
+   "errorRange": [
+    1,
+    19
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text][frag]",
+   "errorRange": [
+    1,
+    12
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text][ frag ]",
+   "errorRange": [
+    1,
+    14
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text][\t\tfRAg\t\t]",
+   "errorRange": [
+    1,
+    16
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[frag][]",
+   "errorRange": [
+    1,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[frag]",
+   "errorRange": [
+    1,
+    6
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 76,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text]()",
+   "errorRange": [
+    1,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 80,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text]()",
+   "errorRange": [
+    1,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 82,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text]()",
+   "errorRange": [
+    1,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 85,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text]()",
+   "errorRange": [
+    1,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[text]()",
+   "errorRange": [
+    1,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading\n\n## Empty links\n\n[text]() {MD042}\n\n[text](<>) {MD042}\n\n[text]( <> ) {MD042}\n\n[text](<> \"title\") {MD042}\n\n[text]( <> \"title\" ) {MD042}\n\n[text](#) {MD042}\n\n[text]( # ) {MD042}\n\n[text](# \"title\") {MD042}\n\n[text]( # \"title\" ) {MD042}\n\n[text][frag] {MD042}\n\n[text][ frag ] {MD042}\n\n[text][  fRAg  ] {MD010} {MD042}\n\n[frag][] {MD042}\n\n[frag] {MD042}\n\n[frag]: #\n\n## Non-empty links\n\n### frag\n\n[text](link)\n\n[text]( link )\n\n[text](link \"title\")\n\n[text]( link \"title\" )\n\n[text](<link>)\n\n[text]( <link> )\n\n[text](<link> \"title\")\n\n[text]( <link> \"title\" )\n\n[text](#frag)\n\n[text]( #frag )\n\n[text](#frag \"title\")\n\n[text]( #frag \"title\" )\n\n[text][ref]\n\n[text][ ref ]\n\n[ref]: link\n\n[text]\n\n[text]: link\n\n## Inline of links with empty link (#308)\n\n[text](link-1)\n[text]() {MD042}\n[text](link-3)\n\n[text](link-1)\n[text]() {MD042}\n[text](link-3)\n[text]() {MD042}\n\n[text](link-1)\n[text]() {MD042}\n[text](link-3)\n[text]() {MD042}\n[text](link-5)\n"
+}

@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Changelog\n\n## 1.0.0\n\n### Fixes\n\n### Features\n\n## 2.0.0\n\n### Fixes\n\n### Features\n\n## 2.1.0\n\n### Fixes\n\n### Features\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"# Changelog\",\n      \"^\",\n      \"%% ^\\\\d+\\\\.\\\\d+\\\\.\\\\d+$\",\n      \"### Fixes\",\n      \"### Features\",\n      \"^\"\n    ]\n  },\n  \"no-duplicate-heading\": false\n} -->\n"
+}

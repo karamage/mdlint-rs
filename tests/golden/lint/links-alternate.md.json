@@ -1,0 +1,437 @@
+{
+ "errors": [
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(Incorrect link syntax)[https://www.example.com/]",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    49
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 49,
+    "insertText": "[Incorrect link syntax](https://www.example.com/)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/",
+   "errorRange": [
+    6,
+    20
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 20,
+    "insertText": "<https://example.com/>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/bare",
+   "errorRange": [
+    42,
+    24
+   ],
+   "fixInfo": {
+    "editColumn": 42,
+    "deleteCount": 24,
+    "insertText": "<https://example.com/bare>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/bare",
+   "errorRange": [
+    6,
+    24
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 24,
+    "insertText": "<https://example.com/bare>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/",
+   "errorRange": [
+    48,
+    20
+   ],
+   "fixInfo": {
+    "editColumn": 48,
+    "deleteCount": 20,
+    "insertText": "<https://example.com/>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/bare",
+   "errorRange": [
+    44,
+    24
+   ],
+   "fixInfo": {
+    "editColumn": 44,
+    "deleteCount": 24,
+    "insertText": "<https://example.com/bare>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/dir",
+   "errorRange": [
+    6,
+    23
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 23,
+    "insertText": "<https://example.com/dir>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/file.txt",
+   "errorRange": [
+    6,
+    28
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 28,
+    "insertText": "<https://example.com/file.txt>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/dir/dir/fi...",
+   "errorRange": [
+    6,
+    44
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 44,
+    "insertText": "<https://example.com/dir/dir/file?query=param>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/same",
+   "errorRange": [
+    43,
+    24
+   ],
+   "fixInfo": {
+    "editColumn": 43,
+    "deleteCount": 24,
+    "insertText": "<https://example.com/same>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/same",
+   "errorRange": [
+    46,
+    24
+   ],
+   "fixInfo": {
+    "editColumn": 46,
+    "deleteCount": 24,
+    "insertText": "<https://example.com/same>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/first",
+   "errorRange": [
+    6,
+    25
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 25,
+    "insertText": "<https://example.com/first>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/second",
+   "errorRange": [
+    42,
+    26
+   ],
+   "fixInfo": {
+    "editColumn": 42,
+    "deleteCount": 26,
+    "insertText": "<https://example.com/second>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/third",
+   "errorRange": [
+    85,
+    25
+   ],
+   "fixInfo": {
+    "editColumn": 85,
+    "deleteCount": 25,
+    "insertText": "<https://example.com/third>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[link ]",
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 34,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ link]",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 36,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ link ]",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 36,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ link ]",
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 38,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[link ]",
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 40,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ link]",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 42,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ link ]",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 42,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ link ]",
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Detailed Link Results\n\nText <https://example.com/> text {MD034}\n\nText <https://example.com/brackets> text <https://example.com/bare> text {MD034}\n\nText <https://example.com/bare> text <https://example.com/brackets> text {MD034}\n\nText `code https://example.com/code code` text <https://example.com/> text {MD034}\n\n> Text <https://example.com/brackets> text <https://example.com/bare> text {MD034}\n\nText <https://example.com/dir> {MD034}\ntext <https://example.com/file.txt> {MD034}\ntext <https://example.com/dir/dir>\ntext <https://example.com/dir/dir/file?query=param> {MD034}\n\n```text\nCode https://example.com/code?type=fence code\n```\n\n    Code https://example.com/code?type=indent code\n\nText <https://example.com/same> more text <https://example.com/same> still more text <https://example.com/same> done {MD034}\n\nText <https://example.com/same> more \\* text <https://example.com/same> more \\[ text <https://example.com/same> done {MD034}\n\nText <https://example.com/first> more text <https://example.com/second> still more text <https://example.com/third> done {MD034}\n\n[Incorrect link syntax](https://www.example.com/) {MD011}\n\nText [link](https://example.com/) text. {MD039}\n\nText [link](https://example.com/) text. {MD039}\n\nText [link](https://example.com/) text. {MD039}\n\nText [link][reference] text. {MD039}\n\nText [link][reference] text. {MD039}\n\nText [link][reference] text. {MD039}\n\n[reference]: https://example.com/\n\n<!-- markdownlint-configure-file {\n  \"line-length\": false,\n  \"code-block-style\": false,\n  \"descriptive-link-text\": false\n} -->\n"
+}

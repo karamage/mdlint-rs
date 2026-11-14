@@ -1,0 +1,197 @@
+{
+ "errors": [
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    35,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    40,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    35,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    40,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    35,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 37,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 38,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 44,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    37,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 53,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    38,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 54,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    38,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Table Column Style - Irregular Trailing Pipe\n\n## Aligned / Edge Pipes\n\n| Heading | Heading   | Heading |\n| ------- | --------- | ------- |\n| Text    | Text text | Text    |\n| Text    | Text      | Text text |\n| Text    | Text text | Text    |\n\n{MD060:-3}\n\n| Heading | Heading   | Heading |\n| ------- | --------- | ------- |\n| Text    | Text text | Text text text |\n| Text    | Text      | Text    |\n| Text    | Text text | Text text |\n\n{MD060:-2} {MD060:-4}\n\n| Heading | Heading   | Heading |\n| ------- | --------- | ------- |\n| Text    | Text text | Text text text |\n| Text    | Text text | Text text |\n\n{MD060:-2} {MD060:-3}\n\n| Heading | Heading   | Heading |\n| ------- | --------- | ------- |\n| Text    | Text text | Text    |\n| Text    | Text      | Text |\n| Text    | Text text | Text    |\n\n{MD060:-3}\n\n| Heading | Heading   | Heading |\n| ------- | --------- | ---- |\n| Text    | Text text | Text |\n| Text    | Text text | Text |\n\n{MD060:-2} {MD060:-3} {MD060:-4}\n\n| Heading | Heading   | Heading   |\n| ------- | --------- | ----------- |\n| Text    | Text text | Text text |\n| Text    | Text text | Text text |\n\n{MD060:-4}\n\n| Heading | Heading |\n| ------- | ------- |\n| Text    | Text    |\n| Text    | Text text text text      |\n| Text    | Text text text text text |\n\n{MD060:-2} {MD060:-3}\n\n## Aligned / No Edge Pipes\n\nHeading | Heading   | Heading\n------- | --------- | -------\nText    | Text text | Text\nText    | Text      | Text text\nText    | Text text | Text\n\nHeading | Heading   | Heading\n------- | --------- | -------\nText    | Text text | Text text text\nText    | Text      | Text\nText    | Text text | Text text\n\nHeading | Heading   | Heading\n------- | --------- | -------\nText    | Text text | Text text text\nText    | Text text | Text text\n\nHeading | Heading   | Heading\n------- | --------- | -------\nText    | Text text | Text\nText    | Text      | Text\nText    | Text text | Text\n\nHeading | Heading   | Heading\n------- | --------- | ----\nText    | Text text | Text\nText    | Text text | Text\n\nHeading | Heading   | Heading\n------- | --------- | ---------\nText    | Text text | Text\nText    | Text text | Text\n\nHeading | Heading\n------- | -------\nText    | Text\nText    | Text text text text\nText    | Text text text text text\n\n<!-- markdownlint-configure-file {\n  \"table-column-style\": {\n    \"style\": \"aligned\"\n  },\n  \"table-pipe-style\": false\n} -->\n"
+}

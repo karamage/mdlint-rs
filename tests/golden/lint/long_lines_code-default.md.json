@@ -1,0 +1,213 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 128",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    48
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 139",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    59
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 111",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    31
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 111",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    31
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 18,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 111",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    31
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 111",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    31
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 20,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 111",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    31
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 22,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 128",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    48
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 111",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    31
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 111",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    31
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 111",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    31
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 111",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    31
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 111",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    31
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# long_lines_code-default\n\nThis is a short line.\n\nThis is a very very very very very very very very very very very very very very very very very very very very long line. {MD013}\n\nThis is a short line.\n\n```text\nHere is a short line in a code block.\nHere is a very very very very very very very very very very very very very very very very very very very long line in a code block. {MD013}\n```\n\nThis is a short line.\n\n| First Heading  | Second Heading | Third Heading  | Fourth Heading | Fifth Heading  | Sixth  Heading | {MD013}\n| -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | {MD013}\n| Content Cell   | Content Cell   | Content Cell   | Content Cell   | Content Cell   | Content Cell   | {MD013}\n| ============== | ============== | ============== | ============== | ============== | ============== | {MD013}\n| Footer Cell    | Footer Cell    | Footer Cell    | Footer Cell    | Footer Cell    | Footer Cell    | {MD013}\n\nThis is a very very very very very very very very very very very very very very very very very very very very long line. {MD013}\n\nAnother line.\n\n| First Heading  | Second Heading | Third Heading  | Fourth Heading | Fifth Heading  | Sixth  Heading | {MD013}\n| -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | {MD013}\n| Content Cell   | Content Cell   | Content Cell   | Content Cell   | Content Cell   | Content Cell   | {MD013}\n| ============== | ============== | ============== | ============== | ============== | ============== | {MD013}\n| Footer Cell    | Footer Cell    | Footer Cell    | Footer Cell    | Footer Cell    | Footer Cell    | {MD013}\n"
+}

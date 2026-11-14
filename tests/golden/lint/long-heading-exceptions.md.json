@@ -1,0 +1,53 @@
+{
+ "errors": [
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 127",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    47
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 127",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    47
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 127",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    47
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading\n\nText\n\n## Heading heading heading heading heading heading heading heading heading heading heading heading heading heading heading heading\n\nText\n\nText text text text text text text text text text text text text text text text text text text text text text text text {MD013}\n\n## Heading heading\n\nText\n\nText text text text text text text text text text text text text text text text text text text text text text text text {MD013}\n\n### Heading heading heading heading heading heading heading heading heading heading heading heading heading heading heading heading heading\n\nText\n\nText text text text text text text text text text text text text text text text text text text text text text text text {MD013}\n\n<!-- markdownlint-configure-file {\n  \"line-length\": {\n    \"headings\": false\n  }\n} -->\n"
+}

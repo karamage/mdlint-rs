@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Project Name\n\n## Description\n\n## Examples\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"# Project Name\",\n      \"## Description\",\n      \"?\"\n    ]\n  }\n} -->\n"
+}

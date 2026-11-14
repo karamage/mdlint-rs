@@ -1,0 +1,18 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD001",
+    "heading-increment"
+   ],
+   "ruleDescription": "Heading levels should only increment by one level at a time",
+   "errorDetail": "Expected: h2; Actual: h3",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "---\ntitle: heading_increment-title_level3_bad\n---\n\n### level 3 {MD001}\n"
+}

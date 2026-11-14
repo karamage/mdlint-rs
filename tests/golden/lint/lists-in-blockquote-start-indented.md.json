@@ -1,0 +1,157 @@
+{
+ "errors": [
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">   + Item {MD027}",
+   "errorRange": [
+    3,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">   + Item {MD027}",
+   "errorRange": [
+    3,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 34,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">   + Item {MD027}",
+   "errorRange": [
+    3,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">   + Item {MD027}",
+   "errorRange": [
+    3,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 76,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">   1. Item {MD027}",
+   "errorRange": [
+    3,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 77,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">   1. Item {MD027}",
+   "errorRange": [
+    3,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 80,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">   1. Item {MD027}",
+   "errorRange": [
+    3,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 89,
+   "ruleNames": [
+    "MD027",
+    "no-multiple-space-blockquote"
+   ],
+   "ruleDescription": "Multiple spaces after blockquote symbol",
+   "errorDetail": null,
+   "errorContext": ">   1. Item {MD027}",
+   "errorRange": [
+    3,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Lists in Blockquote Start Indented\n\nText\n\n  + Item\n  + Item\n    more\n    item\n  + Item\n    + Item\n    + Item\n      more\n      item\n    + Item\n      + Item\n      + Item\n    + Item\n  + Item\n\nText\n\n    Code\n\nText\n\n<!-- markdownlint-disable ul-indent -->\n\n> Text\n>\n> + Item {MD027}\n> + Item {MD027}\n>     more\n>     item\n> + Item {MD027}\n>     + Item\n>     + Item\n>       more\n>       item\n>     + Item\n>       + Item\n>       + Item\n>     + Item\n> + Item {MD027}\n>\n> Text\n>\n>     Code\n\n<!-- markdownlint-restore -->\n\nText\n\n  1. Item\n  1. Item\n     more\n     item\n  1. Item\n     1. Item\n     1. Item\n        more\n        item\n     1. Item\n        1. Item\n        1. Item\n     1. Item\n  1. Item\n\nText\n\n    Code\n\nText\n\n> Text\n>\n> 1. Item {MD027}\n> 1. Item {MD027}\n>      more\n>      item\n> 1. Item {MD027}\n>      1. Item\n>      1. Item\n>         more\n>         item\n>      1. Item\n>         1. Item\n>         1. Item\n>      1. Item\n> 1. Item {MD027}\n>\n> Text\n>\n>     Code\n\nText\n\n<!-- markdownlint-configure-file {\n  \"ul-indent\": {\n    \"start_indented\": true\n  }\n} -->\n"
+}

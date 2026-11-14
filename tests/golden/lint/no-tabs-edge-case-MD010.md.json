@@ -1,0 +1,65 @@
+{
+ "errors": [
+  {
+   "lineNumber": 1,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    13
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 13,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 2,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 5",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 2,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 34",
+   "errorContext": null,
+   "errorRange": [
+    34,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 34,
+    "deleteCount": 3,
+    "insertText": ""
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "text {MD010}\ntext and text 2 {MD010}\ntexts with trailing spaces{MD010}\n\n<!-- markdownlint-configure-file {\n  \"no-trailing-spaces\": false,\n  \"no-hard-tabs\": {\n    \"spaces_per_tab\": 0\n  },\n  \"first-line-heading\": false\n} -->\n"
+}

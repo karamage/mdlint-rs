@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Prettier `--tab-width=4`\n\nText\n\n-   Item\n    -   Item\n        -   Item\n\nText\n\n-   Item\n-   Item\n    -   Item\n    -   Item\n        -   Item\n        -   Item\n\nText\n\n1. Item\n    1. Item\n        1. Item\n\nText\n\n1. Item\n2. Item\n    1. Item\n    2. Item\n        1. Item\n        2. Item\n\nText\n\n<!-- markdownlint-configure-file\n{\n  \"list-marker-space\": {\n    \"ul_multi\": 3,\n    \"ul_single\": 3\n  },\n  \"ul-indent\": {\n    \"indent\": 4\n  }\n}\n-->\n"
+}

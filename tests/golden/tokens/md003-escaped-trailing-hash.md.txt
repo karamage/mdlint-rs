@@ -1,0 +1,110 @@
+atxHeading 1:1-1:10
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:10
+    data 1:3-1:10
+lineEnding 1:10-2:1
+lineEndingBlank 2:1-3:1
+atxHeading 3:1-3:33
+  atxHeadingSequence 3:1-3:3
+  whitespace 3:3-3:4
+  atxHeadingText 3:4-3:33
+    data 3:4-3:31
+    characterEscape 3:31-3:33
+      escapeMarker 3:31-3:32
+      characterEscapeValue 3:32-3:33
+lineEnding 3:33-4:1
+lineEndingBlank 4:1-5:1
+atxHeading 5:1-5:41
+  atxHeadingSequence 5:1-5:3
+  whitespace 5:3-5:4
+  atxHeadingText 5:4-5:41
+    data 5:4-5:39
+    characterEscape 5:39-5:41
+      escapeMarker 5:39-5:40
+      characterEscapeValue 5:40-5:41
+lineEnding 5:41-6:1
+lineEndingBlank 6:1-7:1
+atxHeading 7:1-7:36
+  atxHeadingSequence 7:1-7:4
+  whitespace 7:4-7:5
+  atxHeadingText 7:5-7:36
+    data 7:5-7:32
+    characterEscape 7:32-7:34
+      escapeMarker 7:32-7:33
+      characterEscapeValue 7:33-7:34
+    characterEscape 7:34-7:36
+      escapeMarker 7:34-7:35
+      characterEscapeValue 7:35-7:36
+lineEnding 7:36-8:1
+lineEndingBlank 8:1-9:1
+atxHeading 9:1-9:44
+  atxHeadingSequence 9:1-9:4
+  whitespace 9:4-9:5
+  atxHeadingText 9:5-9:44
+    data 9:5-9:40
+    characterEscape 9:40-9:42
+      escapeMarker 9:40-9:41
+      characterEscapeValue 9:41-9:42
+    characterEscape 9:42-9:44
+      escapeMarker 9:42-9:43
+      characterEscapeValue 9:43-9:44
+lineEnding 9:44-10:1
+lineEndingBlank 10:1-11:1
+atxHeading 11:1-11:35
+  atxHeadingSequence 11:1-11:4
+  whitespace 11:4-11:5
+  atxHeadingText 11:5-11:35
+    data 11:5-11:33
+    characterEscape 11:33-11:35
+      escapeMarker 11:33-11:34
+      characterEscapeValue 11:34-11:35
+lineEnding 11:35-12:1
+lineEndingBlank 12:1-13:1
+atxHeading 13:1-13:43
+  atxHeadingSequence 13:1-13:4
+  whitespace 13:4-13:5
+  atxHeadingText 13:5-13:43
+    data 13:5-13:41
+    characterEscape 13:41-13:43
+      escapeMarker 13:41-13:42
+      characterEscapeValue 13:42-13:43
+lineEnding 13:43-14:1
+lineEndingBlank 14:1-15:1
+atxHeading 15:1-15:42
+  atxHeadingSequence 15:1-15:4
+  whitespace 15:4-15:5
+  atxHeadingText 15:5-15:39
+    data 15:5-15:39
+  whitespace 15:39-15:40
+  atxHeadingSequence 15:40-15:42
+lineEnding 15:42-16:1
+lineEndingBlank 16:1-17:1
+atxHeading 17:1-17:49
+  atxHeadingSequence 17:1-17:4
+  whitespace 17:4-17:5
+  atxHeadingText 17:5-17:49
+    data 17:5-17:49
+lineEnding 17:49-18:1
+lineEndingBlank 18:1-19:1
+atxHeading 19:1-19:43
+  atxHeadingSequence 19:1-19:4
+  whitespace 19:4-19:5
+  atxHeadingText 19:5-19:43
+    data 19:5-19:40
+    characterEscape 19:40-19:42
+      escapeMarker 19:40-19:41
+      characterEscapeValue 19:41-19:42
+    data 19:42-19:43
+lineEnding 19:43-20:1
+lineEndingBlank 20:1-21:1
+atxHeading 21:1-21:50
+  atxHeadingSequence 21:1-21:4
+  whitespace 21:4-21:5
+  atxHeadingText 21:5-21:50
+    data 21:5-21:47
+    characterEscape 21:47-21:49
+      escapeMarker 21:47-21:48
+      characterEscapeValue 21:48-21:49
+    data 21:49-21:50
+lineEnding 21:50-22:1

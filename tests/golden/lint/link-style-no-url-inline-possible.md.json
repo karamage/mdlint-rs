@@ -1,0 +1,45 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[https://example.com](https://...",
+   "errorRange": [
+    6,
+    42
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 42,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[https://example.com](<https:/...",
+   "errorRange": [
+    6,
+    44
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 44,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Link Style No URL Inline Possible\n\nText <https://example.com> text {MD054}\n\nText ![https://example.com](https://example.com) text\n\nText <https://example.com> text {MD054}\n\nText ![https://example.com](<https://example.com>) text\n\nText [https://example.com](https://example.com/page \"title\") text\n\nText ![https://example.com](https://example.com/page \"title\") text\n\nText [https://example.com](https://example.com \"title\") text\n\nText ![https://example.com](https://example.com \"title\") text\n\nText [https://example.com][url] text\n\nText ![https://example.com][url] text\n\nText [https://example.com][url-title] text\n\nText ![https://example.com][url-title] text\n\nText <https://example.com> text\n\n[url]: https://example.com\n[url-title]: https://example.com \"title\"\n\nText [link](https://example.com) text\n\nText ![link](https://example.com) text\n\nText [link][url] text\n\nText ![link][url] text\n\nText [url][] text\n\nText ![url][] text\n\nText [url] text\n\nText ![url] text\n\nText [file.md](file.md) text\n\nText <user@example.com> text\n\nText [user@example.com](user@example.com) text\n(allowed by !url_inline because email address is not an absolute URL)\n\nText [user@example.com][email] text\n\nText [email][] text\n\nText [email] text\n\n[email]: user@example.com\n\n<!-- markdownlint-configure-file {\n  \"descriptive-link-text\": false,\n  \"link-image-style\": {\n    \"url_inline\": false\n  }\n} -->\n"
+}

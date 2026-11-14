@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Blanks Around\n\n---\n\n## MD022/blanks-around-headings\n\n>\n### Alpha\n> >\n\n<!-- comment -->\n### Beta\n<!-- comments --><!-- comments -->\n\n> Text\n>\n> ### Gamma\n> >\n> > Text\n\n---\n\n## MD031/blanks-around-fences\n\n> >\n```js\nconsole.log();\n```\n>\n\n<!-- prettier-ignore -->\n```js\nconsole.log();\n```\n<!-- prettier-ignore -->\n\n> Text\n>\n> ```js\n> console.log();\n> ```\n> >\n> >Text\n\n---\n\n## MD032/blanks-around-lists\n\n>\n- List item\n>>\n\n  <!--comments--><!--  comments  -->\n- List item\n<!--comment-->\n\n> Text\n>\n> - List item\n>>\n>> Text\n"
+}

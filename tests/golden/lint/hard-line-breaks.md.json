@@ -1,0 +1,309 @@
+{
+ "errors": [
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 4",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 36,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 4",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 48,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 54,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 58,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 61,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 62,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 63,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 65,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 67,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 71,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Hard Line Breaks\n\nhard  \nbreak\n\nhard\\\nbreak\n\nhard\nbreak\n\nhard  \n  break\n\nhard\\\n  break\n\n*hard  \nbreak*\n\n*hard\\\nbreak*\n\n`code\nspan`\n\n`code\\\nspan`\n\nnot\\\n\nnot\n\n## not\\\n\n### not\n\n- Item\n\n- Item\n\n  - Item\n\n  - Item\n\nText text\ntext `code\nspan code\nspan` text\ntext\n\nText text\ntext text\ntext\n\nText text\ntext `code\nspan` text\n\nText text\ntext `code\nspan code\nspan` text\n\nText text\n\nText `code span` text\n\nText text  \n`code span`  \ntext text\n\n{MD009:9}\n{MD009:24}\n{MD009:32}\n{MD009:36}\n{MD009:39}\n{MD009:41}\n{MD009:43}\n{MD009:48}\n{MD009:54}\n{MD009:58}\n{MD009:61}\n{MD009:62}\n{MD009:63}\n{MD009:65}\n{MD009:67}\n{MD009:71}\n\n<!-- markdownlint-configure-file {\n  \"no-trailing-spaces\": {\n    \"strict\": true\n  }\n} -->\n"
+}

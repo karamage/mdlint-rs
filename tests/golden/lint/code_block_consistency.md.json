@@ -1,0 +1,18 @@
+{
+ "errors": [
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: indented; Actual: fenced",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# code_block_consistency\n\nThis is text.\n\n    This is a\n    code block.\n\nAnd here is more text\n\n```text\nand here is a different {MD046:10}\ncode block\n```\n"
+}

@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# One\n\n## Two\n\n### THREE\n\n## four\n\n## Five\n\n### SiX\n\n#### 7\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"# One\",\n      \"*\",\n      \"### Three\",\n      \"*\",\n      \"### Six\",\n      \"*\",\n      \"#### 7\"\n    ]\n  }\n} -->\n"
+}

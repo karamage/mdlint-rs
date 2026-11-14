@@ -1,0 +1,157 @@
+{
+ "errors": [
+  {
+   "lineNumber": 4,
+   "ruleNames": [
+    "MD014",
+    "commands-show-output"
+   ],
+   "ruleDescription": "Dollar signs used before commands without showing output",
+   "errorDetail": null,
+   "errorContext": "$ code {MD014}",
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD014",
+    "commands-show-output"
+   ],
+   "ruleDescription": "Dollar signs used before commands without showing output",
+   "errorDetail": null,
+   "errorContext": "$ code {MD014}",
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD014",
+    "commands-show-output"
+   ],
+   "ruleDescription": "Dollar signs used before commands without showing output",
+   "errorDetail": null,
+   "errorContext": "$ code {MD014}",
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD014",
+    "commands-show-output"
+   ],
+   "ruleDescription": "Dollar signs used before commands without showing output",
+   "errorDetail": null,
+   "errorContext": "$ code {MD014}",
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD014",
+    "commands-show-output"
+   ],
+   "ruleDescription": "Dollar signs used before commands without showing output",
+   "errorDetail": null,
+   "errorContext": "$ code {MD014}",
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD014",
+    "commands-show-output"
+   ],
+   "ruleDescription": "Dollar signs used before commands without showing output",
+   "errorDetail": null,
+   "errorContext": "$ code {MD014}",
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 40,
+   "ruleNames": [
+    "MD014",
+    "commands-show-output"
+   ],
+   "ruleDescription": "Dollar signs used before commands without showing output",
+   "errorDetail": null,
+   "errorContext": "$ npm install --save multimatc...",
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 46,
+   "ruleNames": [
+    "MD014",
+    "commands-show-output"
+   ],
+   "ruleDescription": "Dollar signs used before commands without showing output",
+   "errorDetail": null,
+   "errorContext": " $ ls example {MD014}",
+   "errorRange": [
+    2,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Code Block Dollar Fence\n\n```fence\ncode {MD014}\n```\n\ntext\n\n```fence\ncode {MD014}\n```\n\ntext\n\n```fence\ncode {MD014}\ncode {MD014}\n```\n\ntext\n\n```fence\ncode {MD014}\ncode {MD014}\n```\n\ntext\n\n```fence\n$ code\ncode\n$ code\ncode\n```\n\ntext\n\n```sh\n\nnpm install --save multimatch {MD014}\n```\n\nSpace-prefixed command with no output:\n\n```sh\n ls example {MD014}\n```\n"
+}

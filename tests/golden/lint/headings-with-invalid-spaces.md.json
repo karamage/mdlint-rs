@@ -1,0 +1,237 @@
+{
+ "errors": [
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD018",
+    "no-missing-space-atx"
+   ],
+   "ruleDescription": "No space after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "## Non-breaking space {MD018}",
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD018",
+    "no-missing-space-atx"
+   ],
+   "ruleDescription": "No space after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "##  Extra non-breaking space {...",
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD019",
+    "no-multiple-space-atx"
+   ],
+   "ruleDescription": "Multiple spaces after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "##  Extra normal space {MD019}",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD019",
+    "no-multiple-space-atx"
+   ],
+   "ruleDescription": "Multiple spaces after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "##\t\tExtra Tab {MD019}",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD020",
+    "no-missing-space-closed-atx"
+   ],
+   "ruleDescription": "No space inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "## Non-breaking space (left) {...",
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 39,
+    "insertText": "##  Non-breaking space (left) {MD020} ##"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD020",
+    "no-missing-space-closed-atx"
+   ],
+   "ruleDescription": "No space inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "...aking space (right) {MD020} ##",
+   "errorRange": [
+    38,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 40,
+    "insertText": "## Non-breaking space (right) {MD020}  ##"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD020",
+    "no-missing-space-closed-atx"
+   ],
+   "ruleDescription": "No space inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "##  Extra non-breaking space (...",
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 46,
+    "insertText": "##   Extra non-breaking space (left) {MD020} ##"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD020",
+    "no-missing-space-closed-atx"
+   ],
+   "ruleDescription": "No space inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "...king space (right) {MD020}  ##",
+   "errorRange": [
+    45,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 47,
+    "insertText": "## Extra non-breaking space (right) {MD020}   ##"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "##  Extra Normal space (both) ...",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "...ormal space (both) {MD021}  ##",
+   "errorRange": [
+    39,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 39,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "##\t\tExtra tab (left) {MD021} #...",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 37,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "... Extra tab (right) {MD021}\t\t##",
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Headings with invalid spaces\n\n## Normal space\n\n##  Normal outer non-breaking inner space\n\n##  Non-breaking space {MD018}\n\n##\tTab\n\n## Normal space (both) ##\n\n##  Normal outer non-breaking inner space (both)  ##\n\n##  Non-breaking space (left) {MD020} ##\n\n##\tTab (left) ##\n\n## Non-breaking space (right) {MD020}  ##\n\n## Tab (right)\t##\n\n## Extra normal space {MD019}\n\n##   Extra non-breaking space {MD018}\n\n##\tExtra Tab {MD019}\n\n## Extra Normal space (both) {MD021} ##\n\n##   Extra non-breaking space (left) {MD020} ##\n\n##\tExtra tab (left) {MD021} ##\n\n## Extra non-breaking space (right) {MD020}   ##\n\n## Extra tab (right) {MD021}\t##\n\n<div>\n##Missing left space in HTML block\n##  Extra left space in HTML block\n## Missing right space in HTML block##\n## Extra right space in HTML block  ##\n</div>\n\n$$\n##Missing left space in math block\n##  Extra left space in math block\n## Missing right space in math block##\n## Extra right space in math block  ##\n$$\n\n<!-- markdownlint-configure-file {\n    \"heading-style\": false,\n    \"no-hard-tabs\": false,\n    \"no-inline-html\": false\n} -->\n"
+}

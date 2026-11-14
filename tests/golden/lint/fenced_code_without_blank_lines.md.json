@@ -1,0 +1,88 @@
+{
+ "errors": [
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 12,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 15,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 20,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 23,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD047",
+    "single-trailing-newline"
+   ],
+   "ruleDescription": "Files should end with a single newline character",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "```\ncode at start of file\n```\n\ntext\n\n```ruby\ncode\n```\n\ntext\n\n```\ncode\n```\n\ntext {MD031:12} {MD031:14}\n\n```\ncode\n```\n\ntext {MD031:19}\n\ntext {MD031:23}\n\n```\ncode\n```\n\ntext\n\n```js\ncode\ncode\ncode\n```\n\n```html\n```\n\ntext\n\n<!-- markdownlint-configure-file {\n  \"fenced-code-language\": false,\n  \"first-line-heading\": false\n} -->\n\n```\ncode at end of file without newline {MD047:47}\n```\n"
+}

@@ -1,0 +1,297 @@
+atxHeading 1:1-1:19
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:19
+    data 1:3-1:19
+lineEnding 1:19-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-4:6
+  paragraph 3:1-4:6
+    data 3:1-3:5
+    hardBreakTrailing 3:5-3:7
+    lineEnding 3:7-4:1
+    data 4:1-4:6
+lineEnding 4:6-5:1
+lineEndingBlank 5:1-6:1
+content 6:1-7:6
+  paragraph 6:1-7:6
+    data 6:1-6:5
+    hardBreakEscape 6:5-6:6
+    lineEnding 6:6-7:1
+    data 7:1-7:6
+lineEnding 7:6-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-10:6
+  paragraph 9:1-10:6
+    data 9:1-9:5
+    hardBreakTrailing 9:5-9:9
+    lineEnding 9:9-10:1
+    data 10:1-10:6
+lineEnding 10:6-11:1
+lineEndingBlank 11:1-12:1
+content 12:1-13:8
+  paragraph 12:1-13:8
+    data 12:1-12:5
+    hardBreakTrailing 12:5-12:7
+    lineEnding 12:7-13:1
+    linePrefix 13:1-13:3
+    data 13:3-13:8
+lineEnding 13:8-14:1
+lineEndingBlank 14:1-15:1
+content 15:1-16:8
+  paragraph 15:1-16:8
+    data 15:1-15:5
+    hardBreakEscape 15:5-15:6
+    lineEnding 15:6-16:1
+    linePrefix 16:1-16:3
+    data 16:3-16:8
+lineEnding 16:8-17:1
+lineEndingBlank 17:1-18:1
+content 18:1-19:7
+  paragraph 18:1-19:7
+    emphasis 18:1-19:7
+      emphasisSequence 18:1-18:2
+      emphasisText 18:2-19:6
+        data 18:2-18:6
+        hardBreakTrailing 18:6-18:8
+        lineEnding 18:8-19:1
+        data 19:1-19:6
+      emphasisSequence 19:6-19:7
+lineEnding 19:7-20:1
+lineEndingBlank 20:1-21:1
+content 21:1-22:7
+  paragraph 21:1-22:7
+    emphasis 21:1-22:7
+      emphasisSequence 21:1-21:2
+      emphasisText 21:2-22:6
+        data 21:2-21:6
+        hardBreakEscape 21:6-21:7
+        lineEnding 21:7-22:1
+        data 22:1-22:6
+      emphasisSequence 22:6-22:7
+lineEnding 22:7-23:1
+lineEndingBlank 23:1-24:1
+content 24:1-25:6
+  paragraph 24:1-25:6
+    codeText 24:1-25:6
+      codeTextSequence 24:1-24:2
+      codeTextData 24:2-24:8
+      lineEnding 24:8-25:1
+      codeTextData 25:1-25:5
+      codeTextSequence 25:5-25:6
+lineEnding 25:6-26:1
+lineEndingBlank 26:1-27:1
+content 27:1-28:6
+  paragraph 27:1-28:6
+    codeText 27:1-28:6
+      codeTextSequence 27:1-27:2
+      codeTextData 27:2-27:7
+      lineEnding 27:7-28:1
+      codeTextData 28:1-28:5
+      codeTextSequence 28:5-28:6
+lineEnding 28:6-29:1
+lineEndingBlank 29:1-30:1
+content 30:1-30:5
+  paragraph 30:1-30:5
+    data 30:1-30:5
+lineEnding 30:5-31:1
+lineEndingBlank 31:1-32:1
+content 32:1-32:6
+  paragraph 32:1-32:6
+    data 32:1-32:4
+    lineSuffix 32:4-32:6
+lineEnding 32:6-33:1
+lineEndingBlank 33:1-34:1
+atxHeading 34:1-34:8
+  atxHeadingSequence 34:1-34:3
+  whitespace 34:3-34:4
+  atxHeadingText 34:4-34:8
+    data 34:4-34:8
+lineEnding 34:8-35:1
+lineEndingBlank 35:1-36:1
+atxHeading 36:1-36:10
+  atxHeadingSequence 36:1-36:4
+  whitespace 36:4-36:5
+  atxHeadingText 36:5-36:8
+    data 36:5-36:8
+  whitespace 36:8-36:10
+lineEnding 36:10-37:1
+lineEndingBlank 37:1-38:1
+listUnordered 38:1-44:9
+  listItemPrefix 38:1-38:3
+    listItemMarker 38:1-38:2
+    listItemPrefixWhitespace 38:2-38:3
+  content 38:3-38:7
+    paragraph 38:3-38:7
+      data 38:3-38:7
+  lineEnding 38:7-39:3
+  listItemIndent 39:1-39:3
+  lineEndingBlank 39:3-40:1
+  listItemPrefix 40:1-40:3
+    listItemMarker 40:1-40:2
+    listItemPrefixWhitespace 40:2-40:3
+  content 40:3-40:7
+    paragraph 40:3-40:7
+      data 40:3-40:7
+  lineEnding 40:7-41:3
+  listItemIndent 41:1-41:3
+  lineEndingBlank 41:3-42:1
+  listItemIndent 42:1-42:3
+  listUnordered 42:3-44:9
+    listItemPrefix 42:3-42:5
+      listItemMarker 42:3-42:4
+      listItemPrefixWhitespace 42:4-42:5
+    content 42:5-42:9
+      paragraph 42:5-42:9
+        data 42:5-42:9
+    lineEnding 42:9-43:5
+    listItemIndent 43:1-43:3
+    listItemIndent 43:3-43:5
+    lineEndingBlank 43:5-44:1
+    listItemIndent 44:1-44:3
+    listItemPrefix 44:3-44:5
+      listItemMarker 44:3-44:4
+      listItemPrefixWhitespace 44:4-44:5
+    content 44:5-44:9
+      paragraph 44:5-44:9
+        data 44:5-44:9
+lineEnding 44:9-45:1
+lineEndingBlank 45:1-46:1
+content 46:1-50:5
+  paragraph 46:1-50:5
+    data 46:1-46:10
+    lineEnding 46:10-47:1
+    data 47:1-47:6
+    codeText 47:6-49:6
+      codeTextSequence 47:6-47:7
+      codeTextData 47:7-47:11
+      lineEnding 47:11-48:1
+      codeTextData 48:1-48:12
+      lineEnding 48:12-49:1
+      codeTextData 49:1-49:5
+      codeTextSequence 49:5-49:6
+    data 49:6-49:11
+    lineEnding 49:11-50:1
+    data 50:1-50:5
+lineEnding 50:5-51:1
+lineEndingBlank 51:1-52:1
+content 52:1-54:7
+  paragraph 52:1-54:7
+    data 52:1-52:10
+    lineEnding 52:10-53:1
+    data 53:1-53:10
+    lineEnding 53:10-54:1
+    data 54:1-54:5
+    lineSuffix 54:5-54:7
+lineEnding 54:7-55:1
+lineEndingBlank 55:1-56:1
+content 56:1-58:13
+  paragraph 56:1-58:13
+    data 56:1-56:10
+    lineEnding 56:10-57:1
+    data 57:1-57:6
+    codeText 57:6-58:6
+      codeTextSequence 57:6-57:7
+      codeTextData 57:7-57:11
+      lineEnding 57:11-58:1
+      codeTextData 58:1-58:5
+      codeTextSequence 58:5-58:6
+    data 58:6-58:11
+    lineSuffix 58:11-58:13
+lineEnding 58:13-59:1
+lineEndingBlank 59:1-60:1
+content 60:1-63:13
+  paragraph 60:1-63:13
+    data 60:1-60:10
+    lineEnding 60:10-61:1
+    data 61:1-61:6
+    codeText 61:6-63:6
+      codeTextSequence 61:6-61:7
+      codeTextData 61:7-61:13
+      lineEnding 61:13-62:1
+      codeTextData 62:1-62:12
+      lineEnding 62:12-63:1
+      codeTextData 63:1-63:5
+      codeTextSequence 63:5-63:6
+    data 63:6-63:11
+    lineSuffix 63:11-63:13
+lineEnding 63:13-64:1
+lineEndingBlank 64:1-65:1
+content 65:1-65:12
+  paragraph 65:1-65:12
+    data 65:1-65:10
+    lineSuffix 65:10-65:12
+lineEnding 65:12-66:1
+lineEndingBlank 66:1-67:1
+content 67:1-67:24
+  paragraph 67:1-67:24
+    data 67:1-67:6
+    codeText 67:6-67:17
+      codeTextSequence 67:6-67:7
+      codeTextData 67:7-67:16
+      codeTextSequence 67:16-67:17
+    data 67:17-67:22
+    lineSuffix 67:22-67:24
+lineEnding 67:24-68:1
+lineEndingBlank 68:1-69:1
+content 69:1-71:12
+  paragraph 69:1-71:12
+    data 69:1-69:10
+    hardBreakTrailing 69:10-69:12
+    lineEnding 69:12-70:1
+    codeText 70:1-70:12
+      codeTextSequence 70:1-70:2
+      codeTextData 70:2-70:11
+      codeTextSequence 70:11-70:12
+    hardBreakTrailing 70:12-70:14
+    lineEnding 70:14-71:1
+    data 71:1-71:10
+    lineSuffix 71:10-71:12
+lineEnding 71:12-72:1
+lineEndingBlank 72:1-73:1
+content 73:1-88:11
+  paragraph 73:1-88:11
+    data 73:1-73:10
+    lineEnding 73:10-74:1
+    data 74:1-74:11
+    lineEnding 74:11-75:1
+    data 75:1-75:11
+    lineEnding 75:11-76:1
+    data 76:1-76:11
+    lineEnding 76:11-77:1
+    data 77:1-77:11
+    lineEnding 77:11-78:1
+    data 78:1-78:11
+    lineEnding 78:11-79:1
+    data 79:1-79:11
+    lineEnding 79:11-80:1
+    data 80:1-80:11
+    lineEnding 80:11-81:1
+    data 81:1-81:11
+    lineEnding 81:11-82:1
+    data 82:1-82:11
+    lineEnding 82:11-83:1
+    data 83:1-83:11
+    lineEnding 83:11-84:1
+    data 84:1-84:11
+    lineEnding 84:11-85:1
+    data 85:1-85:11
+    lineEnding 85:11-86:1
+    data 86:1-86:11
+    lineEnding 86:11-87:1
+    data 87:1-87:11
+    lineEnding 87:11-88:1
+    data 88:1-88:11
+lineEnding 88:11-89:1
+lineEndingBlank 89:1-90:1
+htmlFlow 90:1-94:6
+  htmlFlowData 90:1-90:35
+  lineEnding 90:35-91:1
+  htmlFlowData 91:1-91:26
+  lineEnding 91:26-92:1
+  htmlFlowData 92:1-92:19
+  lineEnding 92:19-93:1
+  htmlFlowData 93:1-93:4
+  lineEnding 93:4-94:1
+  htmlFlowData 94:1-94:6
+lineEnding 94:6-95:1

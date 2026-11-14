@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Lint JavaScript\n\n<!-- markdownlint-disable MD046 -->\n\nText\n\n```js\n\"use strict\";\n\nvar x = 0;\n\nconsole.log(x);\n```\n\nText\n\n    var y = 0;\n\nText\n\nText `undefined` text\n\nText\n"
+}

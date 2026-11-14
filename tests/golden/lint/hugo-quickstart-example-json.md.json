@@ -1,0 +1,19 @@
+{
+ "errors": [
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD025",
+    "single-title",
+    "single-h1"
+   ],
+   "ruleDescription": "Multiple top-level headings in the same document",
+   "errorDetail": null,
+   "errorContext": "Heading {MD025}",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "{\n    \"title\": \"Another Hugo Post\",\n    \"description\": \"Nothing special, but one post is boring.\",\n    \"date\": \"2014-09-02\",\n    \"categories\": [ \"example\", \"configuration\" ],\n    \"tags\": [\n        \"example\",\n        \"hugo\",\n        \"toml\"\n    ],\n}\n\n# Heading {MD025}\n"
+}

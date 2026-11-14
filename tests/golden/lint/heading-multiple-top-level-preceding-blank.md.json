@@ -1,0 +1,19 @@
+{
+ "errors": [
+  {
+   "lineNumber": 4,
+   "ruleNames": [
+    "MD025",
+    "single-title",
+    "single-h1"
+   ],
+   "ruleDescription": "Multiple top-level headings in the same document",
+   "errorDetail": null,
+   "errorContext": "Heading 2 {MD025}",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "\n# Heading 1\n\n# Heading 2 {MD025}\n"
+}

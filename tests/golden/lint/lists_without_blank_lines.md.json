@@ -1,0 +1,242 @@
+{
+ "errors": [
+  {
+   "lineNumber": 64,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 64,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 72,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 73,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "* list {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "* list {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 11,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "+ list {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "+ list {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 13,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "- list {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "- list {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 15,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "1. list {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "1. list {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 17,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 20,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "* list {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 21,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "1. list {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 63,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "* list {MD032} {MD031:64}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 64,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 73,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "* list {MD032} {MD031:72}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 103,
+   "ruleNames": [
+    "MD047",
+    "single-trailing-newline"
+   ],
+   "ruleDescription": "Files should end with a single newline character",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": [
+    45,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 46,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# lists_without_blank_lines\n\n* list (on first line)\n\ntext\n\n* list\n\n---\n\n* list {MD032}\n\n---\n\n+ list {MD032}\n\n---\n\n- list {MD032}\n\n---\n\n1. list {MD032}\n\n---\n\n* list\n* list {MD032}\n\n---\n\ntext\n\n1. list {MD032}\n2. list\n\ntext\n\n* list\n  * list\n    * list\n\ntext\n\n* list\n  with hanging indent\n  * list\n    with hanging indent\n* list\n  with hanging indent\n\nNote: list without hanging indent violates MD032\n\n* list\n\n  item with blank lines\n\n* list\n\n  item with blank lines\n\ntext\n\n```js\n/*\n * code block\n * not a list\n */\n```\n\ntext\n\n* list {MD032} {MD031:64}\n\n```\ncode\n```\n\ntext\n\n```\ncode\n```\n\n* list {MD032} {MD031:72}\n\ntext\n\n<p>\n1. Not a\n2. list\n</p>\n\n<p>1. Not a list</p>\n\n<p>\n* Not a\n* list\n</p>\n\n<p>* Not a list</p>\n\n1. Undefined reference token\n   <pre>\n   [()]\n   </pre>\n\n<!-- markdownlint-configure-file {\n  \"no-inline-html\": false,\n  \"ul-style\": false,\n  \"ol-prefix\": false,\n  \"fenced-code-language\": false\n} -->\n\n* list (on last line without newline) {MD047}\n"
+}

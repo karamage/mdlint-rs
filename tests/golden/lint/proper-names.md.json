@@ -1,0 +1,838 @@
+{
+ "errors": [
+  {
+   "lineNumber": 69,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://github.com/DavidAnson/...",
+   "errorRange": [
+    17,
+    42
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 42,
+    "insertText": "<https://github.com/DavidAnson/MARKDOWNLINT>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: markdownlint; Actual: Markdownlint",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    12
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 12,
+    "insertText": "markdownlint"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: markdownlint; Actual: Markdownlint",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    12
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 12,
+    "insertText": "markdownlint"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: markdownlint; Actual: Markdownlint",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    12
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "deleteCount": 12,
+    "insertText": "markdownlint"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: Javascript",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: npm; Actual: NPM",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 3,
+    "insertText": "npm"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: npm; Actual: NPM",
+   "errorContext": null,
+   "errorRange": [
+    27,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 27,
+    "deleteCount": 3,
+    "insertText": "npm"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: GitHub; Actual: Github",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    6
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 6,
+    "insertText": "GitHub"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: Internet Explorer; Actual: internet explorer",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    17
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 17,
+    "insertText": "Internet Explorer"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 37,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: Node.js; Actual: node.js",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    7
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 7,
+    "insertText": "Node.js"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: Node.js; Actual: node.js",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    7
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 7,
+    "insertText": "Node.js"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: npm; Actual: NPM",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 3,
+    "insertText": "npm"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 47,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: markdownlint; Actual: Markdownlint",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    12
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 12,
+    "insertText": "markdownlint"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 49,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 50,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: Node.js; Actual: node.js",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    7
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 7,
+    "insertText": "Node.js"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 53,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 54,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: Node.js; Actual: node.js",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    7
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 7,
+    "insertText": "Node.js"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: GitHub; Actual: github",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    6
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 6,
+    "insertText": "GitHub"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 59,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: GitHub; Actual: github",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    6
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 6,
+    "insertText": "GitHub"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 63,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: GitHub; Actual: github",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    6
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 6,
+    "insertText": "GitHub"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 72,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: Node.js; Actual: node.js",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    7
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 7,
+    "insertText": "Node.js"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 73,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 75,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 78,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 81,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 84,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 89,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: multiplecase; Actual: MULTIPLECASE",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    12
+   ],
+   "fixInfo": {
+    "editColumn": 18,
+    "deleteCount": 12,
+    "insertText": "multiplecase"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 92,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 94,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 96,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 99,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    24,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 24,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 104,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 107,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: HTTPS; Actual: https",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    5
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 5,
+    "insertText": "HTTPS"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 109,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: HTTPS; Actual: https",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    5
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 5,
+    "insertText": "HTTPS"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 112,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: HTTPS; Actual: https",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    5
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 5,
+    "insertText": "HTTPS"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 116,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 117,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: HTTPS; Actual: https",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    5
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 5,
+    "insertText": "HTTPS"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 118,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 52,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: indented; Actual: fenced",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# markdownlint test file\n\nmarkdownlint is a tool {MD044}\n\nQuoted \"markdownlint\" {MD044}\n\nEmphasized *markdownlint* {MD044}\n\nJavaScript is a language\n\nJavaScript is not Java\n\nNor is it JavaScript. {MD044}\n\nmarkdownlint runs on Node.js via npm\n\nNode is an environment\n\nInstall into it with npm {MD044}\n\nNode.JSX is not a real thing\n\nNor is nodesjs or NPMI\n\nnpm can npm stand npm for npm many npm things\n\nWriting npm is right, but npm is wrong {MD044}\n\nGet excited about GitHub! {MD044}\n\nShare code on GitHub via Git\n\nInternet Explorer is a web browser\n\nOTOH, \"Internet Explorer\" is a job {MD044}\n\n## Node.js instructions {MD044}\n\nCode in `JavaScript` {MD044}\n\nExecute `via the Node.js engine` {MD044}\n\nHTML <u>JavaScript</u> {MD044}\n\n* Use npm {MD044}\n\n> Run markdownlint on your README {MD044}\n\n    JavaScript is code {MD044}\n    Node.js is runtime {MD044}\n\n```javascript\nJavaScript is code {MD044} {MD046:-1}\nNode.js is runtime {MD044}\n```\n\nUpload the code (to GitHub) {MD044}\n\nImage of ![GitHub](https://github.com/). {MD044}\n\nImage of ![GitHub](https://github.com/).\n\nLink to [GitHub](https://github.com/). {MD044}\n\nLink to [GitHub](https://github.com/).\n\nLink to [markdownlint](https://github.com/DavidAnson/MARKDOWNLINT).\n\nBare URL exempt <https://github.com/DavidAnson/MARKDOWNLINT> {MD034}\n\nA short paragraph\nabout Node.js and {MD044}\nJavaScript. {MD044}\n\n{MD044} `JavaScript`\n\n`code\nJavaScript` {MD044}\n\n`code\nJavaScript {MD044}\ncode`\n\n`JavaScript {MD044}\ncode`\n\nText referencing multiplecase name.\nText referencing MultipleCase name.\nText referencing multiplecase name. {MD044}\nText referencing mULTIPLEcASE name.\n\n<img src=\"img/JavaScript/image.png\" alt=\"Description\" error=\"{MD044}\">\n\n<script type=\"text/JavaScript\">\n{MD044:-1}\nJavaScript {MD044}\n</script>\n\n<a error=\"{MD044}\" id=\"JavaScript\"/>\n\n<!-- JavaScript {MD044} -->\n\n<!--\nJavaScript {MD044}\n-->\n\n<a href=\"HTTPS://example.org\">\n\n<div><a href=\"HTTPS://example.org\"></div>\n\n<div>\n  <a href=\"HTTPS://example.org\">\n</div>\n\n<div>\n  JavaScript {MD044}\n  <a href=\"HTTPS://example.org\">\n  JavaScript {MD044}\n</div>\n\n{MD044:-14} {MD044:-12} {MD044:-9} {MD044:-4}\n\n<!-- markdownlint-configure-file {\n  \"no-inline-html\": false,\n  \"proper-names\": {\n    \"names\": [\n      \"HTTPS\",\n      \"Internet Explorer\",\n      \"markdownlint\",\n      \"multiplecase\",\n      \"mULTIPLEcASE\",\n      \"MultipleCase\",\n      \"JavaScript\",\n      \"Node.js\",\n      \"GitHub\",\n      \"npm\"\n    ]\n  }\n} -->\n"
+}

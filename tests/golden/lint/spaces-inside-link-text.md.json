@@ -1,0 +1,309 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ link ]",
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ link ]",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ \"link\" ]",
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ \"link\" ]",
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ `link` ]",
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ `link` ]",
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ *link* ]",
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ *link* ]",
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ __link__ ]",
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ __link__ ]",
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ link \"link\" ]",
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ link \"link\" ]",
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ link `link` ]",
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ link `link` ]",
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ *link* link ]",
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ *link* link ]",
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Spaces Inside Link Text\n\n[link](https://example.com/) {MD039}\n\n[\"link\"](https://example.com/) {MD039}\n\n[`link`](https://example.com/) {MD039}\n\n[*link*](https://example.com/) {MD039}\n\n[__link__](https://example.com/) {MD039}\n\n[link \"link\"](https://example.com/) {MD039}\n\n[link `link`](https://example.com/) {MD039}\n\n[*link* link](https://example.com/) {MD039}\n\n<!-- markdownlint-configure-file {\n  \"descriptive-link-text\": false\n} -->"
+}

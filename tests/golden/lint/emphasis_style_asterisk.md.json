@@ -1,0 +1,125 @@
+{
+ "errors": [
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Emphasis style asterisk\n\n*This* is fine\n\nThis *is* fine\n\nThis is *fine*\n\n*This* is not\n\nThis *is* not\n\nThis is *not*\n\n{MD049:-2} {MD049:-4} {MD049:-6}\n\nInternal emphasis is preserved:\napple*banana*cherry, apple*banana*, *banana*cherry\napple_banana_cherry, apple_banana_, _banana_cherry\n\n<!-- markdownlint-configure-file {\n  \"no-space-in-emphasis\": false,\n  \"emphasis-style\": {\n    \"style\": \"asterisk\"\n  }\n} -->\n"
+}

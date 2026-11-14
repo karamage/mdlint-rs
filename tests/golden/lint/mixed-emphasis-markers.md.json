@@ -1,0 +1,325 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    28,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 28,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    34,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 34,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    28,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 28,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    34,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 34,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    47,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 47,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    49,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 49,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    50,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 50,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    28,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 28,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    35,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 35,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    29,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: underscore; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    36,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 36,
+    "deleteCount": 2,
+    "insertText": "__"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Mixed Emphasis Markers\n\nThis paragraph *uses* both *kinds* of emphasis marker. {MD049}\n\nThis paragraph *uses* both *kinds* of emphasis marker. {MD049}\n\nThis paragraph *nests both *kinds* of emphasis* marker. {MD049}\n\nThis paragraph *nests both __kinds__ of emphasis* marker.\n\nThis paragraph __nests both __kinds__ of emphasis__ marker. {MD050}\n\nThis paragraph *nests both *kinds* of emphasis* marker. {MD049}\n\nThis paragraph *nests both __kinds__ of emphasis* marker. {MD049} {MD050}\n\nThis paragraph __nests both __kinds__ of emphasis__ marker. {MD050}\n\n<!-- markdownlint-disable-file MD037 -->\n"
+}

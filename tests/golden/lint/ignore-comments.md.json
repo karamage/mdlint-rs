@@ -1,0 +1,163 @@
+{
+ "errors": [
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    14,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 14,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 5",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 5",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 10",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 2,
+    "insertText": "  "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 16",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "deleteCount": 3,
+    "insertText": "   "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 22,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 5",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 5",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# ignore-comments.md\n\nHard tab {MD010}\n\nHard tabs  hard   tabs {MD010}\n\n<!-- Hard\ttab -->\n\n<!--Hard\ttab-->\n\n<!--\nHard\ttab\n-->\n\n<!--\nHard\ttab\n\nHard\ttab\n-->\n\nText <!--\nHard tab {MD010}\nInvalid--!>comment\nHard tab {MD010}\n--> text\n\nTe<!-- Hard\ttab -->xt\n\nTe<!-- Hard\ttab -->xt {MD009}\n\nT<!-- Hard\ttab -->ex<!-- Hard\ttab -->t\n\nTe<!--\nHard\ttab\n-->xt\n\nTe<!--\nHard\ttab\n-->xt {MD009}\n\nTe<!-- Trailing space \n-->xt\n\n<!-- markdownlint-disable MD010 -->\n\nHard\ttab\n"
+}

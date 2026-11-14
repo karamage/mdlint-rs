@@ -1,0 +1,19 @@
+{
+ "errors": [
+  {
+   "lineNumber": 4,
+   "ruleNames": [
+    "MD025",
+    "single-title",
+    "single-h1"
+   ],
+   "ruleDescription": "Multiple top-level headings in the same document",
+   "errorDetail": null,
+   "errorContext": "Top level heading {MD025}",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "---\nalternate=\"Welcome to Jekyll!\"\n---\n# Top level heading {MD025}\n\nFront matter from [Jekyll documentation](https://jekyllrb.com/docs/posts/#a-typical-post).\n\n<!-- markdownlint-configure-file {\n  \"line-length\": false,\n  \"single-title\": {\n    \"front_matter_title\": \"^\\\\s*alternate=\"\n  }\n} -->\n"
+}

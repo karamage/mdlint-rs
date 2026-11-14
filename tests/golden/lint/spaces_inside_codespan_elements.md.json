@@ -1,0 +1,481 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "` codespan element with space ...",
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "...ment with space inside right `",
+   "errorRange": [
+    42,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 42,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`` code``",
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "``code ``",
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`` code``",
+   "errorRange": [
+    24,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 24,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "``code ``",
+   "errorRange": [
+    28,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 28,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 65,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "```  ` multiple leading spaces...",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 69,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "...iling spaces not allowed `  ``",
+   "errorRange": [
+    42,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 42,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 83,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`link) text `",
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 95,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`link) text `",
+   "errorRange": [
+    34,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 34,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 103,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "` code`",
+   "errorRange": [
+    29,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 105,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`code `",
+   "errorRange": [
+    33,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 33,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 114,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`  code `",
+   "errorRange": [
+    38,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 38,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 116,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "` code  `",
+   "errorRange": [
+    43,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 43,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 118,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`  code  `",
+   "errorRange": [
+    31,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 31,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 118,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`  code  `",
+   "errorRange": [
+    37,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 37,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 132,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "```  ` multiple leading {MD038...",
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 139,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "...iling spaces not allowed `  ``",
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 153,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "```     Code {MD038}     ```",
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 163,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "```     Code {MD038}     ```",
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 81,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[link](#link`link)",
+   "errorRange": [
+    6,
+    18
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 85,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[link](#link`link)",
+   "errorRange": [
+    11,
+    18
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 87,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[link(link](#link`link)",
+   "errorRange": [
+    6,
+    23
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 89,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[link)link](#link`link)",
+   "errorRange": [
+    6,
+    23
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 91,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[link](#link[link`link)",
+   "errorRange": [
+    6,
+    23
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 93,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[link](#link]link`link)",
+   "errorRange": [
+    6,
+    23
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# spaces_inside_codespan_elements\n\n`normal codespan element`\n\n`codespan element with space inside left` {MD038}\n\n`codespan element with space inside right` {MD038}\n\n` codespan element with spaces inside ` (allowed per spec)\n\nempty `` codespan element\n\nsingle space ` ` codespan element\n\n`,`, `.`\n\n`,`, `code`\n\n`[`, `(`, `+`, `*`, `/`, `-`, `,`, `.`\n\n`code` code `anything`\n\ntext `code` code `anything` text\n\ntext `code` text `anything` code `end`\n\ntext `anything` code `code` text `end`\n\ntext `anything` text `anything` code `anything` `code`\n\ntext ``code`` text ``code`` text\n\ntext ``code`` text {MD038}\n\ntext ``code`` text {MD038}\n\ntext ```code``` text ```code``` text\n\ntext ```code``` text ``code`` text {MD038}\n\ntext ```code``` text ``code`` text {MD038}\n\n``embedded ` backtick`` text `code`\n\n`backslash does not escape \\` backtick in code span `\n\nescaped \\` backtick is ignored outside `code span`\n\n`code` then escaped \\` backtick\n\n``code`` then escaped \\` backtick then `code`\n\nmultiple \\` escaped backticks \\` in text\n\n\\` escaped backtick \\` at start of text\n\ntext and ``\\`code with ignored escaped \\` backticks``\n\n`` ` `` text `code`\n\n` `` ` text `code`\n\n``` ` surrounding space allowed for backtick ``` text `code`\n\n``` ` multiple leading spaces not allowed``` text `code` {MD038}\n\n`` surrounding space allowed for backtick ` `` text `code`\n\n``multiple trailing spaces not allowed ` `` text `code` {MD038}\n\n`` ` leading and trailing space allowed for backtick ` `` text `code`\n\nText [link](https://example.com/link`link) text `code`.\n\nText [link](https://example.com/link```link) text ```code```.\n\nText [link](https://example.com/link`link`link`link) text `code`.\n\nText [link](https://example.com/link \"title`title\") text `code`.\n\nText [link](#link`link) text `code`. {MD051}\n\nText [link] (#link`link) text`code`. {MD038}\n\nText [link[link](#link`link) text `code`. {MD051}\n\nText [link(link](#link`link) text `code`. {MD051}\n\nText [link)link](#link`link) text `code`. {MD051}\n\nText [link](#link[link`link) text `code`. {MD051}\n\nText [link](#link]link`link) text `code`. {MD051}\n\nText [link](#link(link`link) text`code`. {MD038}\n\nText [`link`](xref:custom.link`1) text `code`.\n\nText ``code [link](#link`link) code`` text `code`.\n\nNo space, start or end: `code`\n\nStart space, no end space: `code` {MD038}\n\nNo start space, end space: `code` {MD038}\n\nSingle start and end space: ` code ` (explicitly allowed/trimmed by the specification)\n\nAll spaces: ` ` `  ` `   ` `    `\n\nAll line endings: `\n`\n\nDouble start and single end space: ` code ` {MD038}\n\nSingle start and double end spaces: ` code ` {MD038}\n\nDouble start and end spaces: `code` {MD038}\n\nSpaces before and after: ` codecode `\nAs above, with an internal space: ` code code `\nAs above, practical example with a backtick: `` Ctrl + ` ``\nAs above, no internal space: `` Ctrl+` ``\nAgain, 3 characters: ` abc `\nAgain, 2 characters: ` ab `\nAgain, 1 character: ` a `\nMany internal spaces: ` code code  code   code    code     code `\n\ntext ``` ` surrounding space\nallowed for backtick ``` text\n\ntext ``` ` multiple leading {MD038}\nspaces not allowed``` text\n\ntext `` surrounding space\nallowed for backtick ` `` text\n\ntext ``multiple trailing spaces\nnot allowed ` `` text {MD038}\n\ntext `` ` leading and trailing\nspace allowed for backtick ` `` text\n\n<!-- markdownlint-disable blanks-around-fences fenced-code-language -->\n\nText\n```\nCode\n```\n\nText\n    ```\nCode {MD038}\n    ```\n\nText\n    ```\nCode\n    ```\n\nText\n    ```\nCode {MD038}\n    ```\nText\n\nText\n    ```\nCode\n    ```\nText\n\n<!-- markdownlint-disable-file descriptive-link-text -->\n"
+}

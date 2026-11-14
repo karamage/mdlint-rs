@@ -1,0 +1,19 @@
+{
+ "errors": [
+  {
+   "lineNumber": 1,
+   "ruleNames": [
+    "MD041",
+    "first-line-heading",
+    "first-line-h1"
+   ],
+   "ruleDescription": "First line in a file should be a top-level heading",
+   "errorDetail": null,
+   "errorContext": "## Second level heading {MD041...",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "## Second level heading {MD041}\n"
+}

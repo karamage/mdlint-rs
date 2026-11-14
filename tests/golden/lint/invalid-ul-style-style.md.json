@@ -1,0 +1,85 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: dash; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "-"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 4,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: dash; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1,
+    "insertText": "-"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: dash; Actual: plus",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "-"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: dash; Actual: plus",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1,
+    "insertText": "-"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Invalid ul-style style\n\n- Item {MD004}\n  - Item {MD004}\n\n- Item {MD004}\n  - Item {MD004}\n\n- Item\n  - Item\n\n<!-- markdownlint-configure-file {\n  \"ul-style\": {\n    \"style\": \"invalid\"\n  }\n} -->\n"
+}

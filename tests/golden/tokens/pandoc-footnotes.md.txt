@@ -1,0 +1,436 @@
+atxHeading 1:1-1:19
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:19
+    data 1:3-1:19
+lineEnding 1:19-2:1
+lineEndingBlank 2:1-3:1
+blockQuote 3:1-3:96
+  blockQuotePrefix 3:1-3:3
+    blockQuoteMarker 3:1-3:2
+    blockQuotePrefixWhitespace 3:2-3:3
+  content 3:3-3:96
+    paragraph 3:3-3:96
+      data 3:3-3:23
+      link 3:23-3:96
+        label 3:23-3:41
+          labelMarker 3:23-3:24
+          labelText 3:24-3:40
+            data 3:24-3:40
+          labelMarker 3:40-3:41
+        resource 3:41-3:96
+          resourceMarker 3:41-3:42
+          resourceDestination 3:42-3:95
+            resourceDestinationRaw 3:42-3:95
+              resourceDestinationString 3:42-3:95
+                data 3:42-3:95
+          resourceMarker 3:95-3:96
+lineEnding 3:96-4:1
+lineEndingBlank 4:1-5:1
+atxHeading 5:1-5:33
+  atxHeadingSequence 5:1-5:3
+  whitespace 5:3-5:4
+  atxHeadingText 5:4-5:33
+    data 5:4-5:33
+lineEnding 5:33-6:1
+lineEndingBlank 6:1-7:1
+content 7:1-9:65
+  paragraph 7:1-9:65
+    data 7:1-7:28
+    gfmFootnoteCall 7:28-7:32
+      gfmFootnoteCallLabelMarker 7:28-7:29
+      gfmFootnoteCallMarker 7:29-7:30
+      gfmFootnoteCallString 7:30-7:31
+        data 7:30-7:31
+      gfmFootnoteCallLabelMarker 7:31-7:32
+    data 7:32-7:33
+    gfmFootnoteCall 7:33-7:37
+      gfmFootnoteCallLabelMarker 7:33-7:34
+      gfmFootnoteCallMarker 7:34-7:35
+      gfmFootnoteCallString 7:35-7:36
+        data 7:35-7:36
+      gfmFootnoteCallLabelMarker 7:36-7:37
+    lineEnding 7:37-8:1
+    data 8:1-8:34
+    gfmFootnoteCall 8:34-8:41
+      gfmFootnoteCallLabelMarker 8:34-8:35
+      gfmFootnoteCallMarker 8:35-8:36
+      gfmFootnoteCallString 8:36-8:40
+        data 8:36-8:40
+      gfmFootnoteCallLabelMarker 8:40-8:41
+    data 8:41-8:42
+    gfmFootnoteCall 8:42-8:50
+      gfmFootnoteCallLabelMarker 8:42-8:43
+      gfmFootnoteCallMarker 8:43-8:44
+      gfmFootnoteCallString 8:44-8:49
+        data 8:44-8:49
+      gfmFootnoteCallLabelMarker 8:49-8:50
+    lineEnding 8:50-9:1
+    data 9:1-9:35
+    link 9:35-9:65
+      label 9:35-9:56
+        labelMarker 9:35-9:36
+        labelText 9:36-9:55
+          data 9:36-9:55
+        labelMarker 9:55-9:56
+      reference 9:56-9:65
+        referenceMarker 9:56-9:57
+        referenceString 9:57-9:64
+          data 9:57-9:64
+        referenceMarker 9:64-9:65
+lineEnding 9:65-10:1
+lineEndingBlank 10:1-11:1
+gfmFootnoteDefinition 11:1-11:23
+  gfmFootnoteDefinitionLabel 11:1-11:5
+    gfmFootnoteDefinitionLabelMarker 11:1-11:2
+    gfmFootnoteDefinitionMarker 11:2-11:3
+    gfmFootnoteDefinitionLabelString 11:3-11:4
+      data 11:3-11:4
+    gfmFootnoteDefinitionLabelMarker 11:4-11:5
+  definitionMarker 11:5-11:6
+  gfmFootnoteDefinitionWhitespace 11:6-11:7
+  content 11:7-11:23
+    paragraph 11:7-11:23
+      data 11:7-11:23
+lineEnding 11:23-12:1
+gfmFootnoteDefinition 12:1-12:41
+  gfmFootnoteDefinitionLabel 12:1-12:5
+    gfmFootnoteDefinitionLabelMarker 12:1-12:2
+    gfmFootnoteDefinitionMarker 12:2-12:3
+    gfmFootnoteDefinitionLabelString 12:3-12:4
+      data 12:3-12:4
+    gfmFootnoteDefinitionLabelMarker 12:4-12:5
+  definitionMarker 12:5-12:6
+  gfmFootnoteDefinitionWhitespace 12:6-12:7
+  content 12:7-12:41
+    paragraph 12:7-12:41
+      data 12:7-12:21
+      link 12:21-12:32
+        label 12:21-12:26
+          labelMarker 12:21-12:22
+          labelText 12:22-12:25
+            data 12:22-12:25
+          labelMarker 12:25-12:26
+        reference 12:26-12:32
+          referenceMarker 12:26-12:27
+          referenceString 12:27-12:31
+            data 12:27-12:31
+          referenceMarker 12:31-12:32
+      data 12:32-12:41
+lineEnding 12:41-13:1
+gfmFootnoteDefinition 13:1-13:36
+  gfmFootnoteDefinitionLabel 13:1-13:8
+    gfmFootnoteDefinitionLabelMarker 13:1-13:2
+    gfmFootnoteDefinitionMarker 13:2-13:3
+    gfmFootnoteDefinitionLabelString 13:3-13:7
+      data 13:3-13:7
+    gfmFootnoteDefinitionLabelMarker 13:7-13:8
+  definitionMarker 13:8-13:9
+  gfmFootnoteDefinitionWhitespace 13:9-13:10
+  content 13:10-13:36
+    paragraph 13:10-13:36
+      data 13:10-13:36
+lineEnding 13:36-14:1
+gfmFootnoteDefinition 14:1-14:80
+  gfmFootnoteDefinitionLabel 14:1-14:9
+    gfmFootnoteDefinitionLabelMarker 14:1-14:2
+    gfmFootnoteDefinitionMarker 14:2-14:3
+    gfmFootnoteDefinitionLabelString 14:3-14:8
+      data 14:3-14:8
+    gfmFootnoteDefinitionLabelMarker 14:8-14:9
+  definitionMarker 14:9-14:10
+  gfmFootnoteDefinitionWhitespace 14:10-14:11
+  content 14:11-14:80
+    paragraph 14:11-14:80
+      data 14:11-14:60
+      link 14:60-14:71
+        label 14:60-14:65
+          labelMarker 14:60-14:61
+          labelText 14:61-14:64
+            data 14:61-14:64
+          labelMarker 14:64-14:65
+        reference 14:65-14:71
+          referenceMarker 14:65-14:66
+          referenceString 14:66-14:70
+            data 14:66-14:70
+          referenceMarker 14:70-14:71
+      data 14:71-14:80
+lineEnding 14:80-15:1
+lineEndingBlank 15:1-16:1
+content 16:1-17:62
+  definition 16:1-16:45
+    definitionLabel 16:1-16:7
+      definitionLabelMarker 16:1-16:2
+      definitionLabelString 16:2-16:6
+        data 16:2-16:6
+      definitionLabelMarker 16:6-16:7
+    definitionMarker 16:7-16:8
+    lineSuffix 16:8-16:9
+    definitionDestination 16:9-16:45
+      definitionDestinationRaw 16:9-16:45
+        definitionDestinationString 16:9-16:45
+          data 16:9-16:45
+  lineEnding 16:45-17:1
+  definition 17:1-17:62
+    definitionLabel 17:1-17:10
+      definitionLabelMarker 17:1-17:2
+      definitionLabelString 17:2-17:9
+        data 17:2-17:9
+      definitionLabelMarker 17:9-17:10
+    definitionMarker 17:10-17:11
+    lineSuffix 17:11-17:12
+    definitionDestination 17:12-17:62
+      definitionDestinationRaw 17:12-17:62
+        definitionDestinationString 17:12-17:62
+          data 17:12-17:62
+lineEnding 17:62-18:1
+lineEndingBlank 18:1-19:1
+atxHeading 19:1-19:38
+  atxHeadingSequence 19:1-19:3
+  whitespace 19:3-19:4
+  atxHeadingText 19:4-19:38
+    data 19:4-19:38
+lineEnding 19:38-20:1
+lineEndingBlank 20:1-21:1
+content 21:1-21:63
+  paragraph 21:1-21:63
+    data 21:1-21:35
+    gfmFootnoteCall 21:35-21:42
+      gfmFootnoteCallLabelMarker 21:35-21:36
+      gfmFootnoteCallMarker 21:36-21:37
+      gfmFootnoteCallString 21:37-21:41
+        data 21:37-21:41
+      gfmFootnoteCallLabelMarker 21:41-21:42
+    data 21:42-21:43
+    gfmFootnoteCall 21:43-21:52
+      gfmFootnoteCallLabelMarker 21:43-21:44
+      gfmFootnoteCallMarker 21:44-21:45
+      gfmFootnoteCallString 21:45-21:51
+        data 21:45-21:51
+      gfmFootnoteCallLabelMarker 21:51-21:52
+    data 21:52-21:53
+    gfmFootnoteCall 21:53-21:63
+      gfmFootnoteCallLabelMarker 21:53-21:54
+      gfmFootnoteCallMarker 21:54-21:55
+      gfmFootnoteCallString 21:55-21:62
+        data 21:55-21:62
+      gfmFootnoteCallLabelMarker 21:62-21:63
+lineEnding 21:63-22:1
+lineEndingBlank 22:1-23:1
+gfmFootnoteDefinition 23:1-24:27
+  gfmFootnoteDefinitionLabel 23:1-23:8
+    gfmFootnoteDefinitionLabelMarker 23:1-23:2
+    gfmFootnoteDefinitionMarker 23:2-23:3
+    gfmFootnoteDefinitionLabelString 23:3-23:7
+      data 23:3-23:7
+    gfmFootnoteDefinitionLabelMarker 23:7-23:8
+  definitionMarker 23:8-23:9
+  gfmFootnoteDefinitionWhitespace 23:9-23:10
+  content 23:10-24:27
+    paragraph 23:10-24:27
+      data 23:10-23:31
+      lineEnding 23:31-24:1
+      gfmFootnoteDefinitionIndent 24:1-24:5
+      data 24:5-24:27
+lineEnding 24:27-25:1
+gfmFootnoteDefinition 25:1-26:64
+  gfmFootnoteDefinitionLabel 25:1-25:10
+    gfmFootnoteDefinitionLabelMarker 25:1-25:2
+    gfmFootnoteDefinitionMarker 25:2-25:3
+    gfmFootnoteDefinitionLabelString 25:3-25:9
+      data 25:3-25:9
+    gfmFootnoteDefinitionLabelMarker 25:9-25:10
+  definitionMarker 25:10-25:11
+  gfmFootnoteDefinitionWhitespace 25:11-25:12
+  content 25:12-26:64
+    paragraph 25:12-26:64
+      data 25:12-25:55
+      link 25:55-25:66
+        label 25:55-25:60
+          labelMarker 25:55-25:56
+          labelText 25:56-25:59
+            data 25:56-25:59
+          labelMarker 25:59-25:60
+        reference 25:60-25:66
+          referenceMarker 25:60-25:61
+          referenceString 25:61-25:65
+            data 25:61-25:65
+          referenceMarker 25:65-25:66
+      data 25:66-25:75
+      lineEnding 25:75-26:1
+      gfmFootnoteDefinitionIndent 26:1-26:5
+      data 26:5-26:34
+      link 26:34-26:64
+        label 26:34-26:55
+          labelMarker 26:34-26:35
+          labelText 26:35-26:54
+            data 26:35-26:54
+          labelMarker 26:54-26:55
+        reference 26:55-26:64
+          referenceMarker 26:55-26:56
+          referenceString 26:56-26:63
+            data 26:56-26:63
+          referenceMarker 26:63-26:64
+lineEnding 26:64-27:1
+gfmFootnoteDefinition 27:1-29:58
+  gfmFootnoteDefinitionLabel 27:1-27:11
+    gfmFootnoteDefinitionLabelMarker 27:1-27:2
+    gfmFootnoteDefinitionMarker 27:2-27:3
+    gfmFootnoteDefinitionLabelString 27:3-27:10
+      data 27:3-27:10
+    gfmFootnoteDefinitionLabelMarker 27:10-27:11
+  definitionMarker 27:11-27:12
+  gfmFootnoteDefinitionWhitespace 27:12-27:13
+  content 27:13-27:81
+    paragraph 27:13-27:81
+      data 27:13-27:61
+      link 27:61-27:72
+        label 27:61-27:66
+          labelMarker 27:61-27:62
+          labelText 27:62-27:65
+            data 27:62-27:65
+          labelMarker 27:65-27:66
+        reference 27:66-27:72
+          referenceMarker 27:66-27:67
+          referenceString 27:67-27:71
+            data 27:67-27:71
+          referenceMarker 27:71-27:72
+      data 27:72-27:81
+  lineEnding 27:81-28:1
+  lineEndingBlank 28:1-29:1
+  gfmFootnoteDefinitionIndent 29:1-29:5
+  content 29:5-29:58
+    paragraph 29:5-29:58
+      data 29:5-29:39
+      link 29:39-29:58
+        label 29:39-29:48
+          labelMarker 29:39-29:40
+          labelText 29:40-29:47
+            data 29:40-29:47
+          labelMarker 29:47-29:48
+        reference 29:48-29:58
+          referenceMarker 29:48-29:49
+          referenceString 29:49-29:57
+            data 29:49-29:57
+          referenceMarker 29:57-29:58
+lineEnding 29:58-30:1
+lineEndingBlank 30:1-31:1
+blockQuote 31:1-32:81
+  blockQuotePrefix 31:1-31:3
+    blockQuoteMarker 31:1-31:2
+    blockQuotePrefixWhitespace 31:2-31:3
+  content 31:3-32:81
+    paragraph 31:3-32:81
+      data 31:3-31:80
+      lineEnding 31:80-32:1
+      blockQuotePrefix 32:1-32:3
+        blockQuoteMarker 32:1-32:2
+        blockQuotePrefixWhitespace 32:2-32:3
+      data 32:3-32:51
+      codeText 32:51-32:73
+        codeTextSequence 32:51-32:52
+        codeTextData 32:52-32:72
+        codeTextSequence 32:72-32:73
+      data 32:73-32:81
+lineEnding 32:81-33:1
+lineEndingBlank 33:1-34:1
+content 34:1-36:49
+  definition 34:1-34:45
+    definitionLabel 34:1-34:7
+      definitionLabelMarker 34:1-34:2
+      definitionLabelString 34:2-34:6
+        data 34:2-34:6
+      definitionLabelMarker 34:6-34:7
+    definitionMarker 34:7-34:8
+    lineSuffix 34:8-34:9
+    definitionDestination 34:9-34:45
+      definitionDestinationRaw 34:9-34:45
+        definitionDestinationString 34:9-34:45
+          data 34:9-34:45
+  lineEnding 34:45-35:1
+  definition 35:1-35:62
+    definitionLabel 35:1-35:10
+      definitionLabelMarker 35:1-35:2
+      definitionLabelString 35:2-35:9
+        data 35:2-35:9
+      definitionLabelMarker 35:9-35:10
+    definitionMarker 35:10-35:11
+    lineSuffix 35:11-35:12
+    definitionDestination 35:12-35:62
+      definitionDestinationRaw 35:12-35:62
+        definitionDestinationString 35:12-35:62
+          data 35:12-35:62
+  lineEnding 35:62-36:1
+  definition 36:1-36:49
+    definitionLabel 36:1-36:11
+      definitionLabelMarker 36:1-36:2
+      definitionLabelString 36:2-36:10
+        data 36:2-36:10
+      definitionLabelMarker 36:10-36:11
+    definitionMarker 36:11-36:12
+    lineSuffix 36:12-36:13
+    definitionDestination 36:13-36:49
+      definitionDestinationRaw 36:13-36:49
+        definitionDestinationString 36:13-36:49
+          data 36:13-36:49
+lineEnding 36:49-37:1
+lineEndingBlank 37:1-38:1
+atxHeading 38:1-38:20
+  atxHeadingSequence 38:1-38:3
+  whitespace 38:3-38:4
+  atxHeadingText 38:4-38:20
+    data 38:4-38:20
+lineEnding 38:20-39:1
+lineEndingBlank 39:1-40:1
+content 40:1-40:31
+  paragraph 40:1-40:31
+    data 40:1-40:18
+    gfmFootnoteCall 40:18-40:22
+      gfmFootnoteCallLabelMarker 40:18-40:19
+      gfmFootnoteCallMarker 40:19-40:20
+      gfmFootnoteCallString 40:20-40:21
+        data 40:20-40:21
+      gfmFootnoteCallLabelMarker 40:21-40:22
+    data 40:22-40:23
+    gfmFootnoteCall 40:23-40:31
+      gfmFootnoteCallLabelMarker 40:23-40:24
+      gfmFootnoteCallMarker 40:24-40:25
+      gfmFootnoteCallString 40:25-40:30
+        data 40:25-40:30
+      gfmFootnoteCallLabelMarker 40:30-40:31
+lineEnding 40:31-41:1
+lineEndingBlank 41:1-42:1
+gfmFootnoteDefinition 42:1-43:13
+  gfmFootnoteDefinitionLabel 42:1-42:5
+    gfmFootnoteDefinitionLabelMarker 42:1-42:2
+    gfmFootnoteDefinitionMarker 42:2-42:3
+    gfmFootnoteDefinitionLabelString 42:3-42:4
+      data 42:3-42:4
+    gfmFootnoteDefinitionLabelMarker 42:4-42:5
+  definitionMarker 42:5-42:6
+  gfmFootnoteDefinitionWhitespace 42:6-42:7
+  content 42:7-43:13
+    paragraph 42:7-43:13
+      data 42:7-42:13
+      lineEnding 42:13-43:1
+      linePrefix 43:1-43:3
+      data 43:3-43:13
+lineEnding 43:13-44:1
+lineEndingBlank 44:1-45:1
+gfmFootnoteDefinition 45:1-47:28
+  gfmFootnoteDefinitionLabel 45:1-45:9
+    gfmFootnoteDefinitionLabelMarker 45:1-45:2
+    gfmFootnoteDefinitionMarker 45:2-45:3
+    gfmFootnoteDefinitionLabelString 45:3-45:8
+      data 45:3-45:8
+    gfmFootnoteDefinitionLabelMarker 45:8-45:9
+  definitionMarker 45:9-45:10
+  lineEndingBlank 45:10-46:1
+  gfmFootnoteDefinitionIndent 46:1-46:5
+  content 46:5-47:28
+    paragraph 46:5-47:28
+      data 46:5-46:29
+      lineEnding 46:29-47:1
+      gfmFootnoteDefinitionIndent 47:1-47:5
+      data 47:5-47:28
+lineEnding 47:28-48:1

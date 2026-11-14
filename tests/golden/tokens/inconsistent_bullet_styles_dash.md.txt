@@ -1,0 +1,97 @@
+atxHeading 1:1-1:34
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:34
+    data 1:3-1:15
+    data 1:15-1:16
+    data 1:16-1:22
+    data 1:22-1:23
+    data 1:23-1:29
+    data 1:29-1:30
+    data 1:30-1:34
+lineEnding 1:34-2:1
+lineEndingBlank 2:1-3:1
+listUnordered 3:1-6:9
+  listItemPrefix 3:1-3:3
+    listItemMarker 3:1-3:2
+    listItemPrefixWhitespace 3:2-3:3
+  content 3:3-3:7
+    paragraph 3:3-3:7
+      data 3:3-3:7
+  lineEnding 3:7-4:1
+  listItemIndent 4:1-4:3
+  listUnordered 4:3-4:17
+    listItemPrefix 4:3-4:5
+      listItemMarker 4:3-4:4
+      listItemPrefixWhitespace 4:4-4:5
+    content 4:5-4:17
+      paragraph 4:5-4:17
+        data 4:5-4:17
+  lineEnding 4:17-5:1
+  listItemIndent 5:1-5:3
+  listUnordered 5:3-5:17
+    listItemPrefix 5:3-5:5
+      listItemMarker 5:3-5:4
+      listItemPrefixWhitespace 5:4-5:5
+    content 5:5-5:17
+      paragraph 5:5-5:17
+        data 5:5-5:17
+  lineEnding 5:17-6:1
+  listItemIndent 6:1-6:3
+  listUnordered 6:3-6:9
+    listItemPrefix 6:3-6:5
+      listItemMarker 6:3-6:4
+      listItemPrefixWhitespace 6:4-6:5
+    content 6:5-6:9
+      paragraph 6:5-6:9
+        data 6:5-6:9
+lineEnding 6:9-7:1
+lineEndingBlank 7:1-8:1
+blockQuote 8:1-11:11
+  blockQuotePrefix 8:1-8:3
+    blockQuoteMarker 8:1-8:2
+    blockQuotePrefixWhitespace 8:2-8:3
+  listUnordered 8:3-11:11
+    listItemPrefix 8:3-8:5
+      listItemMarker 8:3-8:4
+      listItemPrefixWhitespace 8:4-8:5
+    content 8:5-8:9
+      paragraph 8:5-8:9
+        data 8:5-8:9
+    lineEnding 8:9-9:1
+    blockQuotePrefix 9:1-9:3
+      blockQuoteMarker 9:1-9:2
+      blockQuotePrefixWhitespace 9:2-9:3
+    listItemIndent 9:3-9:5
+    listUnordered 9:5-10:5
+      listItemPrefix 9:5-9:7
+        listItemMarker 9:5-9:6
+        listItemPrefixWhitespace 9:6-9:7
+      content 9:7-9:19
+        paragraph 9:7-9:19
+          data 9:7-9:19
+      lineEnding 9:19-10:1
+      blockQuotePrefix 10:1-10:3
+        blockQuoteMarker 10:1-10:2
+        blockQuotePrefixWhitespace 10:2-10:3
+      listItemIndent 10:3-10:5
+    listUnordered 10:5-11:5
+      listItemPrefix 10:5-10:7
+        listItemMarker 10:5-10:6
+        listItemPrefixWhitespace 10:6-10:7
+      content 10:7-10:19
+        paragraph 10:7-10:19
+          data 10:7-10:19
+      lineEnding 10:19-11:1
+      blockQuotePrefix 11:1-11:3
+        blockQuoteMarker 11:1-11:2
+        blockQuotePrefixWhitespace 11:2-11:3
+      listItemIndent 11:3-11:5
+    listUnordered 11:5-11:11
+      listItemPrefix 11:5-11:7
+        listItemMarker 11:5-11:6
+        listItemPrefixWhitespace 11:6-11:7
+      content 11:7-11:11
+        paragraph 11:7-11:11
+          data 11:7-11:11
+lineEnding 11:11-12:1

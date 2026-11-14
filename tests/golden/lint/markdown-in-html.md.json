@@ -1,0 +1,370 @@
+{
+ "errors": [
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD003",
+    "heading-style"
+   ],
+   "ruleDescription": "Heading style",
+   "errorDetail": "Expected: atx; Actual: atx_closed",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD005",
+    "list-indent"
+   ],
+   "ruleDescription": "Inconsistent indentation for list items at the same level",
+   "errorDetail": "Expected: 1; Actual: 0",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 0; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD019",
+    "no-multiple-space-atx"
+   ],
+   "ruleDescription": "Multiple spaces after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "##  Heading 2b {MD019} {MD022}",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "###  Heading 3b {MD003} {MD021...",
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "...b {MD003} {MD021} {MD022}  ###",
+   "errorRange": [
+    41,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 41,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 1; Actual: 0; Below",
+   "errorContext": "##  Heading 2b {MD019} {MD022}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 25,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 1; Actual: 0; Below",
+   "errorContext": "###  Heading 3b {MD003} {MD021} {MD022}  ###",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 33,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "- Text *text* text * text * te...",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/",
+   "errorRange": [
+    8,
+    20
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 20,
+    "insertText": "<https://example.com/>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* t",
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "t *",
+   "errorRange": [
+    27,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 27,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "** t",
+   "errorRange": [
+    37,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 37,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "t **",
+   "errorRange": [
+    42,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 42,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`  text  `",
+   "errorRange": [
+    64,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 64,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`  text  `",
+   "errorRange": [
+    70,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 70,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ link ]",
+   "errorRange": [
+    30,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 30,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[ link ]",
+   "errorRange": [
+    35,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 35,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Markdown in HTML\n\nText\n\n+ Item\n\nText\n\n<p>\n##  Heading 2a\n - Text *text* text * text * text ** text ** text `text` text `  text  ` text\n- Text https://example.com/ [ link ](https://example.com/)\n</p>\n\n<p>\n###  Heading 3a  ###\nText\n</p>\n\nText\n\n<p>\n\n## Heading 2b {MD019} {MD022}\n\n+ Text *text* text *text* text **text** text `text` text `text` text {MD004} {MD007} {MD032} {MD037} {MD038}\n+ Text <https://example.com/> [link](https://example.com/) {MD004} {MD005} {MD034} {MD039}\n\n</p>\n\n<p>\n\n### Heading 3b {MD003} {MD021} {MD022} ###\n\nText\n\n</p>\n\n<!-- markdownlint-disable-file descriptive-link-text line-length no-inline-html -->\n"
+}

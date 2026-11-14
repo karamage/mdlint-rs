@@ -1,0 +1,190 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 1; Actual: 0; Above",
+   "errorContext": "# Apple - Top {MD022}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 18,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 2; Actual: 1; Above",
+   "errorContext": "## Banana - Top {MD022}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 2; Actual: 1; Below",
+   "errorContext": "## Banana - Bottom {MD022}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 25,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 3; Actual: 2; Above",
+   "errorContext": "### Cherry - Top {MD022}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 1; Actual: 0; Below",
+   "errorContext": "### Cherry - Bottom {MD022}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 42,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 54,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 3; Actual: 1; Below",
+   "errorContext": "#### Durian - Bottom {MD022} ####",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 55,
+    "insertText": "\n\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 61,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 1; Actual: 0; Above",
+   "errorContext": "##### Elderberry - Top {MD022}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 74,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 1; Actual: 0; Above",
+   "errorContext": "###### Fig - Top {MD022} ######",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 81,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 4; Actual: 1; Below",
+   "errorContext": "###### Fig - Bottom {MD022} ######",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 82,
+    "insertText": "\n\n\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 89,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 1; Actual: 0; Above",
+   "errorContext": "Grape - Top {MD022}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 107,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 2; Actual: 1; Above",
+   "errorContext": "Honeycomb - Top {MD022}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 114,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 2; Actual: 1; Below",
+   "errorContext": "Honeycomb - Bottom {MD022}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 116,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Blanks Around Headings (Arrays)\n\n# Apple - Good\nText\n\n# Apple - Top {MD022}\nText\n\n# Apple - Bottom\n\nText\n\n\n## Banana - Good\n\n\nText\n\n\n## Banana - Top {MD022}\n\n\nText\n\n\n## Banana - Bottom {MD022}\n\n\nText\n\n\n\n### Cherry - Good\n\nText\n\n\n\n### Cherry - Top {MD022}\n\nText\n\n\n\n### Cherry - Bottom {MD022}\n\nText\n#### Durian - Good ####\n\n\n\nText\n\n#### Durian - Top ####\n\n\n\nText\n#### Durian - Bottom {MD022} ####\n\n\n\nText\n\n##### Elderberry - Good\n\nText\n\n##### Elderberry - Top {MD022}\n\nText\n\n##### Elderberry - Bottom\nText\n\n###### Fig - Good ######\n\n\n\n\nText\n\n###### Fig - Top {MD022} ######\n\n\n\n\nText\n\n###### Fig - Bottom {MD022} ######\n\n\n\n\nText\n\nGrape - Good\n============\n\n---\n\nGrape - Top {MD022}\n===================\n\nText\n\nGrape - Bottom\n==============\n\n\nText\n\n\nHoneycomb - Good\n---------\n\n\nText\n\n\nHoneycomb - Top {MD022}\n-----------------------\n\n\nText\n\n\nHoneycomb - Bottom {MD022}\n--------------------------\n\n\nText\n\n<!-- markdownlint-configure-file {\n  \"heading-style\": false,\n  \"no-multiple-blanks\": false,\n  \"single-title\": false,\n  \"blanks-around-headings\": {\n    \"lines_above\": [ 1, 2, 3, -1],\n    \"lines_below\": [ -1, 2, 1, 3, -1, 4, 10 ]\n  }\n} -->\n"
+}

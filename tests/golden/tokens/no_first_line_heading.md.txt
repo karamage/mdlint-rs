@@ -1,0 +1,4 @@
+content 1:1-1:51
+  paragraph 1:1-1:51
+    data 1:1-1:51
+lineEnding 1:51-2:1

@@ -1,0 +1,112 @@
+atxHeading 1:1-1:20
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:20
+    data 1:3-1:20
+lineEnding 1:20-2:1
+lineEndingBlank 2:1-3:1
+htmlFlow 3:1-3:36
+  htmlFlowData 3:1-3:36
+lineEnding 3:36-4:1
+lineEndingBlank 4:1-5:1
+content 5:1-5:36
+  paragraph 5:1-5:36
+    data 5:1-5:13
+    data 5:13-5:14
+    data 5:14-5:36
+lineEnding 5:36-6:1
+lineEndingBlank 6:1-7:1
+lineEndingBlank 7:1-8:1
+content 8:1-8:100
+  paragraph 8:1-8:100
+    data 8:1-8:100
+lineEnding 8:100-9:1
+lineEndingBlank 9:1-10:1
+atxHeading 10:1-10:63
+  atxHeadingSequence 10:1-10:3
+  whitespace 10:3-10:4
+  atxHeadingText 10:4-10:63
+    data 10:4-10:63
+lineEnding 10:63-11:1
+lineEndingBlank 11:1-12:1
+codeIndented 12:1-12:37
+  linePrefix 12:1-12:5
+  codeFlowValue 12:5-12:37
+lineEnding 12:37-13:1
+lineEndingBlank 13:1-14:1
+content 14:1-14:21
+  paragraph 14:1-14:21
+    data 14:1-14:21
+lineEnding 14:21-15:1
+lineEndingBlank 15:1-16:1
+atxHeading 16:1-16:30
+  atxHeadingSequence 16:1-16:3
+  whitespace 16:3-16:5
+  atxHeadingText 16:5-16:30
+    data 16:5-16:30
+lineEnding 16:30-17:1
+lineEndingBlank 17:1-18:1
+content 18:1-18:24
+  paragraph 18:1-18:24
+    data 18:1-18:24
+lineEnding 18:24-19:1
+lineEndingBlank 19:1-20:1
+atxHeading 20:1-20:24
+  atxHeadingSequence 20:1-20:3
+  whitespace 20:3-20:4
+  atxHeadingText 20:4-20:24
+    data 20:4-20:24
+lineEnding 20:24-21:1
+lineEndingBlank 21:1-22:1
+atxHeading 22:1-22:33
+  atxHeadingSequence 22:1-22:3
+  whitespace 22:3-22:5
+  atxHeadingText 22:5-22:30
+    data 22:5-22:30
+  whitespace 22:30-22:31
+  atxHeadingSequence 22:31-22:33
+lineEnding 22:33-23:1
+lineEndingBlank 23:1-24:1
+atxHeading 24:1-24:33
+  atxHeadingSequence 24:1-24:3
+  whitespace 24:3-24:4
+  atxHeadingText 24:4-24:29
+    data 24:4-24:29
+  whitespace 24:29-24:31
+  atxHeadingSequence 24:31-24:33
+lineEnding 24:33-25:1
+lineEndingBlank 25:1-26:1
+content 26:1-26:44
+  paragraph 26:1-26:44
+    emphasis 26:1-26:10
+      emphasisSequence 26:1-26:2
+      emphasisText 26:2-26:9
+        data 26:2-26:9
+      emphasisSequence 26:9-26:10
+    data 26:10-26:21
+    data 26:21-26:22
+    data 26:22-26:44
+lineEnding 26:44-27:1
+lineEndingBlank 27:1-28:1
+content 28:1-28:31
+  paragraph 28:1-28:31
+    data 28:1-28:31
+lineEnding 28:31-29:1
+lineEndingBlank 29:1-30:1
+htmlFlow 30:1-34:6
+  htmlFlowData 30:1-30:35
+  lineEnding 30:35-31:1
+  htmlFlowData 31:1-31:19
+  lineEnding 31:19-32:1
+  htmlFlowData 32:1-32:30
+  lineEnding 32:30-33:1
+  htmlFlowData 33:1-33:4
+  lineEnding 33:4-34:1
+  htmlFlowData 34:1-34:6
+lineEnding 34:6-35:1
+undefinedReferenceShortcut 5:13-5:19
+  undefinedReference 5:13-5:19
+    data 5:14-5:18
+undefinedReferenceShortcut 26:21-26:27
+  undefinedReference 26:21-26:27
+    data 26:22-26:26

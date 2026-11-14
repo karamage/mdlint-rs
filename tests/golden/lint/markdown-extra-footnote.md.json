@@ -1,0 +1,45 @@
+{
+ "errors": [
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(parenthesized footnote)[x^y]",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    29
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 29,
+    "insertText": "[parenthesized footnote](x^y)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(is this)[z]",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    12
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 12,
+    "insertText": "[is this](z)"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading\n\nText with Markdown Extra footnote[^1]\n\nText with (parenthesized footnote)[^2]\n\nThis is not a [parenthesized footnote](x^y) {MD011}\n\nNor [is this](z) {MD011}\n\n[^1]: Footnote\n[^2]: Another footnote\n"
+}

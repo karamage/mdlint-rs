@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# First\n\n# First\n\n# Second\n\n# Second\n\n# Third\n\n# Third\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"^\",\n      \"# First\",\n      \"^\",\n      \"^^\",\n      \"# Second\",\n      \"^^\",\n      \"^^^\",\n      \"# Third\",\n      \"^^^\"\n    ]\n  },\n  \"no-duplicate-heading\": false,\n  \"single-title\": false\n} -->\n"
+}

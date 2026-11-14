@@ -1,0 +1,38 @@
+{
+ "errors": [
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 5",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    5
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 5
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD041",
+    "first-line-heading",
+    "first-line-h1"
+   ],
+   "ruleDescription": "First line in a file should be a top-level heading",
+   "errorDetail": null,
+   "errorContext": "Text text text {MD041}",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "<!-- markdownlint-disable no-hard-tabs -->\n\nText text text {MD041}\n\nEmbedded\ttab\n\nText text text\n\nTrailing space {MD009}\n\nText text text\n\n<!-- markdownlint-configure-file {\n  \"first-line-h1\": true\n} -->\n"
+}

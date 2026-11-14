@@ -1,0 +1,149 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[Link text][link label one]",
+   "errorRange": [
+    1,
+    27
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[link label one][]",
+   "errorRange": [
+    1,
+    18
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[link label one]",
+   "errorRange": [
+    1,
+    16
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[Link text][liNk lAbEl oNe]",
+   "errorRange": [
+    1,
+    27
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[ link  label  one ][]",
+   "errorRange": [
+    1,
+    22
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[linK\tLabeL\tOne]",
+   "errorRange": [
+    1,
+    16
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[Link text][link label two]",
+   "errorRange": [
+    1,
+    27
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[link label two][]",
+   "errorRange": [
+    1,
+    18
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[link label two]",
+   "errorRange": [
+    1,
+    16
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Link Style Normalization\n\n[Link text][link label one] {MD054}\n\n[link label one][] {MD054}\n\n[link label one] {MD054}\n\n[Link text][liNk lAbEl oNe] {MD054}\n\n[ link  label  one ][] {MD054}\n\n[linK\tLabeL\tOne] {MD054}\n\n[link label one]: https://example.com\n\n[Link text][link label two] {MD054}\n\n[link label two][] {MD054}\n\n[link label two] {MD054}\n\n[ lINk  laBel\t\tTWO  ]: https://example.com\n\n<!-- markdownlint-configure-file {\n  \"link-image-style\": {\n    \"autolink\": false,\n    \"inline\": false,\n    \"full\": false,\n    \"collapsed\": false,\n    \"shortcut\": false\n  },\n  \"no-hard-tabs\": false,\n  \"no-space-in-links\": false\n} -->\n"
+}

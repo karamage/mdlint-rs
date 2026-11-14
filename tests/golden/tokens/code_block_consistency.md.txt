@@ -1,0 +1,42 @@
+atxHeading 1:1-1:25
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:25
+    data 1:3-1:7
+    data 1:7-1:8
+    data 1:8-1:13
+    data 1:13-1:14
+    data 1:14-1:25
+lineEnding 1:25-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-3:14
+  paragraph 3:1-3:14
+    data 3:1-3:14
+lineEnding 3:14-4:1
+lineEndingBlank 4:1-5:1
+codeIndented 5:1-6:16
+  linePrefix 5:1-5:5
+  codeFlowValue 5:5-5:14
+  lineEnding 5:14-6:1
+  linePrefix 6:1-6:5
+  codeFlowValue 6:5-6:16
+lineEnding 6:16-7:1
+lineEndingBlank 7:1-8:1
+content 8:1-8:22
+  paragraph 8:1-8:22
+    data 8:1-8:22
+lineEnding 8:22-9:1
+lineEndingBlank 9:1-10:1
+codeFenced 10:1-13:4
+  codeFencedFence 10:1-10:8
+    codeFencedFenceSequence 10:1-10:4
+    codeFencedFenceInfo 10:4-10:8
+      data 10:4-10:8
+  lineEnding 10:8-11:1
+  codeFlowValue 11:1-11:35
+  lineEnding 11:35-12:1
+  codeFlowValue 12:1-12:11
+  lineEnding 12:11-13:1
+  codeFencedFence 13:1-13:4
+    codeFencedFenceSequence 13:1-13:4
+lineEnding 13:4-14:1

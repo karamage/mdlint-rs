@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Link Fragments Ignore Case\n\n## Heading Name\n\n[Valid](#heading-name)\n\n[Valid](#Heading-Name)\n\n## Valid *Heading* With _Emphasis_\n\n[Valid](#valid-heading-with-emphasis)\n\n[Valid](#Valid-Heading-With-Emphasis)\n\n## 🚀 Valid Heading With Emoji\n\n[Valid](#-valid-heading-with-emoji)\n\n[Valid](#-Valid-Heading-With-Emoji)\n\n<!-- markdownlint-configure-file {\n  \"emphasis-style\": false,\n  \"link-fragments\": {\n    \"ignore_case\": true\n  }\n} -->\n"
+}

@@ -1,0 +1,631 @@
+{
+ "errors": [
+  {
+   "lineNumber": 218,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#valid-heading-is-an-image)",
+   "errorRange": [
+    1,
+    37
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 220,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#valid-heading-2004-)",
+   "errorRange": [
+    1,
+    31
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 222,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#valid-repeated-heading-3)",
+   "errorRange": [
+    1,
+    36
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 224,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#invalid-fragment)",
+   "errorRange": [
+    1,
+    28
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 226,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#myname)",
+   "errorRange": [
+    1,
+    18
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 228,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": "Expected: #HREFandID; Actual: #hrefandid",
+   "errorContext": "[Invalid](#hrefandid)",
+   "errorRange": [
+    1,
+    21
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 10,
+    "insertText": "#HREFandID"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 230,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#name-for-other-element)",
+   "errorRange": [
+    1,
+    34
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 232,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#name-should-be-ignored)",
+   "errorRange": [
+    1,
+    34
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 234,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#not-an-id-should-be-ignored)",
+   "errorRange": [
+    1,
+    39
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 236,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 241,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[badref]: #missing \"{MD051}\"",
+   "errorRange": [
+    1,
+    28
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 245,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": "Expected: #valid-fragments; Actual: #Valid-Fragments",
+   "errorContext": "[Title](#Valid-Fragments)",
+   "errorRange": [
+    1,
+    25
+   ],
+   "fixInfo": {
+    "editColumn": 9,
+    "deleteCount": 16,
+    "insertText": "#valid-fragments"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 247,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": "Expected: #namedlink; Actual: #NAMEDLINK",
+   "errorContext": "[ALL CAPS](#NAMEDLINK)",
+   "errorRange": [
+    1,
+    22
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 10,
+    "insertText": "#namedlink"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 249,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": "Expected: #namedlink; Actual: #NAMEDLINK",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 254,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": "Expected: #idlink; Actual: #idLINK",
+   "errorContext": "[mixedref]: #idLINK \"{MD051}\"",
+   "errorRange": [
+    1,
+    29
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "deleteCount": 7,
+    "insertText": "#idlink"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 297,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#embedded-space)",
+   "errorRange": [
+    1,
+    26
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 299,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#embedded_space)",
+   "errorRange": [
+    1,
+    26
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 301,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#embedded)",
+   "errorRange": [
+    1,
+    20
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 303,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#hyphen-run)",
+   "errorRange": [
+    1,
+    22
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 305,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#named-fragment-outside-heading)",
+   "errorRange": [
+    1,
+    42
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 307,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#UpperCase)",
+   "errorRange": [
+    1,
+    21
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 309,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#uppercase)",
+   "errorRange": [
+    1,
+    21
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 311,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": "Expected: #l12-not-a-line-link; Actual: #L12-not-a-line-link",
+   "errorContext": "[Invalid](#L12-not-a-line-link)",
+   "errorRange": [
+    1,
+    31
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 20,
+    "insertText": "#l12-not-a-line-link"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 313,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#l7)",
+   "errorRange": [
+    1,
+    14
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 315,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#L)",
+   "errorRange": [
+    1,
+    13
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 317,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#L7extra)",
+   "errorRange": [
+    1,
+    19
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 319,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#L30C)",
+   "errorRange": [
+    1,
+    16
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 321,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#L30Cextra)",
+   "errorRange": [
+    1,
+    21
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 323,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#L30L12)",
+   "errorRange": [
+    1,
+    18
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 325,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#L30C12)",
+   "errorRange": [
+    1,
+    18
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 327,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#L30C11-)",
+   "errorRange": [
+    1,
+    19
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 329,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#L30C11-L)",
+   "errorRange": [
+    1,
+    20
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 331,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#L30C11-L31C)",
+   "errorRange": [
+    1,
+    23
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 333,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#L30C11-C31)",
+   "errorRange": [
+    1,
+    22
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 335,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#C30)",
+   "errorRange": [
+    1,
+    15
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 337,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#C11-C31)",
+   "errorRange": [
+    1,
+    19
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 339,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Invalid](#C11-L4C31)",
+   "errorRange": [
+    1,
+    21
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 345,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": "Expected: #top; Actual: #ToP",
+   "errorContext": "[Invalid](#ToP)",
+   "errorRange": [
+    1,
+    15
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 4,
+    "insertText": "#top"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Valid/Invalid Link Fragments\n\n## Valid Fragments\n\n[Valid](#validinvalid-link-fragments)\n\n[Valid](#valid-fragments)\n\n[Valid](#valid-h3-heading)\n\n[Valid](#valid-heading-with-underscores-_)\n\n[Valid](#valid-heading-with-emphasis)\n\n[Valid](#valid-heading-with-code)\n\n[Valid](#valid-heading-with-quotes--and-double-quotes-)\n\n[Valid](#-valid-heading-with-emoji)\n\n[Valid](#valid-heading--with-emoji-2)\n\n[Valid](#valid-heading-2010-)\n\n[Valid](#valid-heading-2004-%EF%B8%8F)\n\n[Valid](#valid-closed-atx-heading)\n\n[Valid](#valid-setext-heading)\n\n[Valid](#valid-repeated-heading)\n\n[Valid](#valid-repeated-heading-1)\n\n[Valid](#valid-repeated-heading-2)\n\n[Valid](#valid-heading-with-trailing-space-)\n\n[Valid](#valid-heading-with-two-trailing-spaces--)\n\n[Valid](#valid-heading-with-embedded--comment)\n\n[Valid](#the-best-headin-for-testin-quotes)\n\n[Valid](#valid-heading-about-lh%C3%B4pitals-rule)\n\n[Valid](#valid-heading-about-lhôpitals-rule)\n\n[Valid](#en-t%C3%AAte-valide-dans-fran%C3%A7ais-pour-v%C3%A9rification)\n\n[Valid](#en-tête-valide-dans-français-pour-vérification)\n\n[Valid](#%E6%A0%87%E9%A2%98)\n\n[Valid](#标题)\n\n[Valid](#valid-heading-is-a-link)\n\n[Valid](#valid-heading-has-a-link)\n\n[Valid](#valid-heading-is-a-reference-link)\n\n[Valid](#valid-heading-has-a-reference-link)\n\n[Valid](#valid-heading-has-)\n\n[Valid](#valid_heading-escaped_underscores)\n\n[Valid](#valid\\_heading\\-escaped\\_underscores)\n\n[Valid](#valid-heading-with_embedded_escaping)\n\n[Valid](#namedlink)\n\n[Valid](#idlink)\n\n[Valid](#myident)\n\n[Valid](#HREFandID)\n\n[Valid](#id-for-other-element)\n\n[Valid](#id-after-name)\n\n[Valid][goodref]\n\n[Valid][escapedref]\n\n[Valid](#l12-not-a-line-link)\n\n[Valid](#latex-style)\n\n[Valid](#area-pi--r2)\n\n[Valid](#L7)\n\n[Valid](#L30-L31)\n\n[Valid](#L3C24-L88)\n\n[Valid](#L304-L314C98)\n\n[Valid](#L200C4-L3244C2)\n\n### Valid H3 Heading\n\nText\n\n### Valid Heading With Underscores _\n\nText\n\n### Valid *Heading* With _Emphasis_\n\nText\n\n### Valid Heading With `Code`\n\nText\n\n### Valid Heading With Quotes ' And Double Quotes \"\n\nText\n\n### 🚀 Valid Heading With Emoji\n\nText\n\n### Valid Heading 👀 With Emoji 2\n\nText\n\n### Valid Heading 20.10 ❌\n\nText\n\n### Valid Heading 20.04 ✔️\n\nText\n\n### Valid Closed ATX Heading ###\n\nText\n\nValid Setext Heading\n--------------------\n\nText\n\n### Valid Repeated Heading\n\nText\n\n### Valid Repeated Heading\n\nText\n\n### Valid Repeated Heading\n\n### Valid Heading With Trailing Space <!-- comment -->\n\n### Valid Heading With Two Trailing Spaces  <!-- comment -->\n\n### Valid Heading With Embedded <!-- comment --> Comment\n\n### The \"Best\" Headin' for Testin' Quotes\n\n### Valid Heading About L'Hôpital's Rule\n\n### En-tête Valide Dans Français Pour Vérification\n\n### 标题\n\n### [Valid Heading Is a Link](https://example.com)\n\n### Valid Heading [Has a Link](https://example.com)\n\n### [Valid Heading Is a Reference Link][goodref]\n\n### Valid Heading [Has a Reference Link][goodref]\n\n### ![Valid Heading Is an Image](https://example.com)\n\n### Valid Heading Has ![an Image](https://example.com)\n\n### Valid_Heading Escaped_Underscores\n\n### Valid Heading\\-With\\_Embedded\\_Escaping\n\n### L12 Not A Line Link\n\n## $\\LaTeX$ Style\n\n## Area: $\\pi * r^2$\n\n<a name=\"namedlink\"></a>\n\n<a id = idlink></a>\n\n<a id=\"myident\" name=\"myname\"/>\n\n<A href=\"https://example.com\" id=\"HREFandID\">Text</A>\n\n<p id=\"id-for-other-element\"></p>\n\n<p name=\"name-for-other-element\"></p>\n\n<input name=\"name-should-be-ignored\" id=\"id-after-name\">\n\n<a data-id=\"not-an-id-should-be-ignored\">\n\n[goodref]: #namedlink\n\n[escapedref]: #valid\\_heading\\-escaped\\_underscores\n\n## Invalid Fragments\n\n[Invalid](#valid-heading-is-an-image) {MD051}\n\n[Invalid](#valid-heading-2004-) {MD051}\n\n[Invalid](#valid-repeated-heading-3) {MD051}\n\n[Invalid](#invalid-fragment) {MD051}\n\n[Invalid](#myname) {MD051}\n\n[Invalid](#HREFandID) {MD051}\n\n[Invalid](#name-for-other-element) {MD051}\n\n[Invalid](#name-should-be-ignored) {MD051}\n\n[Invalid](#not-an-id-should-be-ignored) {MD051}\n\n[Invalid {MD051}](#multi-line\n\"Title\")\n\n[Invalid][badref]\n\n[badref]: #missing \"{MD051}\"\n\n## Inconsistent Case Fragments\n\n[Title](#valid-fragments) {MD051}\n\n[ALL CAPS](#namedlink) {MD051}\n\n[Multi-line {MD051}](#NAMEDLINK\n\"Title\")\n\n[MiXeD][mixedref]\n\n[mixedref]: #idlink \"{MD051}\"\n\n## Valid Named Fragments\n\n[Valid](#named-fragment)\n\n[Valid](#valid-heading-with-named-fragment-named-fragment)\n\n[Valid](#another_fragment_123)\n\n[Valid](#valid-heading-with-another-named-fragment-another_fragment_123)\n\n[Valid](#multiple--dashes---fragment__name)\n\n[Valid](#valid-heading-with-named-fragment-and-multiple-dashes-multiple--dashes---fragment__name)\n\n[Valid](#closed-atx)\n\n[Valid](#setext)\n\n[Valid](#hyphen--run)\n\n### Valid Heading with Named Fragment {#named-fragment}\n\n### Valid Heading with Another Named Fragment {#another_fragment_123}\n\n### Valid Heading with Named Fragment and Multiple Dashes {#multiple--dashes---fragment__name}\n\n### Valid Closed ATX Heading with Named Fragment {#closed-atx} ###\n\nValid Setext Heading with Named Fragment {#setext}\n--------------------------------------------------\n\n### Valid Heading with Named Fragment {#hyphen--run}\n\n## Invalid Named Fragments\n\n### Invalid Heading with Named Fragment {#embedded space}\n\n### Invalid Heading with Named Fragment {#UpperCase}\n\n{#named-fragment-outside-heading}\n\n[Invalid](#embedded-space) {MD051}\n\n[Invalid](#embedded_space) {MD051}\n\n[Invalid](#embedded) {MD051}\n\n[Invalid](#hyphen-run) {MD051}\n\n[Invalid](#named-fragment-outside-heading) {MD051}\n\n[Invalid](#UpperCase) {MD051}\n\n[Invalid](#uppercase) {MD051}\n\n[Invalid](#l12-not-a-line-link) {MD051}\n\n[Invalid](#l7) {MD051}\n\n[Invalid](#L) {MD051}\n\n[Invalid](#L7extra) {MD051}\n\n[Invalid](#L30C) {MD051}\n\n[Invalid](#L30Cextra) {MD051}\n\n[Invalid](#L30L12) {MD051}\n\n[Invalid](#L30C12) {MD051}\n\n[Invalid](#L30C11-) {MD051}\n\n[Invalid](#L30C11-L) {MD051}\n\n[Invalid](#L30C11-L31C) {MD051}\n\n[Invalid](#L30C11-C31) {MD051}\n\n[Invalid](#C30) {MD051}\n\n[Invalid](#C11-C31) {MD051}\n\n[Invalid](#C11-L4C31) {MD051}\n\n## Implicit Fragments\n\n[Valid](#top)\n\n[Invalid](#top) {MD051}\n\n<!-- markdownlint-configure-file {\n  \"emphasis-style\": false,\n  \"heading-style\": false,\n  \"no-duplicate-heading\": false,\n  \"no-inline-html\": false\n} -->\n"
+}

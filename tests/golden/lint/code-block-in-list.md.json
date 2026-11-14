@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Code Block in List\n\nText\n\n```js\n// Code\n```\n\nText\n\n1. Item\n\n   ```js\n   // Code\n   ```\n\n1. Item\n\n   ```js\n   // Code\n   ```\n"
+}

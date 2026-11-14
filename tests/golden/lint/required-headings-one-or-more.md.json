@@ -1,0 +1,18 @@
+{
+ "errors": [
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD043",
+    "required-headings"
+   ],
+   "ruleDescription": "Required heading structure",
+   "errorDetail": "Expected: #### 7; Actual: [End of file]",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# One\n\n## Two\n\n### THREE\n\n## four\n\n## Five\n\n### SiX\n\n#### 7\n\n{MD043:30}\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"# One\",\n      \"+\",\n      \"### Three\",\n      \"+\",\n      \"### Six\",\n      \"+\",\n      \"#### 7\"\n    ]\n  }\n} -->\n"
+}

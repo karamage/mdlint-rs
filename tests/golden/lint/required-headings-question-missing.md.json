@@ -1,0 +1,18 @@
+{
+ "errors": [
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD043",
+    "required-headings"
+   ],
+   "ruleDescription": "Required heading structure",
+   "errorDetail": "Expected: ## Examples; Actual: [End of file]",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Project Name\n\n## Examples\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"# Project Name\",\n      \"?\",\n      \"## Examples\"\n    ]\n  }\n} -->\n\n{MD043:+1}\n"
+}

@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "---\npath: \"/post\"\ndate: \"2012-06-21T10:14:00.000+02:00\"\ntitle: \"First level heading\"\n---\n\n## Second level heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": {\n    \"level\": 2\n  }\n} -->\n"
+}

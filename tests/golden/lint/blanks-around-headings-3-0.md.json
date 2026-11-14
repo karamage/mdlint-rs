@@ -1,0 +1,35 @@
+{
+ "errors": [
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 3; Actual: 2; Above",
+   "errorContext": "## Durian {MD022} ##",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 22,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 3; Actual: 1; Above",
+   "errorContext": "Elderberry {MD022}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n\n"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Blanks Around Headings\n\n\n\n## Apple\nText\n\n\n\n## Banana\nText\n\n\n\n## Cherry\nText\n\n\n\n## Durian {MD022} ##\nText\n\n\n\nElderberry {MD022}\n------------------\nText\n\n\n\n## Fig\n\n<!-- markdownlint-configure-file {\n  \"heading-style\": false,\n  \"no-multiple-blanks\": false,\n  \"blanks-around-headings\": {\n    \"lines_above\": 3,\n    \"lines_below\": 0\n  }\n} -->\n"
+}

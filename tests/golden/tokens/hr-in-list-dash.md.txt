@@ -1,0 +1,133 @@
+atxHeading 1:1-1:19
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:19
+    data 1:3-1:19
+lineEnding 1:19-2:1
+lineEndingBlank 2:1-3:1
+thematicBreak 3:1-3:4
+  thematicBreakSequence 3:1-3:4
+lineEnding 3:4-4:1
+lineEndingBlank 4:1-5:1
+thematicBreak 5:1-5:4
+  thematicBreakSequence 5:1-5:4
+lineEnding 5:4-6:1
+lineEndingBlank 6:1-7:1
+thematicBreak 7:1-7:4
+  thematicBreakSequence 7:1-7:4
+lineEnding 7:4-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-9:20
+  paragraph 9:1-9:20
+    data 9:1-9:20
+lineEnding 9:20-10:1
+lineEndingBlank 10:1-11:1
+htmlFlow 11:1-11:59
+  htmlFlowData 11:1-11:59
+lineEnding 11:59-12:1
+lineEndingBlank 12:1-13:1
+listUnordered 13:1-13:7
+  listItemPrefix 13:1-13:3
+    listItemMarker 13:1-13:2
+    listItemPrefixWhitespace 13:2-13:3
+  content 13:3-13:7
+    paragraph 13:3-13:7
+      data 13:3-13:7
+lineEnding 13:7-14:1
+thematicBreak 14:1-14:6
+  thematicBreakSequence 14:1-14:2
+  whitespace 14:2-14:3
+  thematicBreakSequence 14:3-14:6
+lineEnding 14:6-15:1
+listUnordered 15:1-19:7
+  listItemPrefix 15:1-15:3
+    listItemMarker 15:1-15:2
+    listItemPrefixWhitespace 15:2-15:3
+  content 15:3-15:7
+    paragraph 15:3-15:7
+      data 15:3-15:7
+  lineEnding 15:7-16:1
+  listItemPrefix 16:1-16:3
+    listItemMarker 16:1-16:2
+    listItemPrefixWhitespace 16:2-16:3
+  thematicBreak 16:3-16:6
+    thematicBreakSequence 16:3-16:6
+  lineEnding 16:6-17:1
+  listItemPrefix 17:1-17:3
+    listItemMarker 17:1-17:2
+    listItemPrefixWhitespace 17:2-17:3
+  content 17:3-17:7
+    paragraph 17:3-17:7
+      data 17:3-17:7
+  lineEnding 17:7-18:1
+  listItemPrefix 18:1-18:3
+    listItemMarker 18:1-18:2
+    listItemPrefixWhitespace 18:2-18:3
+  thematicBreak 18:3-18:6
+    thematicBreakSequence 18:3-18:6
+  lineEnding 18:6-19:1
+  listItemPrefix 19:1-19:3
+    listItemMarker 19:1-19:2
+    listItemPrefixWhitespace 19:2-19:3
+  content 19:3-19:7
+    paragraph 19:3-19:7
+      data 19:3-19:7
+lineEnding 19:7-20:1
+lineEndingBlank 20:1-21:1
+content 21:1-21:33
+  paragraph 21:1-21:33
+    data 21:1-21:33
+lineEnding 21:33-22:1
+lineEndingBlank 22:1-23:1
+listUnordered 23:1-25:7
+  listItemPrefix 23:1-23:3
+    listItemMarker 23:1-23:2
+    listItemPrefixWhitespace 23:2-23:3
+  content 23:3-23:7
+    paragraph 23:3-23:7
+      data 23:3-23:7
+  lineEnding 23:7-24:1
+  listItemPrefix 24:1-24:3
+    listItemMarker 24:1-24:2
+    listItemPrefixWhitespace 24:2-24:3
+  thematicBreak 24:3-24:6
+    thematicBreakSequence 24:3-24:6
+  lineEnding 24:6-25:1
+  listItemPrefix 25:1-25:3
+    listItemMarker 25:1-25:2
+    listItemPrefixWhitespace 25:2-25:3
+  content 25:3-25:7
+    paragraph 25:3-25:7
+      data 25:3-25:7
+lineEnding 25:7-26:1
+thematicBreak 26:1-26:6
+  thematicBreakSequence 26:1-26:2
+  whitespace 26:2-26:3
+  thematicBreakSequence 26:3-26:6
+lineEnding 26:6-27:1
+listUnordered 27:1-29:7
+  listItemPrefix 27:1-27:3
+    listItemMarker 27:1-27:2
+    listItemPrefixWhitespace 27:2-27:3
+  content 27:3-27:7
+    paragraph 27:3-27:7
+      data 27:3-27:7
+  lineEnding 27:7-28:1
+  listItemPrefix 28:1-28:3
+    listItemMarker 28:1-28:2
+    listItemPrefixWhitespace 28:2-28:3
+  thematicBreak 28:3-28:6
+    thematicBreakSequence 28:3-28:6
+  lineEnding 28:6-29:1
+  listItemPrefix 29:1-29:3
+    listItemMarker 29:1-29:2
+    listItemPrefixWhitespace 29:2-29:3
+  content 29:3-29:7
+    paragraph 29:3-29:7
+      data 29:3-29:7
+lineEnding 29:7-30:1
+lineEndingBlank 30:1-31:1
+content 31:1-31:22
+  paragraph 31:1-31:22
+    data 31:1-31:22
+lineEnding 31:22-32:1

@@ -1,0 +1,119 @@
+{
+ "errors": [
+  {
+   "lineNumber": 1,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: '.'",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ','",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ':'",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ';'",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: '?'",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ']'",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 21,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading 1 {MD026}\n\n## Heading 2 {MD026}\n\n## Heading 3!\n\n## Heading 4 {MD026}\n\n## Heading 5 {MD026}\n\n## Heading 6 {MD026}\n\n## Heading 7 {MD026}\n\nThe rule has been customized to allow exclamation point while disallowing\neverything else.\n\n<!-- markdownlint-configure-file {\n  \"no-trailing-punctuation\": {\n    \"punctuation\": \".,;:?]\"\n  }\n} -->\n"
+}

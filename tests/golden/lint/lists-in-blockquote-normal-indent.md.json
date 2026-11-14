@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Lists in Blockquote Normal Indent\n\nText\n\n+ Item\n+ Item\n  more\n  item\n+ Item\n  + Item\n  + Item\n    more\n    item\n  + Item\n    + Item\n    + Item\n  + Item\n+ Item\n\nText\n\n    Code\n\nText\n\n> Text\n>\n> + Item\n> + Item\n>   more\n>   item\n> + Item\n>   + Item\n>   + Item\n>     more\n>     item\n>   + Item\n>     + Item\n>     + Item\n>   + Item\n> + Item\n>\n> Text\n>\n>     Code\n\nText\n\n1. Item\n1. Item\n   more\n   item\n1. Item\n   1. Item\n   1. Item\n      more\n      item\n   1. Item\n      1. Item\n      1. Item\n   1. Item\n1. Item\n\nText\n\n    Code\n\nText\n\n> Text\n>\n> 1. Item\n> 1. Item\n>    more\n>    item\n> 1. Item\n>    1. Item\n>    1. Item\n>       more\n>       item\n>    1. Item\n>       1. Item\n>       1. Item\n>    1. Item\n> 1. Item\n>\n> Text\n>\n>     Code\n\nText\n"
+}

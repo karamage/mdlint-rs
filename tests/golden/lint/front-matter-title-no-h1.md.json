@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "---\nlayout: post\ntitle:  \"Welcome to Jekyll!\"\ndate:   2015-11-17 16:16:01 -0600\ncategories: jekyll update\n---\nFront matter from [Jekyll documentation](https://jekyllrb.com/docs/posts/#a-typical-post).\n\n<!-- markdownlint-configure-file {\n  \"line-length\": false\n} -->\n"
+}

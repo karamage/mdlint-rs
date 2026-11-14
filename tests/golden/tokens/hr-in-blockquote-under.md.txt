@@ -1,0 +1,181 @@
+atxHeading 1:1-1:26
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:26
+    data 1:3-1:26
+lineEnding 1:26-2:1
+lineEndingBlank 2:1-3:1
+thematicBreak 3:1-3:4
+  thematicBreakSequence 3:1-3:4
+lineEnding 3:4-4:1
+lineEndingBlank 4:1-5:1
+thematicBreak 5:1-5:4
+  thematicBreakSequence 5:1-5:4
+lineEnding 5:4-6:1
+lineEndingBlank 6:1-7:1
+thematicBreak 7:1-7:4
+  thematicBreakSequence 7:1-7:4
+lineEnding 7:4-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-9:20
+  paragraph 9:1-9:20
+    data 9:1-9:20
+lineEnding 9:20-10:1
+lineEndingBlank 10:1-11:1
+blockQuote 11:1-19:7
+  blockQuotePrefix 11:1-11:3
+    blockQuoteMarker 11:1-11:2
+    blockQuotePrefixWhitespace 11:2-11:3
+  content 11:3-11:7
+    paragraph 11:3-11:7
+      data 11:3-11:7
+  lineEnding 11:7-12:2
+  blockQuotePrefix 12:1-12:2
+    blockQuoteMarker 12:1-12:2
+  lineEndingBlank 12:2-13:1
+  blockQuotePrefix 13:1-13:3
+    blockQuoteMarker 13:1-13:2
+    blockQuotePrefixWhitespace 13:2-13:3
+  thematicBreak 13:3-13:6
+    thematicBreakSequence 13:3-13:6
+  lineEnding 13:6-14:1
+  blockQuotePrefix 14:1-14:2
+    blockQuoteMarker 14:1-14:2
+  lineEndingBlank 14:2-15:1
+  blockQuotePrefix 15:1-15:3
+    blockQuoteMarker 15:1-15:2
+    blockQuotePrefixWhitespace 15:2-15:3
+  thematicBreak 15:3-15:6
+    thematicBreakSequence 15:3-15:6
+  lineEnding 15:6-16:1
+  blockQuotePrefix 16:1-16:2
+    blockQuoteMarker 16:1-16:2
+  lineEndingBlank 16:2-17:1
+  blockQuotePrefix 17:1-17:3
+    blockQuoteMarker 17:1-17:2
+    blockQuotePrefixWhitespace 17:2-17:3
+  thematicBreak 17:3-17:6
+    thematicBreakSequence 17:3-17:6
+  lineEnding 17:6-18:1
+  blockQuotePrefix 18:1-18:2
+    blockQuoteMarker 18:1-18:2
+  lineEndingBlank 18:2-19:1
+  blockQuotePrefix 19:1-19:3
+    blockQuoteMarker 19:1-19:2
+    blockQuotePrefixWhitespace 19:2-19:3
+  content 19:3-19:7
+    paragraph 19:3-19:7
+      data 19:3-19:7
+lineEnding 19:7-20:1
+lineEndingBlank 20:1-21:1
+content 21:1-21:22
+  paragraph 21:1-21:22
+    data 21:1-21:22
+lineEnding 21:22-22:1
+lineEndingBlank 22:1-23:1
+thematicBreak 23:1-23:6
+  thematicBreakSequence 23:1-23:2
+  whitespace 23:2-23:3
+  thematicBreakSequence 23:3-23:4
+  whitespace 23:4-23:5
+  thematicBreakSequence 23:5-23:6
+lineEnding 23:6-24:1
+lineEndingBlank 24:1-25:1
+blockQuote 25:1-37:7
+  blockQuotePrefix 25:1-25:3
+    blockQuoteMarker 25:1-25:2
+    blockQuotePrefixWhitespace 25:2-25:3
+  content 25:3-25:7
+    paragraph 25:3-25:7
+      data 25:3-25:7
+  lineEnding 25:7-26:2
+  blockQuotePrefix 26:1-26:2
+    blockQuoteMarker 26:1-26:2
+  lineEndingBlank 26:2-27:1
+  blockQuotePrefix 27:1-27:3
+    blockQuoteMarker 27:1-27:2
+    blockQuotePrefixWhitespace 27:2-27:3
+  blockQuote 27:3-35:9
+    blockQuotePrefix 27:3-27:5
+      blockQuoteMarker 27:3-27:4
+      blockQuotePrefixWhitespace 27:4-27:5
+    content 27:5-27:9
+      paragraph 27:5-27:9
+        data 27:5-27:9
+    lineEnding 27:9-28:4
+    blockQuotePrefix 28:1-28:3
+      blockQuoteMarker 28:1-28:2
+      blockQuotePrefixWhitespace 28:2-28:3
+    blockQuotePrefix 28:3-28:4
+      blockQuoteMarker 28:3-28:4
+    lineEndingBlank 28:4-29:1
+    blockQuotePrefix 29:1-29:3
+      blockQuoteMarker 29:1-29:2
+      blockQuotePrefixWhitespace 29:2-29:3
+    blockQuotePrefix 29:3-29:5
+      blockQuoteMarker 29:3-29:4
+      blockQuotePrefixWhitespace 29:4-29:5
+    thematicBreak 29:5-29:8
+      thematicBreakSequence 29:5-29:8
+    lineEnding 29:8-30:1
+    blockQuotePrefix 30:1-30:3
+      blockQuoteMarker 30:1-30:2
+      blockQuotePrefixWhitespace 30:2-30:3
+    blockQuotePrefix 30:3-30:4
+      blockQuoteMarker 30:3-30:4
+    lineEndingBlank 30:4-31:1
+    blockQuotePrefix 31:1-31:3
+      blockQuoteMarker 31:1-31:2
+      blockQuotePrefixWhitespace 31:2-31:3
+    blockQuotePrefix 31:3-31:5
+      blockQuoteMarker 31:3-31:4
+      blockQuotePrefixWhitespace 31:4-31:5
+    thematicBreak 31:5-31:8
+      thematicBreakSequence 31:5-31:8
+    lineEnding 31:8-32:1
+    blockQuotePrefix 32:1-32:3
+      blockQuoteMarker 32:1-32:2
+      blockQuotePrefixWhitespace 32:2-32:3
+    blockQuotePrefix 32:3-32:4
+      blockQuoteMarker 32:3-32:4
+    lineEndingBlank 32:4-33:1
+    blockQuotePrefix 33:1-33:3
+      blockQuoteMarker 33:1-33:2
+      blockQuotePrefixWhitespace 33:2-33:3
+    blockQuotePrefix 33:3-33:5
+      blockQuoteMarker 33:3-33:4
+      blockQuotePrefixWhitespace 33:4-33:5
+    thematicBreak 33:5-33:8
+      thematicBreakSequence 33:5-33:8
+    lineEnding 33:8-34:1
+    blockQuotePrefix 34:1-34:3
+      blockQuoteMarker 34:1-34:2
+      blockQuotePrefixWhitespace 34:2-34:3
+    blockQuotePrefix 34:3-34:4
+      blockQuoteMarker 34:3-34:4
+    lineEndingBlank 34:4-35:1
+    blockQuotePrefix 35:1-35:3
+      blockQuoteMarker 35:1-35:2
+      blockQuotePrefixWhitespace 35:2-35:3
+    blockQuotePrefix 35:3-35:5
+      blockQuoteMarker 35:3-35:4
+      blockQuotePrefixWhitespace 35:4-35:5
+    content 35:5-35:9
+      paragraph 35:5-35:9
+        data 35:5-35:9
+  lineEnding 35:9-36:2
+  blockQuotePrefix 36:1-36:2
+    blockQuoteMarker 36:1-36:2
+  lineEndingBlank 36:2-37:1
+  blockQuotePrefix 37:1-37:3
+    blockQuoteMarker 37:1-37:2
+    blockQuotePrefixWhitespace 37:2-37:3
+  content 37:3-37:7
+    paragraph 37:3-37:7
+      data 37:3-37:7
+lineEnding 37:7-38:1
+lineEndingBlank 38:1-39:1
+content 39:1-39:33
+  paragraph 39:1-39:33
+    data 39:1-39:33
+lineEnding 39:33-40:1

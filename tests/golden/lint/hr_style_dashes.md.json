@@ -1,0 +1,122 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ---; Actual: ***",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ---; Actual: * * *",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ---; Actual: *****",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ---; Actual: - - -",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ---; Actual: -----",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ---; Actual: ___",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ---; Actual: _ _ _",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ---; Actual: _____",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ---; Actual: ***",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# hr_style_dashes\n\n***\n\n* * *\n\n*****\n\n---\n\n- - -\n\n-----\n\n___\n\n_ _ _\n\n_____\n\n***\n\n{MD035:3} {MD035:5} {MD035:7} {MD035:11} {MD035:13}\n{MD035:15} {MD035:17} {MD035:19} {MD035:21}\n\n<!-- markdownlint-configure-file {\n  \"hr-style\": {\n    \"style\": \"---\"\n  }\n} -->\n"
+}

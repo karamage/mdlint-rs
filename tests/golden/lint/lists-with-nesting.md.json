@@ -1,0 +1,309 @@
+{
+ "errors": [
+  {
+   "lineNumber": 97,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: dash; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1,
+    "insertText": "-"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 98,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: dash; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1,
+    "insertText": "-"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 99,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: dash; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 1,
+    "insertText": "-"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 22,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 0; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 97,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 0; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 98,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 0; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 99,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 0; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": ""
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 98,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 1; Actual: 2; Style: 1/1/1",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1,
+    "insertText": "1"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 99,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 1; Actual: 3; Style: 1/1/1",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1,
+    "insertText": "1"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "- one {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 18,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 18,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "1. two {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 18,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "1. two {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 19,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "- three {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "1. one {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 22,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 22,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "- two {MD007} {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 22,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "- two {MD007} {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 23,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "1. three {MD032}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Lists with Nesting\n\n## Excessive nesting\n\n- one\n   1. two\n   1. three\n- four\n\n1. one\n    - two\n    - three\n1. four\n\n## Insufficient nesting\n\n- one {MD032}\n\n 1. two {MD032}\n\n- three {MD032}\n\n1. one {MD032}\n\n- two {MD007} {MD032}\n\n1. three {MD032}\n\n## Correct nesting, same type\n\n- one\n  - two\n  - three\n- four\n  - five\n    - six\n      - seven\n\n1. one\n   1. two\n   1. three\n1. four\n   1. five\n      1. six\n         1. seven\n\n## Correct nesting, different types\n\n- one\n  1. two\n  1. three\n- four\n\n1. one\n   - two\n   - three\n1. four\n\n1. one\n   - two\n     - three\n\n- one\n  1. two\n     - three\n\n- one\n  - two\n    1. three\n\n1. one\n   1. two\n      - three\n\n1. one\n   - two\n     1. three\n\n- one\n  1. two\n     1. three\n\n- one\n  1. two\n     - three\n       1. four\n          - five\n            1. six\n               - seven\n                 1. eight\n\n1. one\n   - two\n     1. three\n        - four\n          1. five\n             - six\n               1. seven\n                  - eight\n\n- 1. Item {MD004} {MD007}\n- 1. Item {MD004} {MD007} {MD029}\n- 1. Item {MD004} {MD007} {MD029}\n"
+}

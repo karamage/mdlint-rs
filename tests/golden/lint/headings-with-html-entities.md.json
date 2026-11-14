@@ -1,0 +1,62 @@
+{
+ "errors": [
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ';'",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 31,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ';'",
+   "errorContext": null,
+   "errorRange": [
+    34,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 34,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD026",
+    "no-trailing-punctuation"
+   ],
+   "ruleDescription": "Trailing punctuation in heading",
+   "errorDetail": "Punctuation: ';'",
+   "errorContext": null,
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 31,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# headings-with-html-entities\n\n<!-- markdownlint-disable heading-style -->\n\n## Copyright &copy; 2000\n\n## Copyright 2001 &copy;\n\n## Copyright 2002&copy;\n\n## Copyright 2003 &COPY;\n\n## Copyright 2004 &#x000A9;\n\n## Copyright 2004 &#X000A9;\n\n## Copyright 2005 &#169;\n\n## Copyright 2006 &#169; ##\n\nCopyright 2007 &copy;\n---------------------\n\n## Copyright 2008 {MD026} copy\n\n## Copyright 2009 {MD026} #x000A9\n\n## Copyright 2010 {MD026} #169\n"
+}

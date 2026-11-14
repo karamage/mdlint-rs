@@ -1,0 +1,350 @@
+content 1:1-1:22
+  paragraph 1:1-1:22
+    data 1:1-1:22
+lineEnding 1:22-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-3:26
+  paragraph 3:1-3:26
+    data 3:1-3:4
+    link 3:4-3:13
+      label 3:4-3:11
+        labelMarker 3:4-3:5
+        labelText 3:5-3:10
+          data 3:5-3:10
+        labelMarker 3:10-3:11
+      resource 3:11-3:13
+        resourceMarker 3:11-3:12
+        resourceMarker 3:12-3:13
+    data 3:13-3:26
+lineEnding 3:26-4:1
+lineEndingBlank 4:1-5:1
+content 5:1-5:41
+  paragraph 5:1-5:41
+    data 5:1-5:4
+    link 5:4-5:14
+      label 5:4-5:11
+        labelMarker 5:4-5:5
+        labelText 5:5-5:10
+          data 5:5-5:10
+        labelMarker 5:10-5:11
+      resource 5:11-5:14
+        resourceMarker 5:11-5:12
+        resourceDestination 5:12-5:13
+          resourceDestinationRaw 5:12-5:13
+            resourceDestinationString 5:12-5:13
+              data 5:12-5:13
+        resourceMarker 5:13-5:14
+    data 5:14-5:41
+lineEnding 5:41-6:1
+lineEndingBlank 6:1-7:1
+content 7:1-7:48
+  paragraph 7:1-7:48
+    data 7:1-7:4
+    link 7:4-7:15
+      label 7:4-7:11
+        labelMarker 7:4-7:5
+        labelText 7:5-7:10
+          data 7:5-7:10
+        labelMarker 7:10-7:11
+      resource 7:11-7:15
+        resourceMarker 7:11-7:12
+        resourceDestination 7:12-7:14
+          resourceDestinationLiteral 7:12-7:14
+            resourceDestinationLiteralMarker 7:12-7:13
+            resourceDestinationLiteralMarker 7:13-7:14
+        resourceMarker 7:14-7:15
+    data 7:15-7:48
+lineEnding 7:48-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-9:58
+  paragraph 9:1-9:58
+    data 9:1-9:58
+lineEnding 9:58-10:1
+lineEndingBlank 10:1-11:1
+content 11:1-15:22
+  paragraph 11:1-15:22
+    data 11:1-11:20
+    lineEnding 11:20-12:1
+    data 12:1-12:27
+    lineEnding 12:27-13:1
+    data 13:1-13:21
+    lineEnding 13:21-14:1
+    data 14:1-14:18
+    lineEnding 14:18-15:1
+    data 15:1-15:22
+lineEnding 15:22-16:1
+lineEndingBlank 16:1-17:1
+content 17:1-17:70
+  paragraph 17:1-17:70
+    data 17:1-17:3
+    link 17:3-17:17
+      label 17:3-17:11
+        labelMarker 17:3-17:4
+        labelText 17:4-17:10
+          data 17:4-17:10
+        labelMarker 17:10-17:11
+      resource 17:11-17:17
+        resourceMarker 17:11-17:12
+        resourceDestination 17:12-17:16
+          resourceDestinationRaw 17:12-17:16
+            resourceDestinationString 17:12-17:16
+              data 17:12-17:16
+        resourceMarker 17:16-17:17
+    data 17:17-17:25
+    link 17:25-17:38
+      label 17:25-17:36
+        labelMarker 17:25-17:26
+        labelText 17:26-17:35
+          data 17:26-17:35
+        labelMarker 17:35-17:36
+      resource 17:36-17:38
+        resourceMarker 17:36-17:37
+        resourceMarker 17:37-17:38
+    data 17:38-17:45
+    link 17:45-17:61
+      label 17:45-17:55
+        labelMarker 17:45-17:46
+        labelText 17:46-17:54
+          data 17:46-17:54
+        labelMarker 17:54-17:55
+      resource 17:55-17:61
+        resourceMarker 17:55-17:56
+        resourceDestination 17:56-17:60
+          resourceDestinationRaw 17:56-17:60
+            resourceDestinationString 17:56-17:60
+              data 17:56-17:60
+        resourceMarker 17:60-17:61
+    data 17:61-17:70
+lineEnding 17:70-18:1
+lineEndingBlank 18:1-19:1
+content 19:1-19:55
+  paragraph 19:1-19:55
+    data 19:1-19:33
+    image 19:33-19:47
+      label 19:33-19:36
+        labelImageMarker 19:33-19:34
+        labelMarker 19:34-19:35
+        labelText 19:35-19:35
+        labelMarker 19:35-19:36
+      resource 19:36-19:47
+        resourceMarker 19:36-19:37
+        resourceDestination 19:37-19:46
+          resourceDestinationRaw 19:37-19:46
+            resourceDestinationString 19:37-19:46
+              data 19:37-19:46
+        resourceMarker 19:46-19:47
+    data 19:47-19:55
+lineEnding 19:55-20:1
+lineEndingBlank 20:1-21:1
+codeFenced 21:1-23:4
+  codeFencedFence 21:1-21:8
+    codeFencedFenceSequence 21:1-21:4
+    codeFencedFenceInfo 21:4-21:8
+      data 21:4-21:8
+  lineEnding 21:8-22:1
+  codeFlowValue 22:1-22:12
+  lineEnding 22:12-23:1
+  codeFencedFence 23:1-23:4
+    codeFencedFenceSequence 23:1-23:4
+lineEnding 23:4-24:1
+lineEndingBlank 24:1-25:1
+codeIndented 25:1-25:26
+  linePrefix 25:1-25:5
+  codeFlowValue 25:5-25:26
+lineEnding 25:26-26:1
+lineEndingBlank 26:1-27:1
+codeFenced 27:1-29:4
+  codeFencedFence 27:1-27:8
+    codeFencedFenceSequence 27:1-27:4
+    codeFencedFenceInfo 27:4-27:8
+      data 27:4-27:8
+  lineEnding 27:8-28:1
+  codeFlowValue 28:1-28:23
+  lineEnding 28:23-29:1
+  codeFencedFence 29:1-29:4
+    codeFencedFenceSequence 29:1-29:4
+lineEnding 29:4-30:1
+lineEndingBlank 30:1-31:1
+content 31:1-31:65
+  paragraph 31:1-31:65
+    data 31:1-31:7
+    emphasis 31:7-31:17
+      emphasisSequence 31:7-31:8
+      emphasisText 31:8-31:16
+        data 31:8-31:16
+      emphasisSequence 31:16-31:17
+    data 31:17-31:21
+    emphasis 31:21-31:27
+      emphasisSequence 31:21-31:22
+      emphasisText 31:22-31:26
+        data 31:22-31:26
+      emphasisSequence 31:26-31:27
+    data 31:27-31:33
+    emphasis 31:33-31:39
+      emphasisSequence 31:33-31:34
+      emphasisText 31:34-31:38
+        data 31:34-31:38
+      emphasisSequence 31:38-31:39
+    data 31:39-31:49
+    emphasis 31:49-31:57
+      emphasisSequence 31:49-31:50
+      emphasisText 31:50-31:56
+        data 31:50-31:56
+      emphasisSequence 31:56-31:57
+    data 31:57-31:65
+lineEnding 31:65-32:1
+lineEndingBlank 32:1-33:1
+content 33:1-33:80
+  paragraph 33:1-33:80
+    data 33:1-33:7
+    strong 33:7-33:26
+      strongSequence 33:7-33:9
+      strongText 33:9-33:24
+        data 33:9-33:24
+      strongSequence 33:24-33:26
+    data 33:26-33:30
+    strong 33:30-33:38
+      strongSequence 33:30-33:32
+      strongText 33:32-33:36
+        data 33:32-33:36
+      strongSequence 33:36-33:38
+    data 33:38-33:44
+    strong 33:44-33:52
+      strongSequence 33:44-33:46
+      strongText 33:46-33:50
+        data 33:46-33:50
+      strongSequence 33:50-33:52
+    data 33:52-33:62
+    strong 33:62-33:72
+      strongSequence 33:62-33:64
+      strongText 33:64-33:70
+        data 33:64-33:70
+      strongSequence 33:70-33:72
+    data 33:72-33:80
+lineEnding 33:80-34:1
+lineEndingBlank 34:1-35:1
+content 35:1-38:6
+  paragraph 35:1-38:6
+    data 35:1-35:13
+    lineEnding 35:13-36:1
+    data 36:1-36:10
+    emphasis 36:10-37:10
+      emphasisSequence 36:10-36:11
+      emphasisText 36:11-37:9
+        data 36:11-36:23
+        lineEnding 36:23-37:1
+        data 37:1-37:9
+      emphasisSequence 37:9-37:10
+    data 37:10-37:23
+    lineEnding 37:23-38:1
+    data 38:1-38:6
+lineEnding 38:6-39:1
+lineEndingBlank 39:1-40:1
+content 40:1-43:6
+  paragraph 40:1-43:6
+    data 40:1-40:13
+    lineEnding 40:13-41:1
+    data 41:1-41:8
+    strong 41:8-42:11
+      strongSequence 41:8-41:10
+      strongText 41:10-42:9
+        data 41:10-41:26
+        lineEnding 41:26-42:1
+        data 42:1-42:9
+      strongSequence 42:9-42:11
+    data 42:11-42:24
+    lineEnding 42:24-43:1
+    data 43:1-43:6
+lineEnding 43:6-44:1
+lineEndingBlank 44:1-45:1
+content 45:1-45:87
+  paragraph 45:1-45:87
+    data 45:1-45:14
+    emphasis 45:14-45:22
+      emphasisSequence 45:14-45:15
+      emphasisText 45:15-45:21
+        data 45:15-45:21
+      emphasisSequence 45:21-45:22
+    data 45:22-45:28
+    emphasis 45:28-45:41
+      emphasisSequence 45:28-45:29
+      emphasisText 45:29-45:40
+        data 45:29-45:40
+      emphasisSequence 45:40-45:41
+    data 45:41-45:47
+    emphasis 45:47-45:55
+      emphasisSequence 45:47-45:48
+      emphasisText 45:48-45:54
+        data 45:48-45:54
+      emphasisSequence 45:54-45:55
+    data 45:55-45:56
+    emphasis 45:56-45:69
+      emphasisSequence 45:56-45:57
+      emphasisText 45:57-45:68
+        data 45:57-45:68
+      emphasisSequence 45:68-45:69
+    data 45:69-45:87
+lineEnding 45:87-46:1
+lineEndingBlank 46:1-47:1
+content 47:1-47:102
+  paragraph 47:1-47:102
+    data 47:1-47:14
+    strong 47:14-47:24
+      strongSequence 47:14-47:16
+      strongText 47:16-47:22
+        data 47:16-47:22
+      strongSequence 47:22-47:24
+    data 47:24-47:30
+    strong 47:30-47:45
+      strongSequence 47:30-47:32
+      strongText 47:32-47:43
+        data 47:32-47:43
+      strongSequence 47:43-47:45
+    data 47:45-47:51
+    strong 47:51-47:61
+      strongSequence 47:51-47:53
+      strongText 47:53-47:59
+        data 47:53-47:59
+      strongSequence 47:59-47:61
+    data 47:61-47:62
+    strong 47:62-47:77
+      strongSequence 47:62-47:64
+      strongText 47:64-47:75
+        data 47:64-47:75
+      strongSequence 47:75-47:77
+    data 47:77-47:102
+lineEnding 47:102-48:1
+lineEndingBlank 48:1-49:1
+htmlFlow 49:1-62:6
+  htmlFlowData 49:1-49:35
+  lineEnding 49:35-50:1
+  htmlFlowData 50:1-50:24
+  lineEnding 50:24-51:1
+  htmlFlowData 51:1-51:25
+  lineEnding 51:25-52:1
+  htmlFlowData 52:1-52:18
+  lineEnding 52:18-53:1
+  htmlFlowData 53:1-53:18
+  lineEnding 53:18-54:1
+  htmlFlowData 54:1-54:6
+  lineEnding 54:6-55:1
+  htmlFlowData 55:1-55:5
+  lineEnding 55:5-56:1
+  htmlFlowData 56:1-56:20
+  lineEnding 56:20-57:1
+  htmlFlowData 57:1-57:15
+  lineEnding 57:15-58:1
+  htmlFlowData 58:1-58:21
+  lineEnding 58:21-59:1
+  htmlFlowData 59:1-59:6
+  lineEnding 59:6-60:1
+  htmlFlowData 60:1-60:5
+  lineEnding 60:5-61:1
+  htmlFlowData 61:1-61:26
+  lineEnding 61:26-62:1
+  htmlFlowData 62:1-62:6
+lineEnding 62:6-63:1
+lineEndingBlank 63:1-64:1
+content 64:1-64:42
+  paragraph 64:1-64:42
+    data 64:1-64:42

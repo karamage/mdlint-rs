@@ -1,0 +1,43 @@
+{
+ "errors": [
+  {
+   "lineNumber": 51,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "} *",
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 16,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 53,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "} *",
+   "errorRange": [
+    17,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# HTML Comments\n\n## Block Comments\n\n<https://spec.commonmark.org/0.29/#html-blocks>\n\n<!-- *comment * -->\n\n<!-- *comment * -->text\n\n   <!-- *comment * -->\n\n    <!-- *code * -->\n\n<!-- *comment *\n*comment * -->\n\n<!-- *comment *\n*comment *\n*comment * -->\n\n<!--> *text * -->\n\n<!---> *text * -->\n\n<!-- *comment * --->\n\n<!-- -- *comment * -->\n\n<!-- *comment * -- -->\n\n## Inline Comments\n\n<https://spec.commonmark.org/0.29/#html-comment>\n\nt<!-- *comment * -->\n\nt<!-- *comment * -->text\n\n   t<!-- *comment * -->\n\n    t<!-- *code * -->\n\nt<!-- *comment *\n*comment * -->\n\nt<!-- *comment *\n*comment *\n*comment * -->\n\nt<!--> *{MD037}* -->\n\nt<!---> *{MD037}* -->\n\nt<!-- *comment * --->\n\nt<!-- -- *comment * -->\n\nt<!-- *comment * -- -->\n"
+}

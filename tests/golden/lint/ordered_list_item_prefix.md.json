@@ -1,0 +1,65 @@
+{
+ "errors": [
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 1; Actual: 2; Style: 1/1/1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "1"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 1; Actual: 3; Style: 1/1/1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "1"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 1; Actual: 4; Style: 1/1/1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "1"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# ordered_list_item_prefix\n\nGood list:\n\n1. Do this.\n1. Do that.\n1. ???\n1. Profit!\n\nBad list:\n\n1. Do this.\n1. Do nothing. {MD029}\n1. ??? {MD029}\n1. Failed! {MD029}\n\n<!-- markdownlint-configure-file {\n  \"ol-prefix\": {\n    \"style\": \"one\"\n  }\n} -->\n"
+}

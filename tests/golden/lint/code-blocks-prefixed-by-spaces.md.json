@@ -1,0 +1,66 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 98",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    18
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 98",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    18
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 98",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    18
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: fenced; Actual: indented",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# md013-code-blocks-spaces\n\nText text text text text text text text text text text text text text text text text text. {MD013}\n\n```text\nText text text text text text text text text text text text text text text text text text.\n```\n\n ```text\n Text text text text text text text text text text text text text text text text text text.\n ```\n\n  ```text\n  Text text text text text text text text text text text text text text text text text text.\n  ```\n\n   ```text\n   Text text text text text text text text text text text text text text text text text text.\n   ```\n\n    ```text\n    Text text text text text text text text text text text text text text text text text text. {MD046:21}\n    ```\n\nText text text text text text text text text text text text text text text text text text. {MD013}\n\n ```text\n Text text text text text text text text text text text text text text text text text text.\n```\n\n   ```text\n Text text text text text text text text text text text text text text text text text text.\n```\n\n  ```text\n Text text text text text text text text text text text text text text text text text text.\n ```\n\nText text text text text text text text text text text text text text text text text text. {MD013}\n\n<!-- markdownlint-configure-file {\n  \"line-length\": {\n    \"code_blocks\": false\n  }\n} -->\n"
+}

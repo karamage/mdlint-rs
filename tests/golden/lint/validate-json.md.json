@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Validate JSON\n\nText\n\n```json\n{\n    \"property\": \"value\"\n}\n```\n\nText\n\n```jsonc\n{\n    // Comment\n    \"property\": \"value\"\n}\n```\n\nText\n\n```json\n{\n    \"property\": \"value\"\n```\n\nText\n"
+}

@@ -1,0 +1,23 @@
+setextHeading 1:1-2:9
+  setextHeadingText 1:1-1:10
+    data 1:1-1:10
+  lineEnding 1:10-2:1
+  setextHeadingLine 2:1-2:9
+    setextHeadingLineSequence 2:1-2:9
+lineEnding 2:9-3:1
+lineEndingBlank 3:1-4:1
+atxHeading 4:1-4:21
+  atxHeadingSequence 4:1-4:3
+  whitespace 4:3-4:4
+  atxHeadingText 4:4-4:21
+    data 4:4-4:21
+lineEnding 4:21-5:1
+lineEndingBlank 5:1-6:1
+atxHeading 6:1-6:24
+  atxHeadingSequence 6:1-6:3
+  whitespace 6:3-6:4
+  atxHeadingText 6:4-6:21
+    data 6:4-6:21
+  whitespace 6:21-6:22
+  atxHeadingSequence 6:22-6:24
+lineEnding 6:24-7:1

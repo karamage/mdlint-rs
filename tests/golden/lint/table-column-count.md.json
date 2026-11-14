@@ -1,0 +1,768 @@
+{
+ "errors": [
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 73,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 74,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 75,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 111,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 112,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 20,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 113,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    29,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 29,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 67,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 67,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 68,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 68,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 69,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 69,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 105,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 105,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 106,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 106,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    16,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 107,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 107,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 53,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 2; Actual: 1; Too few cells, row will be missing data",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 55,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 2; Actual: 1; Too few cells, row will be missing data",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 61,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 3; Actual: 1; Too few cells, row will be missing data",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 62,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 3; Actual: 2; Too few cells, row will be missing data",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 69,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 2; Actual: 1; Too few cells, row will be missing data",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 75,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 2; Actual: 1; Too few cells, row will be missing data",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 84,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 1; Actual: 2; Too many cells, extra data will be missing",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    9
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 91,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 2; Actual: 4; Too many cells, extra data will be missing",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    15
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 92,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 2; Actual: 3; Too many cells, extra data will be missing",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 99,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 3; Actual: 4; Too many cells, extra data will be missing",
+   "errorContext": null,
+   "errorRange": [
+    27,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 101,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 3; Actual: 5; Too many cells, extra data will be missing",
+   "errorContext": null,
+   "errorRange": [
+    27,
+    15
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 107,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 2; Actual: 3; Too many cells, extra data will be missing",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    6
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 113,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 2; Actual: 3; Too many cells, extra data will be missing",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    11
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 121,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 1; Actual: 2; Too many cells, extra data will be missing",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 123,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 1; Actual: 2; Too many cells, extra data will be missing",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 129,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 2; Actual: 3; Too many cells, extra data will be missing",
+   "errorContext": null,
+   "errorRange": [
+    18,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 130,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 2; Actual: 1; Too few cells, row will be missing data",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 138,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 3; Actual: 4; Too many cells, extra data will be missing",
+   "errorContext": null,
+   "errorRange": [
+    27,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 139,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 3; Actual: 1; Too few cells, row will be missing data",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Table Column Count\n\n## Expected\n\n| Table |\n|-------|\n| Cell  |\n| Cell  |\n| Cell  |\n\n| Table | Header |\n|-------|--------|\n| Cell  | Cell   |\n| Cell  | Cell   |\n| Cell  | Cell   |\n\n| Table | Header | Header |\n|-------|--------|--------|\n| Cell  | Cell   | Cell   |\n| Cell  | Cell   | Cell   |\n| Cell  | Cell   | Cell   |\n\n Table | Header\n-------|--------\n Cell  | Cell\n\n{MD055:-4} {MD055:-3} {MD055:-2}\n\n | Table | Header |\n |-------|--------|\n | Cell  | Cell   |\n\n{MD009:-4} {MD009:-3} {MD009:-2}\n\n## Blank\n\n| Table |\n|-------|\n|       |\n| Cell  |\n\n| Table | Header | Header |\n|-------|--------|--------|\n|       | Cell   | Cell   |\n| Cell  |        | Cell   |\n| Cell  | Cell   |        |\n|       |        |        |\n\n## Too Few\n\n| Table | Header |\n|-------|--------|\n| Cell  |\n| Cell  | Cell   |\n| Cell  |\n\n{MD056:-4} {MD056:-2}\n\n| Table | Header | Header |\n|-------|--------|--------|\n| Cell  |\n| Cell  | Cell   |\n| Cell  | Cell   | Cell   |\n\n{MD056:-4} {MD056:-3}\n\n Table | Header\n-------|--------\n Cell\n\n{MD055:-4} {MD055:-3} {MD055:-2} {MD056:-2}\n\n | Table | Header |\n |-------|--------|\n | Cell  |\n\n{MD009:-4} {MD009:-3} {MD009:-2} {MD056:-2}\n\n## Too Many\n\n| Table |\n|-------|\n| Cell  |\n| Cell  | Cell  |\n| Cell  |\n\n{MD056:-3}\n\n| Table | Header |\n|-------|--------|\n| Cell  | Cell   | Cell | Cell |\n| Cell  | Cell   | Cell |\n| Cell  | Cell   |\n\n{MD056:-4} {MD056:-3}\n\n| Table | Header | Header |\n|-------|--------|--------|\n| Cell  | Cell   | Cell   | Cell |\n| Cell  | Cell   | Cell   |\n| Cell  | Cell   | Cell   | Cell | Cell |\n\n{MD056:-4} {MD056:-2}\n\n Table | Header\n-------|--------\n Cell  | Cell   | Cell\n\n{MD055:-4} {MD055:-3} {MD055:-2} {MD056:-2}\n\n | Table | Header |\n |-------|--------|\n | Cell  | Cell   | Cell   |\n\n{MD009:-4} {MD009:-3} {MD009:-2} {MD056:-2}\n\n## Mixed\n\n| Table |\n|-------|\n| Cell  | Cell |\n| Cell  |\n| Cell  | Cell |\n\n{MD056:-4} {MD056:-2}\n\n| Table | Header |\n|-------|--------|\n| Cell  | Cell   | Cell |\n| Cell  |\n| Cell  | Cell   |\n\n{MD056:-4} {MD056:-3}\n\n| Table | Header | Header |\n|-------|--------|--------|\n| Cell  | Cell   | Cell   |\n| Cell  | Cell   | Cell   | Cell |\n| Cell  |\n\n{MD056:-3} {MD056:-2}\n"
+}

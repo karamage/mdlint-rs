@@ -1,0 +1,309 @@
+atxHeading 1:1-1:20
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:20
+    data 1:3-1:13
+    data 1:13-1:14
+    data 1:14-1:20
+lineEnding 1:20-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-3:10
+  paragraph 3:1-3:10
+    data 3:1-3:10
+lineEnding 3:10-4:1
+lineEndingBlank 4:1-5:1
+blockQuote 5:1-7:15
+  blockQuotePrefix 5:1-5:3
+    blockQuoteMarker 5:1-5:2
+    blockQuotePrefixWhitespace 5:2-5:3
+  content 5:3-7:15
+    paragraph 5:3-7:15
+      data 5:3-5:14
+      lineEnding 5:14-6:1
+      blockQuotePrefix 6:1-6:3
+        blockQuoteMarker 6:1-6:2
+        blockQuotePrefixWhitespace 6:2-6:3
+      linePrefix 6:3-6:4
+      data 6:4-6:15
+      lineEnding 6:15-7:1
+      blockQuotePrefix 7:1-7:3
+        blockQuoteMarker 7:1-7:2
+        blockQuotePrefixWhitespace 7:2-7:3
+      linePrefix 7:3-7:4
+      data 7:4-7:15
+lineEnding 7:15-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-9:52
+  paragraph 9:1-9:52
+    data 9:1-9:52
+lineEnding 9:52-10:1
+lineEndingBlank 10:1-11:1
+listUnordered 11:1-11:6
+  listItemPrefix 11:1-11:3
+    listItemMarker 11:1-11:2
+    listItemPrefixWhitespace 11:2-11:3
+  content 11:3-11:6
+    paragraph 11:3-11:6
+      data 11:3-11:6
+lineEnding 11:6-12:1
+lineEndingBlank 12:1-13:1
+blockQuote 13:1-23:8
+  blockQuotePrefix 13:1-13:3
+    blockQuoteMarker 13:1-13:2
+    blockQuotePrefixWhitespace 13:2-13:3
+  content 13:3-21:18
+    paragraph 13:3-21:18
+      emphasis 13:3-13:16
+        emphasisSequence 13:3-13:4
+        emphasisText 13:4-13:15
+          data 13:4-13:15
+        emphasisSequence 13:15-13:16
+      lineEnding 13:16-14:1
+      blockQuotePrefix 14:1-14:3
+        blockQuoteMarker 14:1-14:2
+        blockQuotePrefixWhitespace 14:2-14:3
+      linePrefix 14:3-14:4
+      emphasis 14:4-14:9
+        emphasisSequence 14:4-14:5
+        emphasisText 14:5-14:8
+          data 14:5-14:8
+        emphasisSequence 14:8-14:9
+      data 14:9-14:17
+      lineEnding 14:17-15:1
+      blockQuotePrefix 15:1-15:3
+        blockQuoteMarker 15:1-15:2
+        blockQuotePrefixWhitespace 15:2-15:3
+      linePrefix 15:3-15:4
+      strong 15:4-15:11
+        strongSequence 15:4-15:6
+        strongText 15:6-15:9
+          data 15:6-15:9
+        strongSequence 15:9-15:11
+      data 15:11-15:19
+      lineEnding 15:19-16:1
+      blockQuotePrefix 16:1-16:3
+        blockQuoteMarker 16:1-16:2
+        blockQuotePrefixWhitespace 16:2-16:3
+      linePrefix 16:3-16:5
+      data 16:5-16:18
+      lineEnding 16:18-17:1
+      blockQuotePrefix 17:1-17:3
+        blockQuoteMarker 17:1-17:2
+        blockQuotePrefixWhitespace 17:2-17:3
+      linePrefix 17:3-17:5
+      codeText 17:5-17:10
+        codeTextSequence 17:5-17:6
+        codeTextData 17:6-17:9
+        codeTextSequence 17:9-17:10
+      data 17:10-17:18
+      lineEnding 17:18-18:1
+      blockQuotePrefix 18:1-18:3
+        blockQuoteMarker 18:1-18:2
+        blockQuotePrefixWhitespace 18:2-18:3
+      emphasis 18:3-18:8
+        emphasisSequence 18:3-18:4
+        emphasisText 18:4-18:7
+          data 18:4-18:7
+        emphasisSequence 18:7-18:8
+      data 18:8-18:18
+      lineEnding 18:18-19:1
+      blockQuotePrefix 19:1-19:3
+        blockQuoteMarker 19:1-19:2
+        blockQuotePrefixWhitespace 19:2-19:3
+      strong 19:3-19:10
+        strongSequence 19:3-19:5
+        strongText 19:5-19:8
+          data 19:5-19:8
+        strongSequence 19:8-19:10
+      data 19:10-19:20
+      lineEnding 19:20-20:1
+      blockQuotePrefix 20:1-20:3
+        blockQuoteMarker 20:1-20:2
+        blockQuotePrefixWhitespace 20:2-20:3
+      data 20:3-20:18
+      lineEnding 20:18-21:1
+      blockQuotePrefix 21:1-21:3
+        blockQuoteMarker 21:1-21:2
+        blockQuotePrefixWhitespace 21:2-21:3
+      codeText 21:3-21:8
+        codeTextSequence 21:3-21:4
+        codeTextData 21:4-21:7
+        codeTextSequence 21:7-21:8
+      data 21:8-21:18
+  lineEnding 21:18-22:2
+  blockQuotePrefix 22:1-22:2
+    blockQuoteMarker 22:1-22:2
+  lineEndingBlank 22:2-23:1
+  blockQuotePrefix 23:1-23:3
+    blockQuoteMarker 23:1-23:2
+    blockQuotePrefixWhitespace 23:2-23:3
+  listUnordered 23:3-23:8
+    listItemPrefix 23:3-23:5
+      listItemMarker 23:3-23:4
+      listItemPrefixWhitespace 23:4-23:5
+    content 23:5-23:8
+      paragraph 23:5-23:8
+        data 23:5-23:8
+lineEnding 23:8-24:1
+lineEndingBlank 24:1-25:1
+content 25:1-25:45
+  paragraph 25:1-25:45
+    data 25:1-25:45
+lineEnding 25:45-26:1
+lineEndingBlank 26:1-27:1
+blockQuote 27:1-29:6
+  blockQuotePrefix 27:1-27:3
+    blockQuoteMarker 27:1-27:2
+    blockQuotePrefixWhitespace 27:2-27:3
+  linePrefix 27:3-27:4
+  content 27:4-29:6
+    paragraph 27:4-29:6
+      data 27:4-27:15
+      lineEnding 27:15-28:1
+      blockQuotePrefix 28:1-28:3
+        blockQuoteMarker 28:1-28:2
+        blockQuotePrefixWhitespace 28:2-28:3
+      linePrefix 28:3-28:4
+      data 28:4-28:15
+      lineEnding 28:15-29:1
+      blockQuotePrefix 29:1-29:3
+        blockQuoteMarker 29:1-29:2
+        blockQuotePrefixWhitespace 29:2-29:3
+      data 29:3-29:6
+lineEnding 29:6-30:1
+lineEndingBlank 30:1-31:1
+content 31:1-31:35
+  paragraph 31:1-31:35
+    data 31:1-31:35
+lineEnding 31:35-32:1
+lineEndingBlank 32:1-33:1
+linePrefix 33:1-33:2
+blockQuote 33:2-33:17
+  blockQuotePrefix 33:2-33:4
+    blockQuoteMarker 33:2-33:3
+    blockQuotePrefixWhitespace 33:3-33:4
+  linePrefix 33:4-33:5
+  content 33:5-33:17
+    paragraph 33:5-33:17
+      data 33:5-33:17
+lineEnding 33:17-34:1
+lineEndingBlank 34:1-35:1
+content 35:1-35:5
+  paragraph 35:1-35:5
+    data 35:1-35:5
+lineEnding 35:5-36:1
+lineEndingBlank 36:1-37:1
+linePrefix 37:1-37:3
+blockQuote 37:3-37:18
+  blockQuotePrefix 37:3-37:5
+    blockQuoteMarker 37:3-37:4
+    blockQuotePrefixWhitespace 37:4-37:5
+  linePrefix 37:5-37:6
+  content 37:6-37:18
+    paragraph 37:6-37:18
+      data 37:6-37:18
+lineEnding 37:18-38:1
+lineEndingBlank 38:1-39:1
+content 39:1-39:5
+  paragraph 39:1-39:5
+    data 39:1-39:5
+lineEnding 39:5-40:1
+lineEndingBlank 40:1-41:1
+linePrefix 41:1-41:4
+blockQuote 41:4-41:19
+  blockQuotePrefix 41:4-41:6
+    blockQuoteMarker 41:4-41:5
+    blockQuotePrefixWhitespace 41:5-41:6
+  linePrefix 41:6-41:7
+  content 41:7-41:19
+    paragraph 41:7-41:19
+      data 41:7-41:19
+lineEnding 41:19-42:1
+lineEndingBlank 42:1-43:1
+content 43:1-43:32
+  paragraph 43:1-43:32
+    data 43:1-43:32
+lineEnding 43:32-44:1
+lineEndingBlank 44:1-45:1
+htmlFlow 45:1-45:49
+  htmlFlowData 45:1-45:49
+lineEnding 45:49-46:1
+lineEndingBlank 46:1-47:1
+blockQuote 47:1-47:4
+  blockQuotePrefix 47:1-47:3
+    blockQuoteMarker 47:1-47:2
+    blockQuotePrefixWhitespace 47:2-47:3
+  linePrefix 47:3-47:4
+lineEnding 47:4-48:1
+content 48:1-48:11
+  paragraph 48:1-48:11
+    data 48:1-48:11
+lineEnding 48:11-49:1
+lineEndingBlank 49:1-50:1
+htmlFlow 50:1-50:47
+  htmlFlowData 50:1-50:47
+lineEnding 50:47-51:1
+lineEndingBlank 51:1-52:1
+blockQuote 52:1-62:6
+  blockQuotePrefix 52:1-52:3
+    blockQuoteMarker 52:1-52:2
+    blockQuotePrefixWhitespace 52:2-52:3
+  content 52:3-52:27
+    paragraph 52:3-52:27
+      data 52:3-52:27
+  lineEnding 52:27-53:2
+  blockQuotePrefix 53:1-53:2
+    blockQuoteMarker 53:1-53:2
+  lineEndingBlank 53:2-54:1
+  blockQuotePrefix 54:1-54:3
+    blockQuoteMarker 54:1-54:2
+    blockQuotePrefixWhitespace 54:2-54:3
+  codeIndented 54:3-56:12
+    linePrefix 54:3-54:7
+    codeFlowValue 54:7-54:11
+    lineEnding 54:11-55:1
+    blockQuotePrefix 55:1-55:3
+      blockQuoteMarker 55:1-55:2
+      blockQuotePrefixWhitespace 55:2-55:3
+    linePrefix 55:3-55:7
+    codeFlowValue 55:7-55:11
+    lineEnding 55:11-56:1
+    blockQuotePrefix 56:1-56:3
+      blockQuoteMarker 56:1-56:2
+      blockQuotePrefixWhitespace 56:2-56:3
+    linePrefix 56:3-56:7
+    codeFlowValue 56:7-56:12
+  lineEnding 56:12-57:2
+  blockQuotePrefix 57:1-57:2
+    blockQuoteMarker 57:1-57:2
+  lineEndingBlank 57:2-58:3
+  blockQuotePrefix 58:1-58:3
+    blockQuoteMarker 58:1-58:2
+    blockQuotePrefixWhitespace 58:2-58:3
+  codeFenced 58:3-62:6
+    codeFencedFence 58:3-58:10
+      codeFencedFenceSequence 58:3-58:6
+      codeFencedFenceInfo 58:6-58:10
+        data 58:6-58:10
+    lineEnding 58:10-59:3
+    blockQuotePrefix 59:1-59:3
+      blockQuoteMarker 59:1-59:2
+      blockQuotePrefixWhitespace 59:2-59:3
+    codeFlowValue 59:3-59:7
+    lineEnding 59:7-60:3
+    blockQuotePrefix 60:1-60:3
+      blockQuoteMarker 60:1-60:2
+      blockQuotePrefixWhitespace 60:2-60:3
+    codeFlowValue 60:3-60:7
+    lineEnding 60:7-61:3
+    blockQuotePrefix 61:1-61:3
+      blockQuoteMarker 61:1-61:2
+      blockQuotePrefixWhitespace 61:2-61:3
+    codeFlowValue 61:3-61:8
+    lineEnding 61:8-62:3
+    blockQuotePrefix 62:1-62:3
+      blockQuoteMarker 62:1-62:2
+      blockQuotePrefixWhitespace 62:2-62:3
+    codeFencedFence 62:3-62:6
+      codeFencedFenceSequence 62:3-62:6
+lineEnding 62:6-63:1

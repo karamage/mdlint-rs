@@ -1,0 +1,45 @@
+{
+ "errors": [
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 4; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 0,
+    "insertText": "  "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD007",
+    "ul-indent"
+   ],
+   "ruleDescription": "Unordered list indentation",
+   "errorDetail": "Expected: 8; Actual: 4",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    6
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 0,
+    "insertText": "    "
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# bulleted_list_2_space_indent\n\nThis is a document where the lists are indented by 2 spaces, but the style is\nset to 4 space indents for lists:\n\n* Test X\n    * Test Y {MD007}\n        * Test Z {MD007}\n\n<!-- markdownlint-configure-file {\n  \"ul-indent\": {\n    \"indent\": 4\n  }\n} -->\n"
+}

@@ -1,0 +1,76 @@
+atxHeading 1:1-1:42
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:42
+    data 1:3-1:42
+lineEnding 1:42-2:1
+lineEndingBlank 2:1-3:1
+atxHeading 3:1-3:11
+  atxHeadingSequence 3:1-3:3
+  whitespace 3:3-3:4
+  atxHeadingText 3:4-3:11
+    data 3:4-3:11
+lineEnding 3:11-4:1
+lineEndingBlank 4:1-5:1
+content 5:1-5:20
+  paragraph 5:1-5:20
+    link 5:1-5:20
+      label 5:1-5:10
+        labelMarker 5:1-5:2
+        labelText 5:2-5:9
+          data 5:2-5:9
+        labelMarker 5:9-5:10
+      resource 5:10-5:20
+        resourceMarker 5:10-5:11
+        resourceDestination 5:11-5:19
+          resourceDestinationRaw 5:11-5:19
+            resourceDestinationString 5:11-5:19
+              data 5:11-5:19
+        resourceMarker 5:19-5:20
+lineEnding 5:20-6:1
+lineEndingBlank 6:1-7:1
+content 7:1-7:20
+  paragraph 7:1-7:20
+    link 7:1-7:20
+      label 7:1-7:10
+        labelMarker 7:1-7:2
+        labelText 7:2-7:9
+          data 7:2-7:9
+        labelMarker 7:9-7:10
+      resource 7:10-7:20
+        resourceMarker 7:10-7:11
+        resourceDestination 7:11-7:19
+          resourceDestinationRaw 7:11-7:19
+            resourceDestinationString 7:11-7:19
+              data 7:11-7:19
+        resourceMarker 7:19-7:20
+lineEnding 7:20-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-9:20
+  paragraph 9:1-9:20
+    link 9:1-9:20
+      label 9:1-9:10
+        labelMarker 9:1-9:2
+        labelText 9:2-9:9
+          data 9:2-9:9
+        labelMarker 9:9-9:10
+      resource 9:10-9:20
+        resourceMarker 9:10-9:11
+        resourceDestination 9:11-9:19
+          resourceDestinationRaw 9:11-9:19
+            resourceDestinationString 9:11-9:19
+              data 9:11-9:19
+        resourceMarker 9:19-9:20
+lineEnding 9:20-10:1
+lineEndingBlank 10:1-11:1
+htmlFlow 11:1-15:6
+  htmlFlowData 11:1-11:35
+  lineEnding 11:35-12:1
+  htmlFlowData 12:1-12:22
+  lineEnding 12:22-13:1
+  htmlFlowData 13:1-13:41
+  lineEnding 13:41-14:1
+  htmlFlowData 14:1-14:4
+  lineEnding 14:4-15:1
+  htmlFlowData 15:1-15:6
+lineEnding 15:6-16:1

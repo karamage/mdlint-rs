@@ -1,0 +1,85 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: h2",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: br",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: br",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: h1",
+   "errorContext": null,
+   "errorRange": [
+    25,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: br",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# inline_html-table_allowed_elements.md\n\n<h1>This is allowed</h1>\n\n<h2>This is not allowed {MD033}</h2>\n\n<br> This is not allowed {MD033}\n\n<br/> This is not allowed {MD033}\n\n| Allowed             | Not Allowed        |\n| ------------------- | ------------------ |\n| <br>                |                    |\n| <br/>               |                    |\n| <table><br></table> |                    |\n|                     | <h1> {MD033} </h1> |\n\n<table>\n  <br/> {MD033}\n</table>\n\n<!-- markdownlint-configure-file {\n  \"no-inline-html\": {\n    \"allowed_elements\": [\n      \"h1\",\n      \"tAbLE\"\n    ],\n    \"table_allowed_elements\": [\n      \"br\",\n      \"tAbLE\"\n    ]\n  }\n} -->\n"
+}

@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Inline Configure File Invalid\n\nNot normally too long of a line, but it would have been from an inline config.\n\n<!-- markdownlint-configure-file { \"line-length\": { line_length: 70 } } -->\n"
+}

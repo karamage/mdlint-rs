@@ -1,0 +1,18 @@
+{
+ "errors": [
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: indented; Actual: fenced",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# code_block_indented\n\nThis is text.\n\n    This is a\n    code block.\n\nAnd here is more text\n\n```text\nThis is {MD046:10} also a code block.\n```\n\nBut we'll do another:\n\n    And this\n    will.\n\nOne last one:\n\n    This is code\n    \n    with an empty indented line.\n\n<!-- markdownlint-configure-file {\n  \"code-block-style\": {\n    \"style\": \"indented\"\n  }\n} -->\n"
+}

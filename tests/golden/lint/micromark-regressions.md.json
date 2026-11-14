@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Micromark Regressions\n\n## <https://github.com/micromark/micromark/issues/173>\n\n* List item\n  :::Directive\n\nText\n"
+}

@@ -1,0 +1,19 @@
+{
+ "errors": [
+  {
+   "lineNumber": 1,
+   "ruleNames": [
+    "MD041",
+    "first-line-heading",
+    "first-line-h1"
+   ],
+   "ruleDescription": "First line in a file should be a top-level heading",
+   "errorDetail": null,
+   "errorContext": "<h3>H3 as Top-Level Heading {M...",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "<h3>H3 as Top-Level Heading {MD041}</h3>\n\nText\n\n<!-- markdownlint-configure-file {\n    \"no-inline-html\": false\n} -->\n"
+}

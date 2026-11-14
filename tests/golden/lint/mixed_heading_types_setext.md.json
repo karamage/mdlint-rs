@@ -1,0 +1,31 @@
+{
+ "errors": [
+  {
+   "lineNumber": 4,
+   "ruleNames": [
+    "MD003",
+    "heading-style"
+   ],
+   "ruleDescription": "Heading style",
+   "errorDetail": "Expected: setext; Actual: atx",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD003",
+    "heading-style"
+   ],
+   "ruleDescription": "Heading style",
+   "errorDetail": "Expected: setext; Actual: atx_closed",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "Heading 1\n========\n\n## Heading 2 {MD003}\n\n## Heading 3 {MD003} ##\n"
+}

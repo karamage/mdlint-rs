@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "---\ntitle: heading_increment-title_level2_good\n---\n\n## level 2\n\n### level 3\n"
+}

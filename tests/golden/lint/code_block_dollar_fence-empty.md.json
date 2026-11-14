@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Heading\n\n```js\n\n```\n\n```css\n\n\n```\n\n```spaces\n  \n```\n\n<!-- markdownlint-configure-file {\n  \"no-trailing-spaces\": {\n    \"br_spaces\": 2\n  }\n} -->\n"
+}

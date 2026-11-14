@@ -1,0 +1,265 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com",
+   "errorRange": [
+    15,
+    19
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 19,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/",
+   "errorRange": [
+    15,
+    20
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 20,
+    "insertText": "<https://example.com/>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/?query=str...",
+   "errorRange": [
+    15,
+    38
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 38,
+    "insertText": "<https://example.com/?query=string#hash>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/info.htm",
+   "errorRange": [
+    15,
+    28
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 28,
+    "insertText": "<https://example.com/info.htm>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com",
+   "errorRange": [
+    7,
+    19
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 19,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com",
+   "errorRange": [
+    11,
+    19
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 19,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com",
+   "errorRange": [
+    25,
+    19
+   ],
+   "fixInfo": {
+    "editColumn": 25,
+    "deleteCount": 19,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com",
+   "errorRange": [
+    26,
+    19
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "deleteCount": 19,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 73,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com",
+   "errorRange": [
+    1,
+    19
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 19,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 78,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com",
+   "errorRange": [
+    1,
+    19
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 19,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 88,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com#heading-",
+   "errorRange": [
+    27,
+    28
+   ],
+   "fixInfo": {
+    "editColumn": 27,
+    "deleteCount": 28,
+    "insertText": "<https://example.com#heading->"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 96,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "user@example.com",
+   "errorRange": [
+    40,
+    16
+   ],
+   "fixInfo": {
+    "editColumn": 40,
+    "deleteCount": 16,
+    "insertText": "<user@example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 106,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com",
+   "errorRange": [
+    59,
+    19
+   ],
+   "fixInfo": {
+    "editColumn": 59,
+    "deleteCount": 19,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Detailed Results Bare URLs\n\nFor more, see <https://example.com>. {MD034}\n\nFor more, see <https://example.com/>. {MD034}\n\nFor more, see <https://example.com/?query=string#hash>. {MD034}\n\nFor more, see <https://example.com/info.htm>. {MD034}\n\nVisit <https://example.com>, then refresh. {MD034}\n\nThe site (<https://example.com>) is down. {MD034}\n\n<!-- markdownlint-disable descriptive-link-text line-length no-inline-html -->\n\nSome documents use <a href=\"https://example.com\">to link</a>.\n\nOr <a href=\"https://example.com/info.htm\">to link</a>.\n\nOr repeat the URL <a href=\"https://example.com\">https://example.com</a>.\n\nOr <a href=\"https://example.com/info.htm\">https://example.com/info.htm</a>.\n\nThis is allowed to avoid embedding angle brackets in HTML <a href=\"https://example.com\">Text https://example.com</a>.\n\nAs is <a href=\"https://example.com/info.htm\">https://example.com/info.htm text</a>.\n\n<br> Another violation: <https://example.com>. {MD034} <br>\n\n<br/> Another violation: <https://example.com>. {MD034} <br/>\n\nThis is not a bare [link]( https://example.com ).\n\nNor is [link](https://example.com/path-with(parens)).\n\nOr <https://example.com/path-with(parens)>.\n\nURLs in HTML attributes are not bare:\n\n<element-name first-attribute=\" https://example.com/first \" second-attribute=\" https://example.com/second \">\n  Text\n</element-name>\n\n<element-name\n  first-attribute=\" https://example.com/first \"\n  second-attribute=\" https://example.com/second \"></element-name>\n\nURLs surrounded by HTML tags are not bare:\n\nNot <code>https://example.com</code> bare.\n\nNot <pre>https://example.com</pre> bare.\n\n<p>\nNot bare due to being in an HTML block:\nhttps://example.com\n<code>https://example.com</code>\n<pre>https://example.com</pre>\n</p>\n\n<div>\nhttps://example.com\n</div>\n\n<div>\nhttps://example.com\n\n</div>\n\n<div>\n\n<https://example.com> {MD034}\n</div>\n\n<div>\n\n<https://example.com> {MD034}\n\n</div>\n\nURLs in link and image text are not bare:\n\nText [link to https://example.com site](https://example.com) text.\n\nImage ![for https://example.com site](https://example.com) text.\n\nURLs may end with a dash: <https://example.com#heading-> {MD034}\n\n... when explicit: <https://example.com#heading->\n\n... when embedded: <code>https://example.com#heading-</code>\n\nLinks with spaces inside angle brackets are okay: [blue jay](<https://wikipedia.org/wiki/Blue jay>)\n\nEmail addresses are treated similarly: <user@example.com> {MD034}\n\nAngle brackets work the same for email: <user@example.com>\n\nUnusual email addresses are handled: <user@.com>\n\n---\n\n[is-a-valid]: https://example.com\n\nLinks bind to the innermost [link that [is-a-valid] link](<https://example.com>) {MD034}\n\nBut not if the [link [is-not-a-valid] link](https://example.com)\n\nEscaping both inner square brackets avoids confusion:\n[link \\[is-not-a-valid\\] link](https://example.com)\n"
+}

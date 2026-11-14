@@ -1,0 +1,325 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(this website)[https://www.example.com]",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    39
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 39,
+    "insertText": "[this website](https://www.example.com)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(issues)[https://www.example.com/one]",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    37
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 37,
+    "insertText": "[issues](https://www.example.com/one)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 22,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(same text)[https://www.example.com/two]",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    40
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 40,
+    "insertText": "[same text](https://www.example.com/two)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(issues)[https://www.example.com/three]",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    39
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 39,
+    "insertText": "[issues](https://www.example.com/three)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(same line)[https://www.example.com/four]",
+   "errorContext": null,
+   "errorRange": [
+    52,
+    41
+   ],
+   "fixInfo": {
+    "editColumn": 52,
+    "deleteCount": 41,
+    "insertText": "[same line](https://www.example.com/four)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(reversed)[link]",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    16
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 16,
+    "insertText": "[reversed](link)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(reversed)[link]",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    16
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 16,
+    "insertText": "[reversed](link)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "([a-zA-Z]|\\\\.[a-zA-Z.])[a-zA-Z0-9._]",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    36
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 36,
+    "insertText": "[[a-zA-Z]|\\\\.[a-zA-Z.]](a-zA-Z0-9._)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "([\\/.])[\\w\\-.\\/=]",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    17
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 17,
+    "insertText": "[[\\/.]](\\w\\-.\\/=)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(^|\\/)[!.]",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 10,
+    "insertText": "[^|\\/](!.)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 57,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(xxx)[xxx]",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 10,
+    "insertText": "[xxx](xxx)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 73,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(reversed)[link]",
+   "errorContext": null,
+   "errorRange": [
+    6,
+    16
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 16,
+    "insertText": "[reversed](link)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 73,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(reversed)[link]",
+   "errorContext": null,
+   "errorRange": [
+    28,
+    16
+   ],
+   "fixInfo": {
+    "editColumn": 28,
+    "deleteCount": 16,
+    "insertText": "[reversed](link)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 79,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(reversed)[link]",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    16
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 16,
+    "insertText": "[reversed](link)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 89,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(reversed)[link]",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    16
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 16,
+    "insertText": "[reversed](link)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 91,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(reversed)[link]",
+   "errorContext": null,
+   "errorRange": [
+    17,
+    16
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 16,
+    "insertText": "[reversed](link)"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# reversed_link\n\nGo to [this website](https://www.example.com)\n\nGo to [this website](https://www.example.com) {MD011}\n\nGo to (this)[website](https://www.example.com)\n\nHowever, this shouldn't trigger inside code blocks:\n\n    myObj.getFiles(\"test\")[0]\n\nNor code fences:\n\n```js\nmyObj.getFiles(test)[0];\n```\n\nNor inline code: `myobj.getFiles(\"test\")[0]`\n\nTwo [issues](https://www.example.com/one) in {MD011}\nthe [same text](https://www.example.com/two). {MD011}\n\nTwo [issues](https://www.example.com/three) on the [same line](https://www.example.com/four). {MD011}\n\n`code code\ncode`\n[reversed](link) {MD011}\n\ntext\ntext `code\ncode code\ncode` text\ntext\ntext [reversed](link) text {MD011}\n\n## Escaped JavaScript Content\n\nvar IDENT_RE = '[[a-zA-Z]|\\\\.[a-zA-Z.]](a-zA-Z0-9._)*'; {MD011}\n\nbegin: /\\B([[\\/.]](\\w\\-.\\/=)+)+/, {MD011}\n\n{begin: '%r\\\\(', end: '\\\\)[a-z]*'}\n\nreturn /(?:(?:[^|\\/](!.))|[*?+()|\\[\\]{}]|[+@]\\()/.test(str); {MD011}\n\n## Escaped Parens\n\n&lpar;reversed&rpar;[link]\n\na &rpar; a &lpar; a &rpar;[a]~\n\na<pre>&rpar; a &lpar; a &rpar;[a]~</pre>\n\n## Backslash Escapes\n\nxxx[xxx](xxx) {MD011}\n\nxxx\\(xxx)[xxx]\n\nxxx(xxx\\)[xxx]\n\nxxx(xxx)\\[xxx]\n\nxxx(xxx)[xxx\\]\n\n## Consecutive Links\n\ntext [link](destination) text [link](destination) text\ntext [link](destination)[link](destination) text\ntext [link](destination)[link](destination)[link](destination) text\n\ntext [reversed](link) text [reversed](link) text {MD011}\n\n## Nested Parens\n\nText (text `func()[index]`) text\n\nText (text[reversed](link) text {MD011}\n\n## Empty Content\n\nText ()[text] text\n\nText (text()[text] text\n\n## HTML Spans and Blocks\n\nText <span>[reversed](link)</span> text {MD011}\n\nText <span>text [reversed](link) text</span> text {MD011}\n\n<div>\n  <p>\n    (reversed)[link]\n  </p>\n</div>\n\n<pre>\n(reversed)[link]\n</pre>\n\n## Math Spans and Blocks\n\nText $(reversed)[link]$ text\n\n$$\n(reversed)[link]\n$$\n\n<!-- markdownlint-configure-file {\n  \"code-block-style\": false,\n  \"line-length\": false,\n  \"no-inline-html\": false,\n  \"descriptive-link-text\": false\n} -->\n"
+}

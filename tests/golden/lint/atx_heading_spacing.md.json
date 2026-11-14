@@ -1,0 +1,62 @@
+{
+ "errors": [
+  {
+   "lineNumber": 1,
+   "ruleNames": [
+    "MD018",
+    "no-missing-space-atx"
+   ],
+   "ruleDescription": "No space after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "#Heading 1 {MD018}",
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD019",
+    "no-multiple-space-atx"
+   ],
+   "ruleDescription": "Multiple spaces after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "##  Heading 2 {MD019}",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD019",
+    "no-multiple-space-atx"
+   ],
+   "ruleDescription": "Multiple spaces after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "##   Heading 3 {MD019}",
+   "errorRange": [
+    4,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading 1 {MD018}\n\n## Heading 2 {MD019}\n\n## Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+}

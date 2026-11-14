@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Mathjax Scenarios\n\n$1 * 2 * 3$\n\n$$1 * 2 * 3$$\n\n$$1\n+ 2\n+ 3$$\n\n$$\n1\n$$$$\n2\n$$\n"
+}

@@ -1,0 +1,21 @@
+{
+ "errors": [
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[Link Text](#thisll-be-a-helpful-section-about-the-greek-letter-Θ)",
+   "errorRange": [
+    30,
+    66
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# GitHub Section Links\n\nSource: <https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#section-links>\n\n<!-- markdownlint-disable-file blanks-around-headings line-length no-duplicate-heading no-trailing-punctuation single-title -->\n\n---\n\n# Example headings\n\n## Sample Section\n\n## This'll be a _Helpful_ Section About the Greek Letter Θ!\nA heading containing characters not allowed in fragments, UTF-8 characters, two consecutive spaces between the first and second words, and formatting.\n\n## This heading is not unique in the file\n\nTEXT 1\n\n## This heading is not unique in the file\n\nTEXT 2\n\n# Links to the example headings above\n\nLink to the sample section: [Link Text](#sample-section).\n\nLink to the helpful section: [Link Text](#thisll-be-a-helpful-section-about-the-greek-letter-Θ).\n\n> BEHAVIOR DIFFERENCE: {MD051:-2} [Link Text](#thisll-be-a-helpful-section-about-the-greek-letter-%CE%B8)\n\nLink to the first non-unique section: [Link Text](#this-heading-is-not-unique-in-the-file).\n\nLink to the second non-unique section: [Link Text](#this-heading-is-not-unique-in-the-file-1).\n"
+}

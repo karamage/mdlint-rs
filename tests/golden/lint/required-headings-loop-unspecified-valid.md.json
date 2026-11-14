@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Heading\n\n## Section\n\n### Alpha\n\n## Section\n\n### Beta\n\n## EOF\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"# Heading\",\n      \"^\",\n      \"## Section\",\n      \"?\",\n      \"^\",\n      \"## EOF\"\n    ]\n  },\n  \"no-duplicate-heading\": false\n} -->\n"
+}

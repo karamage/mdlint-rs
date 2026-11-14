@@ -1,0 +1,51 @@
+atxHeading 1:1-1:30
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:30
+    data 1:3-1:12
+    data 1:12-1:13
+    data 1:13-1:19
+    data 1:19-1:20
+    data 1:20-1:25
+    data 1:25-1:26
+    data 1:26-1:30
+lineEnding 1:30-2:1
+lineEndingBlank 2:1-3:1
+listUnordered 3:1-5:9
+  listItemPrefix 3:1-3:3
+    listItemMarker 3:1-3:2
+    listItemPrefixWhitespace 3:2-3:3
+  content 3:3-3:15
+    paragraph 3:3-3:15
+      data 3:3-3:15
+  lineEnding 3:15-4:1
+  listItemIndent 4:1-4:3
+  listUnordered 4:3-4:17
+    listItemPrefix 4:3-4:5
+      listItemMarker 4:3-4:4
+      listItemPrefixWhitespace 4:4-4:5
+    content 4:5-4:17
+      paragraph 4:5-4:17
+        data 4:5-4:17
+  lineEnding 4:17-5:1
+  listItemIndent 5:1-5:3
+  listUnordered 5:3-5:9
+    listItemPrefix 5:3-5:5
+      listItemMarker 5:3-5:4
+      listItemPrefixWhitespace 5:4-5:5
+    content 5:5-5:9
+      paragraph 5:5-5:9
+        data 5:5-5:9
+lineEnding 5:9-6:1
+lineEndingBlank 6:1-7:1
+htmlFlow 7:1-11:6
+  htmlFlowData 7:1-7:35
+  lineEnding 7:35-8:1
+  htmlFlowData 8:1-8:16
+  lineEnding 8:16-9:1
+  htmlFlowData 9:1-9:20
+  lineEnding 9:20-10:1
+  htmlFlowData 10:1-10:4
+  lineEnding 10:4-11:1
+  htmlFlowData 11:1-11:6
+lineEnding 11:6-12:1

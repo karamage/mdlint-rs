@@ -1,0 +1,127 @@
+{
+ "errors": [
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 1; Actual: 0; Above",
+   "errorContext": "# Test {MD022} Valid heading for CommonMark (see section 5.2)",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 1; Actual: 0; Below",
+   "errorContext": "# Test {MD022} Valid heading for CommonMark (see section 5.2)",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 20,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 20,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 1; Actual: 0; Above",
+   "errorContext": "# Test {MD022} {MD023} Also valid heading for CommonMark",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD023",
+    "heading-start-left"
+   ],
+   "ruleDescription": "Headings must start at the beginning of the line",
+   "errorDetail": null,
+   "errorContext": " # Heading 1 {MD023}",
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD023",
+    "heading-start-left"
+   ],
+   "ruleDescription": "Headings must start at the beginning of the line",
+   "errorDetail": null,
+   "errorContext": " Setext style fully indented {...",
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD023",
+    "heading-start-left"
+   ],
+   "ruleDescription": "Headings must start at the beginning of the line",
+   "errorDetail": null,
+   "errorContext": " Setext style title only inden...",
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 20,
+   "ruleNames": [
+    "MD023",
+    "heading-start-left"
+   ],
+   "ruleDescription": "Headings must start at the beginning of the line",
+   "errorDetail": null,
+   "errorContext": "    # Test {MD022} {MD023} Als...",
+   "errorRange": [
+    3,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 2
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "Some text\n\n# Heading 1 {MD023}\n\nSetext style fully indented {MD023}\n ===================================\n\nSetext style title only indented {MD023}\n=========================================\n\n* Test situations in which MD023 shouldn't be triggered.\n\n  ```rb\n  # This shouldn't trigger MD023 as it is a code comment.\n  foo = \"And here is some code\"\n  ```\n\n* This is another case where MD023 shouldn't be triggered\n\n  # Test {MD022} Valid heading for CommonMark (see section 5.2)\n\n  # Test {MD022} {MD023} Also valid heading for CommonMark\n\n<!-- markdownlint-configure-file {\n  \"heading-style\": false,\n  \"first-line-heading\": false\n} -->\n"
+}

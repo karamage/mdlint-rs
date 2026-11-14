@@ -1,0 +1,77 @@
+{
+ "errors": [
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD030",
+    "list-marker-space"
+   ],
+   "ruleDescription": "Spaces after list markers",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD030",
+    "list-marker-space"
+   ],
+   "ruleDescription": "Spaces after list markers",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "-",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 4,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "1.",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 7,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "#\n\n-\n\n(bare list item marker {MD032:3})\n\n1.\n\n(bare list item marker {MD032:6})\n\n-a\n(not a list item)\n\n1.a\n(not a list item)\n\n- a\n\n1. a\n\n- a {MD030}\n\n1. a {MD030}\n"
+}

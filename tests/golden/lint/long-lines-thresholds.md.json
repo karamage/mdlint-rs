@@ -1,0 +1,197 @@
+{
+ "errors": [
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 40; Actual: 44",
+   "errorContext": null,
+   "errorRange": [
+    41,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 40; Actual: 45",
+   "errorContext": null,
+   "errorRange": [
+    41,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 14,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 40; Actual: 46",
+   "errorContext": null,
+   "errorRange": [
+    41,
+    6
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 22,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 33; Actual: 37",
+   "errorContext": null,
+   "errorRange": [
+    34,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 33; Actual: 38",
+   "errorContext": null,
+   "errorRange": [
+    34,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 33; Actual: 39",
+   "errorContext": null,
+   "errorRange": [
+    34,
+    6
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 20; Actual: 24",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 34,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 20; Actual: 25",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 20; Actual: 26",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    6
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 42,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 20; Actual: 24",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 20; Actual: 25",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 44,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 20; Actual: 26",
+   "errorContext": null,
+   "errorRange": [
+    21,
+    6
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Long Lines Thresholds\n\n00000000011111111112222222222333333333344444444445\n12345678901234567890123456789012345678901234567890\n\nText text text text text text text te text\n\nText text text text text text text tex text\n\nText text text text text text text text text\n\nText text text text text text text textx text\n\nText text text text text text text textxe text\n\n{MD013:-2} {MD013:-4} {MD013:-6}\n\n## Text text text text text te text\n\n## Text text text text text tex text\n\n## Text text text text text text text\n\n## Text text text text text textx text\n\n## Text text text text text textxe text\n\n{MD013:-2} {MD013:-4} {MD013:-6}\n\n```text\nText text text te text\nText text text tex text\nText text text text text\nText text text textx text\nText text text textxe text\n```\n\n{MD013:-3} {MD013:-4} {MD013:-5}\n\n    Text text tex text\n    Text text text text\n    Text text textx text\n    Text text textxe text\n    Text text textxet text\n\n{MD013:-2} {MD013:-3} {MD013:-4}\n\n<!-- markdownlint-configure-file {\n  \"code-block-style\": false,\n  \"line-length\": {\n    \"line_length\": 40,\n    \"heading_line_length\": 33,\n    \"code_block_line_length\": 20\n  }\n} -->\n"
+}

@@ -1,0 +1,25 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD029",
+    "ol-prefix"
+   ],
+   "ruleDescription": "Ordered list item prefix",
+   "errorDetail": "Expected: 1; Actual: 9; Style: 1/1/1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "1"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Ordered list examples\n\n1. Item {MD029}\n"
+}

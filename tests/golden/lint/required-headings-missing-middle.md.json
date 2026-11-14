@@ -1,0 +1,31 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD001",
+    "heading-increment"
+   ],
+   "ruleDescription": "Heading levels should only increment by one level at a time",
+   "errorDetail": "Expected: h2; Actual: h3",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD043",
+    "required-headings"
+   ],
+   "ruleDescription": "Required heading structure",
+   "errorDetail": "Expected: ## Two; Actual: ### Three {MD001} {MD043}",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# One #\n\n### Three {MD001} {MD043} ###\n\n#### Four ####\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"# One\",\n      \"## Two\",\n      \"### Three\",\n      \"#### Four\"\n    ]\n  }\n} -->\n"
+}

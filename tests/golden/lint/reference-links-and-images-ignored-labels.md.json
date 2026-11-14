@@ -1,0 +1,37 @@
+{
+ "errors": [
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"invalid\"",
+   "errorContext": "[invalid][invalid]",
+   "errorRange": [
+    1,
+    18
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"x\"",
+   "errorContext": "[x]",
+   "errorRange": [
+    3,
+    3
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Reference Links and Images (Ignored Labels)\n\n[full][full]\n\n[collapsed][]\n\n[shortcut]\n\n[invalid][invalid] {MD052}\n\n- [ ] Unchecked task list item\n- [x] Checked task list item {MD052}\n\n<!-- markdownlint-configure-file {\n  \"reference-links-images\": {\n    \"ignored_labels\": [\n      \"full\",\n      \"collapsed\",\n      \"shortcut\"\n    ],\n    \"shortcut_syntax\": true\n  }\n} -->\n"
+}

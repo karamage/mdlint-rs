@@ -1,0 +1,78 @@
+{
+ "errors": [
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD003",
+    "heading-style"
+   ],
+   "ruleDescription": "Heading style",
+   "errorDetail": "Expected: atx; Actual: atx_closed",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD020",
+    "no-missing-space-closed-atx"
+   ],
+   "ruleDescription": "No space inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "...railing hash no space{MD020}##",
+   "errorRange": [
+    46,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 48,
+    "insertText": "### Heading with trailing hash no space{MD020} ##"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD020",
+    "no-missing-space-closed-atx"
+   ],
+   "ruleDescription": "No space inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "...with trailing hash {MD020} \\##",
+   "errorRange": [
+    41,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 42,
+    "insertText": "### Heading with trailing hash {MD020} \\# #"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD020",
+    "no-missing-space-closed-atx"
+   ],
+   "ruleDescription": "No space inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "...ailing hash no space{MD020}\\##",
+   "errorRange": [
+    48,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 49,
+    "insertText": "### Heading with trailing hash no space{MD020} \\# #"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading\n\n## Heading with trailing hash \\#\n\n## Heading with trailing hash no space\\#\n\n### Heading with trailing hash \\#\\#\n\n### Heading with trailing hash no space\\#\\#\n\n### Heading with trailing hash #\\#\n\n### Heading with trailing hash no space#\\#\n\n### Heading with trailing hash {MD003} ##\n\n### Heading with trailing hash no space{MD020} ##\n\n### Heading with trailing hash {MD020} \\# #\n\n### Heading with trailing hash no space{MD020} \\# #\n"
+}

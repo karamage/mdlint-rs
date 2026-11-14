@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# texmath-content\n\n## Inline\n\ntext $ x * y * z $ text\n\ntext $$ x * y * z $$ text\n\n## Block\n\n$$\nx * y * z\n$$\n\ntext\n\n$$\nx * y = x * y\n$$\n\n## Content\n\n$$\n\nText (reversed)[link] text\n\nText [invalid](#link) text\n\nText [link](not-descriptive-link-text) text\n\nText javascript text\n\n$$\n\nText $ (reversed)[link] $ text\n\nText $ [invalid](#link) $ text\n\nText $ [link](not-descriptive-link-text) $ text\n\nText $ javascript $ text\n\n<!-- markdownlint-configure-file {\n  \"proper-names\": {\n    \"names\": [\n      \"JavaScript\"\n    ]\n  }\n} -->\n"
+}

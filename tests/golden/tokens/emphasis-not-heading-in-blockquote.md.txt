@@ -1,0 +1,111 @@
+atxHeading 1:1-1:10
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:10
+    data 1:3-1:10
+lineEnding 1:10-2:1
+lineEndingBlank 2:1-3:1
+blockQuote 3:1-3:9
+  blockQuotePrefix 3:1-3:3
+    blockQuoteMarker 3:1-3:2
+    blockQuotePrefixWhitespace 3:2-3:3
+  content 3:3-3:9
+    paragraph 3:3-3:9
+      emphasis 3:3-3:9
+        emphasisSequence 3:3-3:4
+        emphasisText 3:4-3:8
+          data 3:4-3:8
+        emphasisSequence 3:8-3:9
+lineEnding 3:9-4:1
+lineEndingBlank 4:1-5:1
+content 5:1-5:5
+  paragraph 5:1-5:5
+    data 5:1-5:5
+lineEnding 5:5-6:1
+lineEndingBlank 6:1-7:1
+blockQuote 7:1-7:19
+  blockQuotePrefix 7:1-7:3
+    blockQuoteMarker 7:1-7:2
+    blockQuotePrefixWhitespace 7:2-7:3
+  content 7:3-7:19
+    paragraph 7:3-7:19
+      emphasis 7:3-7:19
+        emphasisSequence 7:3-7:4
+        emphasisText 7:4-7:18
+          data 7:4-7:18
+        emphasisSequence 7:18-7:19
+lineEnding 7:19-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-9:5
+  paragraph 9:1-9:5
+    data 9:1-9:5
+lineEnding 9:5-10:1
+lineEndingBlank 10:1-11:1
+blockQuote 11:1-11:17
+  blockQuotePrefix 11:1-11:3
+    blockQuoteMarker 11:1-11:2
+    blockQuotePrefixWhitespace 11:2-11:3
+  content 11:3-11:17
+    paragraph 11:3-11:17
+      emphasis 11:3-11:9
+        emphasisSequence 11:3-11:4
+        emphasisText 11:4-11:8
+          data 11:4-11:8
+        emphasisSequence 11:8-11:9
+      data 11:9-11:17
+lineEnding 11:17-12:1
+lineEndingBlank 12:1-13:1
+content 13:1-13:5
+  paragraph 13:1-13:5
+    data 13:1-13:5
+lineEnding 13:5-14:1
+lineEndingBlank 14:1-15:1
+blockQuote 15:1-15:27
+  blockQuotePrefix 15:1-15:3
+    blockQuoteMarker 15:1-15:2
+    blockQuotePrefixWhitespace 15:2-15:3
+  content 15:3-15:27
+    paragraph 15:3-15:27
+      emphasis 15:3-15:19
+        emphasisSequence 15:3-15:4
+        emphasisText 15:4-15:18
+          data 15:4-15:18
+        emphasisSequence 15:18-15:19
+      data 15:19-15:27
+lineEnding 15:27-16:1
+lineEndingBlank 16:1-17:1
+content 17:1-17:5
+  paragraph 17:1-17:5
+    data 17:1-17:5
+lineEnding 17:5-18:1
+lineEndingBlank 18:1-19:1
+blockQuote 19:1-19:11
+  blockQuotePrefix 19:1-19:3
+    blockQuoteMarker 19:1-19:2
+    blockQuotePrefixWhitespace 19:2-19:3
+  content 19:3-19:11
+    paragraph 19:3-19:11
+      strong 19:3-19:11
+        strongSequence 19:3-19:5
+        strongText 19:5-19:9
+          data 19:5-19:9
+        strongSequence 19:9-19:11
+lineEnding 19:11-20:1
+lineEndingBlank 20:1-21:1
+content 21:1-21:5
+  paragraph 21:1-21:5
+    data 21:1-21:5
+lineEnding 21:5-22:1
+lineEndingBlank 22:1-23:1
+blockQuote 23:1-23:21
+  blockQuotePrefix 23:1-23:3
+    blockQuoteMarker 23:1-23:2
+    blockQuotePrefixWhitespace 23:2-23:3
+  content 23:3-23:21
+    paragraph 23:3-23:21
+      strong 23:3-23:21
+        strongSequence 23:3-23:5
+        strongText 23:5-23:19
+          data 23:5-23:19
+        strongSequence 23:19-23:21
+lineEnding 23:21-24:1

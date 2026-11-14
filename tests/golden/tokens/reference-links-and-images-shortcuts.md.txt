@@ -1,0 +1,972 @@
+atxHeading 1:1-1:41
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:41
+    data 1:3-1:41
+lineEnding 1:41-2:1
+lineEndingBlank 2:1-3:1
+atxHeading 3:1-3:21
+  atxHeadingSequence 3:1-3:3
+  whitespace 3:3-3:4
+  atxHeadingText 3:4-3:21
+    data 3:4-3:21
+lineEnding 3:21-4:1
+lineEndingBlank 4:1-5:1
+content 5:1-5:35
+  paragraph 5:1-5:35
+    data 5:1-5:25
+    link 5:25-5:35
+      label 5:25-5:35
+        labelMarker 5:25-5:26
+        labelText 5:26-5:34
+          data 5:26-5:34
+        labelMarker 5:34-5:35
+lineEnding 5:35-6:1
+lineEndingBlank 6:1-7:1
+content 7:1-7:41
+  definition 7:1-7:41
+    definitionLabel 7:1-7:11
+      definitionLabelMarker 7:1-7:2
+      definitionLabelString 7:2-7:10
+        data 7:2-7:10
+      definitionLabelMarker 7:10-7:11
+    definitionMarker 7:11-7:12
+    lineSuffix 7:12-7:13
+    definitionDestination 7:13-7:41
+      definitionDestinationRaw 7:13-7:41
+        definitionDestinationString 7:13-7:41
+          data 7:13-7:41
+lineEnding 7:41-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-9:37
+  paragraph 9:1-9:37
+    data 9:1-9:20
+    data 9:20-9:21
+    data 9:21-9:37
+lineEnding 9:37-10:1
+lineEndingBlank 10:1-11:1
+atxHeading 11:1-11:15
+  atxHeadingSequence 11:1-11:3
+  whitespace 11:3-11:4
+  atxHeadingText 11:4-11:15
+    data 11:4-11:15
+lineEnding 11:15-12:1
+lineEndingBlank 12:1-13:1
+content 13:1-13:35
+  paragraph 13:1-13:35
+    data 13:1-13:22
+    link 13:22-13:35
+      label 13:22-13:28
+        labelMarker 13:22-13:23
+        labelText 13:23-13:27
+          data 13:23-13:27
+        labelMarker 13:27-13:28
+      reference 13:28-13:35
+        referenceMarker 13:28-13:29
+        referenceString 13:29-13:34
+          data 13:29-13:34
+        referenceMarker 13:34-13:35
+lineEnding 13:35-14:1
+lineEndingBlank 14:1-15:1
+content 15:1-15:36
+  paragraph 15:1-15:36
+    data 15:1-15:27
+    link 15:27-15:36
+      label 15:27-15:34
+        labelMarker 15:27-15:28
+        labelText 15:28-15:33
+          data 15:28-15:33
+        labelMarker 15:33-15:34
+      reference 15:34-15:36
+        referenceMarker 15:34-15:35
+        referenceMarker 15:35-15:36
+lineEnding 15:36-16:1
+lineEndingBlank 16:1-17:1
+content 17:1-17:33
+  paragraph 17:1-17:33
+    data 17:1-17:26
+    link 17:26-17:33
+      label 17:26-17:33
+        labelMarker 17:26-17:27
+        labelText 17:27-17:32
+          data 17:27-17:32
+        labelMarker 17:32-17:33
+lineEnding 17:33-18:1
+lineEndingBlank 18:1-19:1
+content 19:1-19:43
+  paragraph 19:1-19:43
+    data 19:1-19:12
+    link 19:12-19:25
+      label 19:12-19:18
+        labelMarker 19:12-19:13
+        labelText 19:13-19:17
+          data 19:13-19:17
+        labelMarker 19:17-19:18
+      reference 19:18-19:25
+        referenceMarker 19:18-19:19
+        referenceString 19:19-19:24
+          data 19:19-19:24
+        referenceMarker 19:24-19:25
+    data 19:25-19:26
+    link 19:26-19:35
+      label 19:26-19:33
+        labelMarker 19:26-19:27
+        labelText 19:27-19:32
+          data 19:27-19:32
+        labelMarker 19:32-19:33
+      reference 19:33-19:35
+        referenceMarker 19:33-19:34
+        referenceMarker 19:34-19:35
+    data 19:35-19:36
+    link 19:36-19:43
+      label 19:36-19:43
+        labelMarker 19:36-19:37
+        labelText 19:37-19:42
+          data 19:37-19:42
+        labelMarker 19:42-19:43
+lineEnding 19:43-20:1
+lineEndingBlank 20:1-21:1
+content 21:1-21:44
+  paragraph 21:1-21:44
+    data 21:1-21:13
+    link 21:13-21:26
+      label 21:13-21:19
+        labelMarker 21:13-21:14
+        labelText 21:14-21:18
+          data 21:14-21:18
+        labelMarker 21:18-21:19
+      reference 21:19-21:26
+        referenceMarker 21:19-21:20
+        referenceString 21:20-21:25
+          data 21:20-21:25
+        referenceMarker 21:25-21:26
+    data 21:26-21:27
+    link 21:27-21:36
+      label 21:27-21:34
+        labelMarker 21:27-21:28
+        labelText 21:28-21:33
+          data 21:28-21:33
+        labelMarker 21:33-21:34
+      reference 21:34-21:36
+        referenceMarker 21:34-21:35
+        referenceMarker 21:35-21:36
+    data 21:36-21:37
+    link 21:37-21:44
+      label 21:37-21:44
+        labelMarker 21:37-21:38
+        labelText 21:38-21:43
+          data 21:38-21:43
+        labelMarker 21:43-21:44
+lineEnding 21:44-22:1
+lineEndingBlank 22:1-23:1
+content 23:1-23:40
+  paragraph 23:1-23:40
+    data 23:1-23:23
+    link 23:23-23:40
+      label 23:23-23:33
+        labelMarker 23:23-23:24
+        labelText 23:24-23:32
+          data 23:24-23:25
+          characterEscape 23:25-23:27
+            escapeMarker 23:25-23:26
+            characterEscapeValue 23:26-23:27
+          data 23:27-23:29
+          characterEscape 23:29-23:31
+            escapeMarker 23:29-23:30
+            characterEscapeValue 23:30-23:31
+          data 23:31-23:32
+        labelMarker 23:32-23:33
+      reference 23:33-23:40
+        referenceMarker 23:33-23:34
+        referenceString 23:34-23:39
+          data 23:34-23:39
+        referenceMarker 23:39-23:40
+lineEnding 23:40-24:1
+lineEndingBlank 24:1-25:1
+content 25:1-25:36
+  paragraph 25:1-25:36
+    data 25:1-25:28
+    link 25:28-25:36
+      label 25:28-25:36
+        labelMarker 25:28-25:29
+        labelText 25:29-25:35
+          codeText 25:29-25:35
+            codeTextSequence 25:29-25:30
+            codeTextData 25:30-25:34
+            codeTextSequence 25:34-25:35
+        labelMarker 25:35-25:36
+lineEnding 25:36-26:1
+lineEndingBlank 26:1-27:1
+content 27:1-27:35
+  paragraph 27:1-27:35
+    data 27:1-27:27
+    link 27:27-27:34
+      label 27:27-27:34
+        labelMarker 27:27-27:28
+        labelText 27:28-27:33
+          data 27:28-27:33
+        labelMarker 27:33-27:34
+    data 27:34-27:35
+lineEnding 27:35-28:1
+lineEndingBlank 28:1-29:1
+atxHeading 29:1-29:17
+  atxHeadingSequence 29:1-29:3
+  whitespace 29:3-29:4
+  atxHeadingText 29:4-29:17
+    data 29:4-29:17
+lineEnding 29:17-30:1
+lineEndingBlank 30:1-31:1
+content 31:1-31:27
+  paragraph 31:1-31:27
+    data 31:1-31:10
+    data 31:10-31:11
+    data 31:11-31:27
+lineEnding 31:27-32:1
+lineEndingBlank 32:1-33:1
+blockQuote 33:1-33:43
+  blockQuotePrefix 33:1-33:3
+    blockQuoteMarker 33:1-33:2
+    blockQuotePrefixWhitespace 33:2-33:3
+  content 33:3-33:43
+    paragraph 33:3-33:43
+      data 33:3-33:26
+      data 33:26-33:27
+      data 33:27-33:43
+lineEnding 33:43-34:1
+lineEndingBlank 34:1-35:1
+atxHeading 35:1-35:13
+  atxHeadingSequence 35:1-35:3
+  whitespace 35:3-35:4
+  atxHeadingText 35:4-35:13
+    data 35:4-35:13
+lineEnding 35:13-36:1
+lineEndingBlank 36:1-37:1
+content 37:1-37:20
+  paragraph 37:1-37:20
+    data 37:1-37:12
+    codeText 37:12-37:20
+      codeTextSequence 37:12-37:13
+      codeTextData 37:13-37:19
+      codeTextSequence 37:19-37:20
+lineEnding 37:20-38:1
+lineEndingBlank 38:1-39:1
+content 39:1-39:25
+  paragraph 39:1-39:25
+    data 39:1-39:15
+    characterEscape 39:15-39:17
+      escapeMarker 39:15-39:16
+      characterEscapeValue 39:16-39:17
+    data 39:17-39:25
+lineEnding 39:25-40:1
+lineEndingBlank 40:1-41:1
+content 41:1-41:26
+  paragraph 41:1-41:26
+    data 41:1-41:16
+    data 41:16-41:17
+    data 41:17-41:24
+    characterEscape 41:24-41:26
+      escapeMarker 41:24-41:25
+      characterEscapeValue 41:25-41:26
+lineEnding 41:26-42:1
+lineEndingBlank 42:1-43:1
+content 43:1-43:26
+  paragraph 43:1-43:26
+    data 43:1-43:15
+    characterEscape 43:15-43:17
+      escapeMarker 43:15-43:16
+      characterEscapeValue 43:16-43:17
+    data 43:17-43:24
+    characterEscape 43:24-43:26
+      escapeMarker 43:24-43:25
+      characterEscapeValue 43:25-43:26
+lineEnding 43:26-44:1
+lineEndingBlank 44:1-45:1
+content 45:1-45:20
+  paragraph 45:1-45:20
+    data 45:1-45:11
+    data 45:11-45:12
+    data 45:12-45:20
+lineEnding 45:20-46:1
+lineEndingBlank 46:1-47:1
+content 47:1-47:20
+  paragraph 47:1-47:20
+    data 47:1-47:20
+lineEnding 47:20-48:1
+lineEndingBlank 48:1-49:1
+atxHeading 49:1-49:16
+  atxHeadingSequence 49:1-49:3
+  whitespace 49:3-49:4
+  atxHeadingText 49:4-49:16
+    data 49:4-49:16
+lineEnding 49:16-50:1
+lineEndingBlank 50:1-51:1
+content 51:1-51:28
+  paragraph 51:1-51:28
+    data 51:1-51:13
+    image 51:13-51:28
+      label 51:13-51:20
+        labelImageMarker 51:13-51:14
+        labelMarker 51:14-51:15
+        labelText 51:15-51:19
+          data 51:15-51:19
+        labelMarker 51:19-51:20
+      reference 51:20-51:28
+        referenceMarker 51:20-51:21
+        referenceString 51:21-51:27
+          data 51:21-51:27
+        referenceMarker 51:27-51:28
+lineEnding 51:28-52:1
+lineEndingBlank 52:1-53:1
+content 53:1-53:29
+  paragraph 53:1-53:29
+    data 53:1-53:18
+    image 53:18-53:29
+      label 53:18-53:27
+        labelImageMarker 53:18-53:19
+        labelMarker 53:19-53:20
+        labelText 53:20-53:26
+          data 53:20-53:26
+        labelMarker 53:26-53:27
+      reference 53:27-53:29
+        referenceMarker 53:27-53:28
+        referenceMarker 53:28-53:29
+lineEnding 53:29-54:1
+lineEndingBlank 54:1-55:1
+content 55:1-55:26
+  paragraph 55:1-55:26
+    data 55:1-55:17
+    image 55:17-55:26
+      label 55:17-55:26
+        labelImageMarker 55:17-55:18
+        labelMarker 55:18-55:19
+        labelText 55:19-55:25
+          data 55:19-55:25
+        labelMarker 55:25-55:26
+lineEnding 55:26-56:1
+lineEndingBlank 56:1-57:1
+content 57:1-57:77
+  paragraph 57:1-57:77
+    data 57:1-57:16
+    link 57:16-57:39
+      label 57:16-57:33
+        labelMarker 57:16-57:17
+        labelText 57:17-57:32
+          image 57:17-57:32
+            label 57:17-57:24
+              labelImageMarker 57:17-57:18
+              labelMarker 57:18-57:19
+              labelText 57:19-57:23
+                data 57:19-57:23
+              labelMarker 57:23-57:24
+            reference 57:24-57:32
+              referenceMarker 57:24-57:25
+              referenceString 57:25-57:31
+                data 57:25-57:31
+              referenceMarker 57:31-57:32
+        labelMarker 57:32-57:33
+      resource 57:33-57:39
+        resourceMarker 57:33-57:34
+        resourceDestination 57:34-57:38
+          resourceDestinationRaw 57:34-57:38
+            resourceDestinationString 57:34-57:38
+              data 57:34-57:38
+        resourceMarker 57:38-57:39
+    data 57:39-57:40
+    link 57:40-57:59
+      label 57:40-57:53
+        labelMarker 57:40-57:41
+        labelText 57:41-57:52
+          image 57:41-57:52
+            label 57:41-57:50
+              labelImageMarker 57:41-57:42
+              labelMarker 57:42-57:43
+              labelText 57:43-57:49
+                data 57:43-57:49
+              labelMarker 57:49-57:50
+            reference 57:50-57:52
+              referenceMarker 57:50-57:51
+              referenceMarker 57:51-57:52
+        labelMarker 57:52-57:53
+      resource 57:53-57:59
+        resourceMarker 57:53-57:54
+        resourceDestination 57:54-57:58
+          resourceDestinationRaw 57:54-57:58
+            resourceDestinationString 57:54-57:58
+              data 57:54-57:58
+        resourceMarker 57:58-57:59
+    data 57:59-57:60
+    link 57:60-57:77
+      label 57:60-57:71
+        labelMarker 57:60-57:61
+        labelText 57:61-57:70
+          image 57:61-57:70
+            label 57:61-57:70
+              labelImageMarker 57:61-57:62
+              labelMarker 57:62-57:63
+              labelText 57:63-57:69
+                data 57:63-57:69
+              labelMarker 57:69-57:70
+        labelMarker 57:70-57:71
+      resource 57:71-57:77
+        resourceMarker 57:71-57:72
+        resourceDestination 57:72-57:76
+          resourceDestinationRaw 57:72-57:76
+            resourceDestinationString 57:72-57:76
+              data 57:72-57:76
+        resourceMarker 57:76-57:77
+lineEnding 57:77-58:1
+lineEndingBlank 58:1-59:1
+content 59:1-59:95
+  paragraph 59:1-59:95
+    data 59:1-59:25
+    link 59:25-59:51
+      label 59:25-59:42
+        labelMarker 59:25-59:26
+        labelText 59:26-59:41
+          image 59:26-59:41
+            label 59:26-59:33
+              labelImageMarker 59:26-59:27
+              labelMarker 59:27-59:28
+              labelText 59:28-59:32
+                data 59:28-59:32
+              labelMarker 59:32-59:33
+            reference 59:33-59:41
+              referenceMarker 59:33-59:34
+              referenceString 59:34-59:40
+                data 59:34-59:40
+              referenceMarker 59:40-59:41
+        labelMarker 59:41-59:42
+      reference 59:42-59:51
+        referenceMarker 59:42-59:43
+        referenceString 59:43-59:50
+          data 59:43-59:50
+        referenceMarker 59:50-59:51
+    data 59:51-59:52
+    link 59:52-59:74
+      label 59:52-59:65
+        labelMarker 59:52-59:53
+        labelText 59:53-59:64
+          image 59:53-59:64
+            label 59:53-59:62
+              labelImageMarker 59:53-59:54
+              labelMarker 59:54-59:55
+              labelText 59:55-59:61
+                data 59:55-59:61
+              labelMarker 59:61-59:62
+            reference 59:62-59:64
+              referenceMarker 59:62-59:63
+              referenceMarker 59:63-59:64
+        labelMarker 59:64-59:65
+      reference 59:65-59:74
+        referenceMarker 59:65-59:66
+        referenceString 59:66-59:73
+          data 59:66-59:73
+        referenceMarker 59:73-59:74
+    data 59:74-59:75
+    link 59:75-59:95
+      label 59:75-59:86
+        labelMarker 59:75-59:76
+        labelText 59:76-59:85
+          image 59:76-59:85
+            label 59:76-59:85
+              labelImageMarker 59:76-59:77
+              labelMarker 59:77-59:78
+              labelText 59:78-59:84
+                data 59:78-59:84
+              labelMarker 59:84-59:85
+        labelMarker 59:85-59:86
+      reference 59:86-59:95
+        referenceMarker 59:86-59:87
+        referenceString 59:87-59:94
+          data 59:87-59:94
+        referenceMarker 59:94-59:95
+lineEnding 59:95-60:1
+lineEndingBlank 60:1-61:1
+content 61:1-61:42
+  paragraph 61:1-61:42
+    data 61:1-61:22
+    characterEscape 61:22-61:24
+      escapeMarker 61:22-61:23
+      characterEscapeValue 61:23-61:24
+    image 61:24-61:40
+      label 61:24-61:31
+        labelImageMarker 61:24-61:25
+        labelMarker 61:25-61:26
+        labelText 61:26-61:30
+          data 61:26-61:30
+        labelMarker 61:30-61:31
+      reference 61:31-61:40
+        referenceMarker 61:31-61:32
+        referenceString 61:32-61:39
+          data 61:32-61:39
+        referenceMarker 61:39-61:40
+    characterEscape 61:40-61:42
+      escapeMarker 61:40-61:41
+      characterEscapeValue 61:41-61:42
+lineEnding 61:42-62:1
+lineEndingBlank 62:1-63:1
+content 63:1-63:43
+  paragraph 63:1-63:43
+    data 63:1-63:10
+    characterEscape 63:10-63:12
+      escapeMarker 63:10-63:11
+      characterEscapeValue 63:11-63:12
+    data 63:12-63:15
+    image 63:15-63:32
+      label 63:15-63:22
+        labelImageMarker 63:15-63:16
+        labelMarker 63:16-63:17
+        labelText 63:17-63:21
+          data 63:17-63:21
+        labelMarker 63:21-63:22
+      reference 63:22-63:32
+        referenceMarker 63:22-63:23
+        referenceString 63:23-63:31
+          data 63:23-63:31
+        referenceMarker 63:31-63:32
+    data 63:32-63:41
+    characterEscape 63:41-63:43
+      escapeMarker 63:41-63:42
+      characterEscapeValue 63:42-63:43
+lineEnding 63:43-64:1
+lineEndingBlank 64:1-65:1
+atxHeading 65:1-65:18
+  atxHeadingSequence 65:1-65:3
+  whitespace 65:3-65:4
+  atxHeadingText 65:4-65:18
+    data 65:4-65:18
+lineEnding 65:18-66:1
+lineEndingBlank 66:1-67:1
+content 67:1-67:28
+  paragraph 67:1-67:28
+    data 67:1-67:10
+    data 67:10-67:12
+    data 67:12-67:28
+lineEnding 67:28-68:1
+lineEndingBlank 68:1-69:1
+blockQuote 69:1-69:44
+  blockQuotePrefix 69:1-69:3
+    blockQuoteMarker 69:1-69:2
+    blockQuotePrefixWhitespace 69:2-69:3
+  content 69:3-69:44
+    paragraph 69:3-69:44
+      data 69:3-69:26
+      data 69:26-69:28
+      data 69:28-69:44
+lineEnding 69:44-70:1
+lineEndingBlank 70:1-71:1
+atxHeading 71:1-71:14
+  atxHeadingSequence 71:1-71:3
+  whitespace 71:3-71:4
+  atxHeadingText 71:4-71:14
+    data 71:4-71:14
+lineEnding 71:14-72:1
+lineEndingBlank 72:1-73:1
+content 73:1-73:26
+  paragraph 73:1-73:26
+    data 73:1-73:16
+    characterEscape 73:16-73:18
+      escapeMarker 73:16-73:17
+      characterEscapeValue 73:17-73:18
+    data 73:18-73:26
+lineEnding 73:26-74:1
+lineEndingBlank 74:1-75:1
+content 75:1-75:27
+  paragraph 75:1-75:27
+    data 75:1-75:16
+    data 75:16-75:18
+    data 75:18-75:25
+    characterEscape 75:25-75:27
+      escapeMarker 75:25-75:26
+      characterEscapeValue 75:26-75:27
+lineEnding 75:27-76:1
+lineEndingBlank 76:1-77:1
+content 77:1-77:27
+  paragraph 77:1-77:27
+    data 77:1-77:16
+    characterEscape 77:16-77:18
+      escapeMarker 77:16-77:17
+      characterEscapeValue 77:17-77:18
+    data 77:18-77:25
+    characterEscape 77:25-77:27
+      escapeMarker 77:25-77:26
+      characterEscapeValue 77:26-77:27
+lineEnding 77:27-78:1
+lineEndingBlank 78:1-79:1
+atxHeading 79:1-79:19
+  atxHeadingSequence 79:1-79:3
+  whitespace 79:3-79:4
+  atxHeadingText 79:4-79:19
+    data 79:4-79:19
+lineEnding 79:19-80:1
+lineEndingBlank 80:1-81:1
+content 81:1-81:13
+  paragraph 81:1-81:13
+    data 81:1-81:9
+    gfmFootnoteCall 81:9-81:13
+      gfmFootnoteCallLabelMarker 81:9-81:10
+      gfmFootnoteCallMarker 81:10-81:11
+      gfmFootnoteCallString 81:11-81:12
+        data 81:11-81:12
+      gfmFootnoteCallLabelMarker 81:12-81:13
+lineEnding 81:13-82:1
+lineEndingBlank 82:1-83:1
+atxHeading 83:1-83:21
+  atxHeadingSequence 83:1-83:3
+  whitespace 83:3-83:4
+  atxHeadingText 83:4-83:21
+    data 83:4-83:21
+lineEnding 83:21-84:1
+lineEndingBlank 84:1-85:1
+content 85:1-85:20
+  paragraph 85:1-85:20
+    data 85:1-85:8
+    data 85:8-85:9
+    data 85:9-85:20
+lineEnding 85:20-86:1
+lineEndingBlank 86:1-87:1
+atxHeading 87:1-87:44
+  atxHeadingSequence 87:1-87:3
+  whitespace 87:3-87:4
+  atxHeadingText 87:4-87:44
+    data 87:4-87:44
+lineEnding 87:44-88:1
+lineEndingBlank 88:1-89:1
+listUnordered 89:1-95:12
+  listItemPrefix 89:1-89:3
+    listItemMarker 89:1-89:2
+    listItemPrefixWhitespace 89:2-89:3
+  content 89:3-89:31
+    paragraph 89:3-89:31
+      data 89:3-89:4
+      data 89:4-89:31
+  lineEnding 89:31-90:1
+  listItemPrefix 90:1-90:3
+    listItemMarker 90:1-90:2
+    listItemPrefixWhitespace 90:2-90:3
+  content 90:3-90:29
+    paragraph 90:3-90:29
+      data 90:3-90:4
+      data 90:4-90:29
+  lineEnding 90:29-91:1
+  lineEndingBlank 91:1-92:1
+  listItemPrefix 92:1-92:3
+    listItemMarker 92:1-92:2
+    listItemPrefixWhitespace 92:2-92:3
+  content 92:3-92:12
+    paragraph 92:3-92:12
+      data 92:3-92:4
+      data 92:4-92:12
+  lineEnding 92:12-93:1
+  listItemIndent 93:1-93:3
+  listUnordered 93:3-94:16
+    listItemPrefix 93:3-93:5
+      listItemMarker 93:3-93:4
+      listItemPrefixWhitespace 93:4-93:5
+    content 93:5-93:13
+      paragraph 93:5-93:13
+        data 93:5-93:6
+        data 93:6-93:13
+    lineEnding 93:13-94:1
+    listItemIndent 94:1-94:3
+    listItemPrefix 94:3-94:5
+      listItemMarker 94:3-94:4
+      listItemPrefixWhitespace 94:4-94:5
+    content 94:5-94:16
+      paragraph 94:5-94:16
+        data 94:5-94:6
+        data 94:6-94:16
+  lineEnding 94:16-95:1
+  listItemPrefix 95:1-95:3
+    listItemMarker 95:1-95:2
+    listItemPrefixWhitespace 95:2-95:3
+  content 95:3-95:12
+    paragraph 95:3-95:12
+      data 95:3-95:4
+      data 95:4-95:12
+lineEnding 95:12-96:1
+lineEndingBlank 96:1-97:1
+atxHeading 97:1-97:16
+  atxHeadingSequence 97:1-97:3
+  whitespace 97:3-97:4
+  atxHeadingText 97:4-97:16
+    data 97:4-97:16
+lineEnding 97:16-98:1
+lineEndingBlank 98:1-99:1
+content 99:1-115:41
+  definition 99:1-99:35
+    definitionLabel 99:1-99:8
+      definitionLabelMarker 99:1-99:2
+      definitionLabelString 99:2-99:7
+        data 99:2-99:7
+      definitionLabelMarker 99:7-99:8
+    definitionMarker 99:8-99:9
+    lineSuffix 99:9-99:10
+    definitionDestination 99:10-99:35
+      definitionDestinationRaw 99:10-99:35
+        definitionDestinationString 99:10-99:35
+          data 99:10-99:35
+  lineEnding 99:35-100:1
+  definition 100:1-100:37
+    definitionLabel 100:1-100:9
+      definitionLabelMarker 100:1-100:2
+      definitionLabelString 100:2-100:8
+        data 100:2-100:8
+      definitionLabelMarker 100:8-100:9
+    definitionMarker 100:9-100:10
+    lineSuffix 100:10-100:11
+    definitionDestination 100:11-100:37
+      definitionDestinationRaw 100:11-100:37
+        definitionDestinationString 100:11-100:37
+          data 100:11-100:37
+  lineEnding 100:37-101:1
+  definition 101:1-101:37
+    definitionLabel 101:1-101:9
+      definitionLabelMarker 101:1-101:2
+      definitionLabelString 101:2-101:8
+        data 101:2-101:8
+      definitionLabelMarker 101:8-101:9
+    definitionMarker 101:9-101:10
+    lineSuffix 101:10-101:11
+    definitionDestination 101:11-101:37
+      definitionDestinationRaw 101:11-101:37
+        definitionDestinationString 101:11-101:37
+          data 101:11-101:37
+  lineEnding 101:37-102:1
+  definition 102:1-102:37
+    definitionLabel 102:1-102:9
+      definitionLabelMarker 102:1-102:2
+      definitionLabelString 102:2-102:8
+        data 102:2-102:8
+      definitionLabelMarker 102:8-102:9
+    definitionMarker 102:9-102:10
+    lineSuffix 102:10-102:11
+    definitionDestination 102:11-102:37
+      definitionDestinationRaw 102:11-102:37
+        definitionDestinationString 102:11-102:37
+          data 102:11-102:37
+  lineEnding 102:37-103:1
+  definition 103:1-103:37
+    definitionLabel 103:1-103:9
+      definitionLabelMarker 103:1-103:2
+      definitionLabelString 103:2-103:8
+        data 103:2-103:8
+      definitionLabelMarker 103:8-103:9
+    definitionMarker 103:9-103:10
+    lineSuffix 103:10-103:11
+    definitionDestination 103:11-103:37
+      definitionDestinationRaw 103:11-103:37
+        definitionDestinationString 103:11-103:37
+          data 103:11-103:37
+  lineEnding 103:37-104:1
+  definition 104:1-104:37
+    definitionLabel 104:1-104:9
+      definitionLabelMarker 104:1-104:2
+      definitionLabelString 104:2-104:8
+        data 104:2-104:8
+      definitionLabelMarker 104:8-104:9
+    definitionMarker 104:9-104:10
+    lineSuffix 104:10-104:11
+    definitionDestination 104:11-104:37
+      definitionDestinationRaw 104:11-104:37
+        definitionDestinationString 104:11-104:37
+          data 104:11-104:37
+  lineEnding 104:37-105:1
+  definition 105:1-105:37
+    definitionLabel 105:1-105:9
+      definitionLabelMarker 105:1-105:2
+      definitionLabelString 105:2-105:8
+        data 105:2-105:8
+      definitionLabelMarker 105:8-105:9
+    definitionMarker 105:9-105:10
+    lineSuffix 105:10-105:11
+    definitionDestination 105:11-105:37
+      definitionDestinationRaw 105:11-105:37
+        definitionDestinationString 105:11-105:37
+          data 105:11-105:37
+  lineEnding 105:37-106:1
+  definition 106:1-106:37
+    definitionLabel 106:1-106:9
+      definitionLabelMarker 106:1-106:2
+      definitionLabelString 106:2-106:8
+        data 106:2-106:8
+      definitionLabelMarker 106:8-106:9
+    definitionMarker 106:9-106:10
+    lineSuffix 106:10-106:11
+    definitionDestination 106:11-106:37
+      definitionDestinationRaw 106:11-106:37
+        definitionDestinationString 106:11-106:37
+          data 106:11-106:37
+  lineEnding 106:37-107:1
+  definition 107:1-107:37
+    definitionLabel 107:1-107:9
+      definitionLabelMarker 107:1-107:2
+      definitionLabelString 107:2-107:8
+        data 107:2-107:8
+      definitionLabelMarker 107:8-107:9
+    definitionMarker 107:9-107:10
+    lineSuffix 107:10-107:11
+    definitionDestination 107:11-107:37
+      definitionDestinationRaw 107:11-107:37
+        definitionDestinationString 107:11-107:37
+          data 107:11-107:37
+  lineEnding 107:37-108:1
+  definition 108:1-108:37
+    definitionLabel 108:1-108:9
+      definitionLabelMarker 108:1-108:2
+      definitionLabelString 108:2-108:8
+        data 108:2-108:8
+      definitionLabelMarker 108:8-108:9
+    definitionMarker 108:9-108:10
+    lineSuffix 108:10-108:11
+    definitionDestination 108:11-108:37
+      definitionDestinationRaw 108:11-108:37
+        definitionDestinationString 108:11-108:37
+          data 108:11-108:37
+  lineEnding 108:37-109:1
+  definition 109:1-109:35
+    definitionLabel 109:1-109:9
+      definitionLabelMarker 109:1-109:2
+      definitionLabelString 109:2-109:8
+        data 109:2-109:8
+      definitionLabelMarker 109:8-109:9
+    definitionMarker 109:9-109:10
+    lineSuffix 109:10-109:11
+    definitionDestination 109:11-109:35
+      definitionDestinationRaw 109:11-109:35
+        definitionDestinationString 109:11-109:35
+          data 109:11-109:35
+  lineEnding 109:35-110:1
+  definition 110:1-110:35
+    definitionLabel 110:1-110:8
+      definitionLabelMarker 110:1-110:2
+      definitionLabelString 110:2-110:7
+        data 110:2-110:7
+      definitionLabelMarker 110:7-110:8
+    definitionMarker 110:8-110:9
+    lineSuffix 110:9-110:10
+    definitionDestination 110:10-110:35
+      definitionDestinationRaw 110:10-110:35
+        definitionDestinationString 110:10-110:35
+          data 110:10-110:35
+  lineEnding 110:35-111:1
+  definition 111:1-111:39
+    definitionLabel 111:1-111:10
+      definitionLabelMarker 111:1-111:2
+      definitionLabelString 111:2-111:9
+        data 111:2-111:9
+      definitionLabelMarker 111:9-111:10
+    definitionMarker 111:10-111:11
+    lineSuffix 111:11-111:12
+    definitionDestination 111:12-111:39
+      definitionDestinationRaw 111:12-111:39
+        definitionDestinationString 111:12-111:39
+          data 111:12-111:39
+  lineEnding 111:39-112:1
+  definition 112:1-112:39
+    definitionLabel 112:1-112:10
+      definitionLabelMarker 112:1-112:2
+      definitionLabelString 112:2-112:9
+        data 112:2-112:9
+      definitionLabelMarker 112:9-112:10
+    definitionMarker 112:10-112:11
+    lineSuffix 112:11-112:12
+    definitionDestination 112:12-112:39
+      definitionDestinationRaw 112:12-112:39
+        definitionDestinationString 112:12-112:39
+          data 112:12-112:39
+  lineEnding 112:39-113:1
+  definition 113:1-113:39
+    definitionLabel 113:1-113:10
+      definitionLabelMarker 113:1-113:2
+      definitionLabelString 113:2-113:9
+        data 113:2-113:9
+      definitionLabelMarker 113:9-113:10
+    definitionMarker 113:10-113:11
+    lineSuffix 113:11-113:12
+    definitionDestination 113:12-113:39
+      definitionDestinationRaw 113:12-113:39
+        definitionDestinationString 113:12-113:39
+          data 113:12-113:39
+  lineEnding 113:39-114:1
+  definition 114:1-114:39
+    definitionLabel 114:1-114:10
+      definitionLabelMarker 114:1-114:2
+      definitionLabelString 114:2-114:9
+        data 114:2-114:9
+      definitionLabelMarker 114:9-114:10
+    definitionMarker 114:10-114:11
+    lineSuffix 114:11-114:12
+    definitionDestination 114:12-114:39
+      definitionDestinationRaw 114:12-114:39
+        definitionDestinationString 114:12-114:39
+          data 114:12-114:39
+  lineEnding 114:39-115:1
+  definition 115:1-115:41
+    definitionLabel 115:1-115:11
+      definitionLabelMarker 115:1-115:2
+      definitionLabelString 115:2-115:10
+        data 115:2-115:10
+      definitionLabelMarker 115:10-115:11
+    definitionMarker 115:11-115:12
+    lineSuffix 115:12-115:13
+    definitionDestination 115:13-115:41
+      definitionDestinationRaw 115:13-115:41
+        definitionDestinationString 115:13-115:41
+          data 115:13-115:41
+lineEnding 115:41-116:1
+gfmFootnoteDefinition 116:1-116:43
+  gfmFootnoteDefinitionLabel 116:1-116:5
+    gfmFootnoteDefinitionLabelMarker 116:1-116:2
+    gfmFootnoteDefinitionMarker 116:2-116:3
+    gfmFootnoteDefinitionLabelString 116:3-116:4
+      data 116:3-116:4
+    gfmFootnoteDefinitionLabelMarker 116:4-116:5
+  definitionMarker 116:5-116:6
+  gfmFootnoteDefinitionWhitespace 116:6-116:7
+  content 116:7-116:43
+    paragraph 116:7-116:43
+      literalAutolink 116:7-116:35
+        literalAutolinkHttp 116:7-116:35
+      data 116:35-116:43
+lineEnding 116:43-117:1
+lineEndingBlank 117:1-118:1
+htmlFlow 118:1-122:6
+  htmlFlowData 118:1-118:35
+  lineEnding 118:35-119:1
+  htmlFlowData 119:1-119:30
+  lineEnding 119:30-120:1
+  htmlFlowData 120:1-120:28
+  lineEnding 120:28-121:1
+  htmlFlowData 121:1-121:4
+  lineEnding 121:4-122:1
+  htmlFlowData 122:1-122:6
+lineEnding 122:6-123:1
+undefinedReferenceShortcut 9:20-9:29
+  undefinedReference 9:20-9:29
+    data 9:21-9:28
+undefinedReferenceShortcut 31:10-31:19
+  undefinedReference 31:10-31:19
+    data 31:11-31:18
+undefinedReferenceShortcut 33:26-33:35
+  undefinedReference 33:26-33:35
+    data 33:27-33:34
+undefinedReferenceShortcut 67:10-67:20
+  undefinedReference 67:10-67:20
+    data 67:12-67:19
+undefinedReferenceShortcut 69:26-69:36
+  undefinedReference 69:26-69:36
+    data 69:28-69:35
+undefinedReferenceShortcut 85:8-85:12
+  undefinedReference 85:8-85:12
+    data 85:9-85:10
+    data 85:10-85:11
+undefinedReferenceShortcut 90:3-90:6
+  undefinedReference 90:3-90:6
+    data 90:4-90:5
+undefinedReferenceShortcut 92:3-92:6
+  undefinedReference 92:3-92:6
+    data 92:4-92:5
+undefinedReferenceShortcut 94:5-94:8
+  undefinedReference 94:5-94:8
+    data 94:6-94:7

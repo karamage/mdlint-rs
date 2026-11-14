@@ -1,0 +1,25 @@
+{
+ "errors": [
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "---\nlayout: post\ntitle: Title with ---\ntags: front matter\n---\n## Heading\n\n---\n\n Hard tab {MD010}\n"
+}

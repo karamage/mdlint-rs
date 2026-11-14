@@ -1,0 +1,59 @@
+{
+ "errors": [
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+   "errorContext": null,
+   "errorRange": [
+    20,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has extra space to the left for style \"compact\"",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD060",
+    "table-column-style"
+   ],
+   "ruleDescription": "Table column style",
+   "errorDetail": "Table pipe has space to the left for style \"tight\"",
+   "errorContext": null,
+   "errorRange": [
+    9,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Table Column Style - Emoji\n\n## Aligned\n\n| Response | Emoji |\n| -------- | ----- |\n| Yes      | ✅    |\n| No       | ❎    |\n| Oops     | ❌     |\n\n{MD060:-2}\n\n## Compact\n\n| Response | Emoji |\n| --- | --- |\n| Yes | ✅ |\n| No | ❎ |\n| Oops | ❌ |\n\n{MD060:-2}\n\n## Tight\n\n|Response|Emoji|\n|---|---|\n|Yes|✅|\n|No|❎|\n|Oops|❌|\n\n{MD060:-2}\n"
+}

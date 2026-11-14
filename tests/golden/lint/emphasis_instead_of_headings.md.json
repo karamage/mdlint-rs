@@ -1,0 +1,163 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD036",
+    "no-emphasis-as-heading"
+   ],
+   "ruleDescription": "Emphasis used instead of a heading",
+   "errorDetail": null,
+   "errorContext": "Section 1: the first section {...",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD036",
+    "no-emphasis-as-heading"
+   ],
+   "ruleDescription": "Emphasis used instead of a heading",
+   "errorDetail": null,
+   "errorContext": "Section 1.1: another section {...",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD036",
+    "no-emphasis-as-heading"
+   ],
+   "ruleDescription": "Emphasis used instead of a heading",
+   "errorDetail": null,
+   "errorContext": "Section 2: yet more sections {...",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD036",
+    "no-emphasis-as-heading"
+   ],
+   "ruleDescription": "Emphasis used instead of a heading",
+   "errorDetail": null,
+   "errorContext": "Section 3: oh no more sections...",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 48,
+   "ruleNames": [
+    "MD036",
+    "no-emphasis-as-heading"
+   ],
+   "ruleDescription": "Emphasis used instead of a heading",
+   "errorDetail": null,
+   "errorContext": "Section 4: emphasis as heading...",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 52,
+   "ruleNames": [
+    "MD036",
+    "no-emphasis-as-heading"
+   ],
+   "ruleDescription": "Emphasis used instead of a heading",
+   "errorDetail": null,
+   "errorContext": "Section 5: emphasis as heading...",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    48,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 48,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 2,
+    "insertText": "**"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    47,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 47,
+    "deleteCount": 2,
+    "insertText": "**"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# emphasis_instead_of_headings\n\n**Section 1: the first section {MD036}**\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor\nincididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis\nnostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.\nDuis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore\neu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt\nin culpa qui officia deserunt mollit anim id est laborum.\n\n**Section 1.1: another section {MD036} {MD050}**\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor\nincididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis\nnostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.\nDuis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore\neu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt\nin culpa qui officia deserunt mollit anim id est laborum.\n\n*Section 2: yet more sections {MD036}*\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor\nincididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis\nnostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.\nDuis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore\neu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt\nin culpa qui officia deserunt mollit anim id est laborum.\n\n*Section 3: oh no more sections {MD036} {MD049}*\n\nThis is a normal paragraph\n**that just happens to have emphasized text in**\neven though the emphasized text is on its own line.\n\nThis is another **normal** paragraph with some text in it. This also should\nnot trigger the rule.\n\n**This is an entire paragraph that has been emphasized, and shouldn't be\ndetected as a heading because it's on multiple lines**\n\n**This also shouldn't be detected as a heading as it ends in punctuation.**\n\n**This shouldn't be detected as a heading as it ends in full-width punctuation。**\n\n**[This as well since it is a link](https://example.com)**\n\n*Section 4: emphasis as heading {MD036}* <!-- comment -->\n\nEmphasis as heading followed by an HTML comment\n\n<!-- comment --> __Section 5: emphasis as heading {MD036}__\n\nEmphasis as heading following an HTML comment\n\n*Section 6: emphasis <!-- comment --> as non-heading*\n\nEmbedded HTML comments are unusual and cause the emphasis to be ignored/allowed\n"
+}

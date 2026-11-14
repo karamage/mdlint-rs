@@ -1,0 +1,32 @@
+{
+ "errors": [
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD001",
+    "heading-increment"
+   ],
+   "ruleDescription": "Heading levels should only increment by one level at a time",
+   "errorDetail": "Expected: h2; Actual: h3",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD025",
+    "single-title",
+    "single-h1"
+   ],
+   "ruleDescription": "Multiple top-level headings in the same document",
+   "errorDetail": null,
+   "errorContext": "heading1 {MD025}",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "---\nlayout: post\ntitle: Hello World!\ncategory: Meta\ntags:\n- tag\n- another tag\n- one more tag\nurl: https://example.com\nexcerpt: Hello World! Vestibulum imperdiet adipiscing arcu, quis aliquam dolor condimentum dapibus. Aliquam fermentum leo aliquet quam volutpat et molestie mauris mattis. Suspendisse semper consequat velit in suscipit.\n---\n# heading1 {MD025}\n\nThis is just a sample post.\n\n### offending heading3 {MD001}\n"
+}

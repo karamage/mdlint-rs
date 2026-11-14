@@ -1,0 +1,18 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD043",
+    "required-headings"
+   ],
+   "ruleDescription": "Required heading structure",
+   "errorDetail": "Expected: % [a-zA-Z]+; Actual: ## Subheading {MD043}",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading\n\n## Subheading {MD043}\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"% [a-zA-Z]+\",\n      \"% [a-zA-Z]+\"\n    ]\n  }\n} -->\n"
+}

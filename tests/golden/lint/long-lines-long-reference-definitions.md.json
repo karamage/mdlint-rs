@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Long Lines Long Reference Definitions\n\n[Link][short-reference-definition]\n\n[Link][long-reference-definition]\n\n[Link][long-reference-definition-split]\n\n![Image][long-reference-definition-image]\n\n[short-reference-definition]: https://example.com/short\n[long-reference-definition]: https://example.com/long/long/long/long/long/long/long/long/long/long/long/long/long\n[long-reference-definition-split]:\n  https://example.com/long/long/long/long/long/long/long/long/long/long/long/long/long/long\n[long-reference-definition-image]: https://example.com/long/long/long/long/long/long/long/long/long/long/long/long/long/image\n<!-- markdownlint-disable-next-line link-image-reference-definitions -->\n[long-reference-definition]: https://example.com/long/long/long/long/long/long/long/long/long/long/long/long/long\n\n<!-- markdownlint-disable-file descriptive-link-text -->"
+}

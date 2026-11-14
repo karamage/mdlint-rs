@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Descriptive Link Text Empty Config\n\n[Learn more](https://example.com/images/about) about us.\n\n[Click here](https://example.com/dir/file.txt).\n\nGo to this [link](https://example.com/second).\n\n<!-- markdownlint-configure-file {\n  \"descriptive-link-text\": {\n    \"prohibited_texts\": []\n  }\n} -->\n"
+}

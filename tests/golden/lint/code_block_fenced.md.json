@@ -1,0 +1,31 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: fenced; Actual: indented",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: fenced; Actual: indented",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# code_block_fenced\n\nThis is text.\n\n    This is a {MD046}\n    code block.\n\nAnd here is more text\n\n```text\nThis is a code block that won't trigger.\n```\n\nBut we'll do another:\n\n    And this {MD046}\n    will.\n\nFinal text is here\n\n<!-- markdownlint-configure-file {\n  \"code-block-style\": {\n    \"style\": \"fenced\"\n  }\n} -->\n"
+}

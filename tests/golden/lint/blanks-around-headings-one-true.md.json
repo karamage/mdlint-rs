@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "\n# Blanks Around Headings One True\n\n## Subheading\n\nText\n\n<!-- markdownlint-configure-file {\n  \"blanks-around-headings\": {\n    \"include_front_matter\": true\n  }\n} -->\n"
+}

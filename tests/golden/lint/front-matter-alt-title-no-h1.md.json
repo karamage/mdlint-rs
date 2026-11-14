@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "---\nalternate=\"Welcome to Jekyll!\"\n---\nFront matter from [Jekyll documentation](https://jekyllrb.com/docs/posts/#a-typical-post).\n\n<!-- markdownlint-configure-file {\n  \"line-length\": false,\n  \"first-line-heading\": {\n    \"front_matter_title\": \"^\\\\s*alternate=\"\n  }\n} -->\n"
+}

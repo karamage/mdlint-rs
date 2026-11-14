@@ -1,0 +1,77 @@
+atxHeading 1:1-1:21
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:21
+    data 1:3-1:21
+lineEnding 1:21-2:1
+lineEndingBlank 2:1-3:1
+content 3:1-3:5
+  paragraph 3:1-3:5
+    data 3:1-3:5
+lineEnding 3:5-4:1
+lineEndingBlank 4:1-5:1
+codeFenced 5:1-7:4
+  codeFencedFence 5:1-5:6
+    codeFencedFenceSequence 5:1-5:4
+    codeFencedFenceInfo 5:4-5:6
+      data 5:4-5:6
+  lineEnding 5:6-6:1
+  codeFlowValue 6:1-6:8
+  lineEnding 6:8-7:1
+  codeFencedFence 7:1-7:4
+    codeFencedFenceSequence 7:1-7:4
+lineEnding 7:4-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-9:5
+  paragraph 9:1-9:5
+    data 9:1-9:5
+lineEnding 9:5-10:1
+lineEndingBlank 10:1-11:1
+listOrdered 11:1-21:7
+  listItemPrefix 11:1-11:4
+    listItemValue 11:1-11:2
+    listItemMarker 11:2-11:3
+    listItemPrefixWhitespace 11:3-11:4
+  content 11:4-11:8
+    paragraph 11:4-11:8
+      data 11:4-11:8
+  lineEnding 11:8-12:1
+  lineEndingBlank 12:1-13:1
+  listItemIndent 13:1-13:4
+  codeFenced 13:4-15:7
+    codeFencedFence 13:4-13:9
+      codeFencedFenceSequence 13:4-13:7
+      codeFencedFenceInfo 13:7-13:9
+        data 13:7-13:9
+    lineEnding 13:9-14:4
+    listItemIndent 14:1-14:4
+    codeFlowValue 14:4-14:11
+    lineEnding 14:11-15:4
+    listItemIndent 15:1-15:4
+    codeFencedFence 15:4-15:7
+      codeFencedFenceSequence 15:4-15:7
+  lineEnding 15:7-16:1
+  lineEndingBlank 16:1-17:1
+  listItemPrefix 17:1-17:4
+    listItemValue 17:1-17:2
+    listItemMarker 17:2-17:3
+    listItemPrefixWhitespace 17:3-17:4
+  content 17:4-17:8
+    paragraph 17:4-17:8
+      data 17:4-17:8
+  lineEnding 17:8-18:1
+  lineEndingBlank 18:1-19:1
+  listItemIndent 19:1-19:4
+  codeFenced 19:4-21:7
+    codeFencedFence 19:4-19:9
+      codeFencedFenceSequence 19:4-19:7
+      codeFencedFenceInfo 19:7-19:9
+        data 19:7-19:9
+    lineEnding 19:9-20:4
+    listItemIndent 20:1-20:4
+    codeFlowValue 20:4-20:11
+    lineEnding 20:11-21:4
+    listItemIndent 21:1-21:4
+    codeFencedFence 21:4-21:7
+      codeFencedFenceSequence 21:4-21:7
+lineEnding 21:7-22:1

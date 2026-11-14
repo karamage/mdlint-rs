@@ -1,0 +1,239 @@
+{
+ "errors": [
+  {
+   "lineNumber": 186,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/footnote",
+   "errorRange": [
+    7,
+    28
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 28,
+    "insertText": "<https://example.com/footnote>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 72,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"missing\"",
+   "errorContext": "[text][missing]",
+   "errorRange": [
+    16,
+    15
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 74,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"missing\"",
+   "errorContext": "[text][missing]",
+   "errorRange": [
+    36,
+    15
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 76,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"missing label\"",
+   "errorContext": "[text][missing",
+   "errorRange": [
+    35,
+    14
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 79,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"missing\"",
+   "errorContext": "[text][missing]",
+   "errorRange": [
+    32,
+    15
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 125,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"missing\"",
+   "errorContext": "![text][missing]",
+   "errorRange": [
+    13,
+    16
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 127,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"missing\"",
+   "errorContext": "![text][missing]",
+   "errorRange": [
+    17,
+    16
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 222,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"missing\"",
+   "errorContext": "[![text][image]][missing]",
+   "errorRange": [
+    21,
+    25
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 236,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"hidden\"",
+   "errorContext": "[hidden][]",
+   "errorRange": [
+    19,
+    10
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 198,
+   "ruleNames": [
+    "MD053",
+    "link-image-reference-definitions"
+   ],
+   "ruleDescription": "Link and image reference definitions should be needed",
+   "errorDetail": "Duplicate link or image reference definition: \"label\"",
+   "errorContext": "[label]: {MD053}",
+   "errorRange": [
+    1,
+    16
+   ],
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 200,
+   "ruleNames": [
+    "MD053",
+    "link-image-reference-definitions"
+   ],
+   "ruleDescription": "Link and image reference definitions should be needed",
+   "errorDetail": "Unused link or image reference definition: \"unused\"",
+   "errorContext": "[unused]: {MD053}",
+   "errorRange": [
+    1,
+    17
+   ],
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 202,
+   "ruleNames": [
+    "MD053",
+    "link-image-reference-definitions"
+   ],
+   "ruleDescription": "Link and image reference definitions should be needed",
+   "errorDetail": "Unused link or image reference definition: \"^3\"",
+   "errorContext": "[^3]: {MD053}",
+   "errorRange": [
+    1,
+    13
+   ],
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 206,
+   "ruleNames": [
+    "MD053",
+    "link-image-reference-definitions"
+   ],
+   "ruleDescription": "Link and image reference definitions should be needed",
+   "errorDetail": "Unused link or image reference definition: \"duplicate unused multi-line label {md053}\"",
+   "errorContext": "[Duplicate unused multi-line l...",
+   "errorRange": [
+    1,
+    44
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 209,
+   "ruleNames": [
+    "MD053",
+    "link-image-reference-definitions"
+   ],
+   "ruleDescription": "Link and image reference definitions should be needed",
+   "errorDetail": "Duplicate link or image reference definition: \"duplicate unused multi-line label {md053}\"",
+   "errorContext": "[Duplicate unused multi-line l...",
+   "errorRange": [
+    1,
+    44
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Reference Links and Images\n\n## Valid Links\n\nFull reference link: [text][label]\n\nCollapsed reference link: [label][]\n\nShortcut reference link: [label]\n\nSame line: [text][label] [label][] [label]\n\nMixed case: [TEXT][LABEL] [LABEL][] [LABEL]\n\nWith spaces: [text][label with spaces] [text][ label  with spaces ]\n\nWith nested brackets: [t[ex]t][label]\n\nWith inline content: [*text*][label]\n\nWith inline code span: [`code`][label]\n\nShortcut inline code span: [`code`]\n\nMulti-line full text: [multi\nline][multi line full text]\n\nMulti-line full label: [text][multi\nline full label]\n\nMulti-line collapsed label: [multi\nline collapsed label][]\n\nMulti-line shortcut label: [multi line\nshortcut label]\n\n> Multi-line full text: [multi\n> line][blockquote multi line full text]\n>\n> Multi-line full label: [text][blockquote multi\n> line full label]\n>\n> Multi-line collapsed label: [blockquote multi\n> line collapsed label][]\n>\n> Multi-line shortcut label: [blockquote multi line\n> shortcut label]\n>\n> > Multi-line shortcut label: [blockquote blockquote\n> > multi line shortcut label]\n\nDedicated line:\n[text][label]\n\nDedicated line with trailing colon:\n[text][label]:\n\nShortcut ending in colon: [colon]:\n\nUse of multi-line label: [multi-line-label][]\n\nUse of link in label: [link-in-label][]\n\nStandard link: [text](https://example.com/standard)\n\nWrapped in brackets: [[text][unique0]] [[unique1][]] [[unique2]]\n\n[Embedded [text][unique3] in [unique4][] brackets [unique5]]\n\n## Invalid Links\n\nMissing label: [text][missing] {MD052}\n\nMixed valid/invalid: [text][label] [text][missing] {MD052}\n\nMissing multi-line label {MD052}: [text][missing\nlabel]\n\n> Missing label in blockquote: [text][missing] {MD052}\n\n## Non-Links\n\nSpace: [text] [wrong]\n\nEmpty: [text][ ]\n\nCode span: `[wrong]`\n\nCode span: `[wrong][]`\n\nCode span: `[text][wrong]`\n\nCode span: `[[wrong]]`\n\nCode span: `[[wrong][]]`\n\nCode span: `[[text][wrong]]`\n\nEscaped left text: \\[text][wrong]\n\nEscaped right text: [text\\][wrong]\n\nEscaped left label: [text]\\[wrong]\n\nEscaped right label: [text][wrong\\]\n\n## Valid Images\n\nFull style: ![text][image0]\n\nCollapsed style: ![image1][]\n\nShortcut style: ![image2]\n\nImage in link: [![text][image3]](link) [![image4][]](link) [![image5]](link)\n\nImage in shortcut link: [![text][image6]][unique6] [![image7][]][unique7] [![image8]][unique8]\n\nWrapped in brackets: [![text][unique9]]\n\nEmbedded [in ![text][unique10] brackets]\n\n## Invalid Images\n\nImage only: ![text][missing] {MD052}\n\nImage in link: [![text][missing]][label] {MD052}\n\n## Non-Images\n\nEscaped left text: !\\[text][wrong]\n\nEscaped right text: ![text\\][wrong]\n\nEscaped left label: ![text]\\[wrong]\n\nEscaped right label: ![text][wrong\\]\n\n## Valid Footnotes\n\nFootnote[^1]\n\n## Invalid Footnotes\n\nMissing[^2]\n\n## Valid Labels\n\n[label]: https://example.com/label\n[ label with  spaces ]: https://example.com/label-with-spaces\n[image]:https://example.com/image\n[image0]: https://example.com/image0\n[image1]: https://example.com/image1\n[image2]: https://example.com/image2\n[image3]: https://example.com/image3\n[image4]: https://example.com/image4\n[image5]: https://example.com/image5\n[image6]: https://example.com/image6\n[image7]: https://example.com/image7\n[image8]: https://example.com/image8\n[`code`]: https://example.com/code\n[multi line full text]: https://example.com/multi-line-full-text\n[multi line full label]: https://example.com/multi-line-full-label\n[multi line collapsed label]: https://example.com/multi-line-collapsed-label\n[multi line shortcut label]: https://example.com/multi-line-shortcut-label\n[blockquote multi line full text]: https://example.com/blockquote-multi-line-full-text\n[blockquote multi line full label]: https://example.com/blockquote-multi-line-full-label\n[blockquote multi line collapsed label]: https://example.com/blockquote-multi-line-collapsed-label\n[blockquote multi line shortcut label]: https://example.com/blockquote-multi-line-shortcut-label\n[blockquote blockquote multi line shortcut label]: https://example.com/blockquote-blockquote-multi-line-shortcut-label\n[colon]: https://example.com/colon\n[multi-line-label]:\nhttps://example.com/multi-line-label\n[link-in-label]: https://example.com/path?[brackets][]\n[unique0]: https://example.com/unique0\n[unique1]: https://example.com/unique1\n[unique2]: https://example.com/unique2\n[unique3]: https://example.com/unique3\n[unique4]: https://example.com/unique4\n[unique5]: https://example.com/unique5\n[unique6]: https://example.com/unique6\n[unique7]: https://example.com/unique7\n[unique8]: https://example.com/unique8\n[unique9]: https://example.com/unique9\n[unique10]: https://example.com/unique10\n[^1]: <https://example.com/footnote> {MD034}\n\n## Ignored Labels\n\n[//]: # (This is a technique for putting comments in Markdown)\n\n[//]: <> (Here is another variant)\n\n## Invalid Labels\n\nDuplicate/unused:\n\n[blank-line-filler-0]: https://example.com\n[blank-line-filler-1]: https://example.com\n\n[blank-line-filler-0][] [blank-line-filler-1][]\n\n[Duplicate unused multi-line label {MD053}]:\nhttps://example.com/duplicate-unused-multi-line-label\n\n[Duplicate unused multi-line label {MD053}]:\nhttps://example.com/duplicate-unused-multi-line-label\n\n\\[Escaped left]: text\n\n[Escaped right\\]: text\n\n## Valid Links and Images after Labels\n\nLink and image: [text][label] [![text][image]][label]\n\n## More Invalid Links and Images after Labels\n\nBad link with image [![text][image]][missing] {MD052}\n\n## Shortcut One-Way Handling\n\nValidates the label: [shortcut]\n\n[shortcut]: https://example.com/shortcut\n\nNot flagged due to ambiguity: [ignored]\n\n## Open Bracket Pairs\n\nUnmatched [ in text\n\nHidden reference: [hidden][] {MD052}\n\n## Link references inside reference definitions\n\nText with a [^footnote] in it\n\n[^footnote]: Footnote with an [embedded-reference][] in it\n\n[embedded-reference]: https://example.com/embedded-reference\n\n## GitHub Flavored Markdown Task List Items\n\n- [ ] Unchecked task list item\n- [x] Checked task list item\n"
+}

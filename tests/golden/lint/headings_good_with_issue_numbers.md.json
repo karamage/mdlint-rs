@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Heading 1\n\n## Heading 2\n\nSee the following issues:\n\n* #1234\n* #5678 (and related)\n  * #5678\n  * #9101\n\n## Heading 3\n"
+}

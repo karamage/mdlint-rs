@@ -1,0 +1,185 @@
+{
+ "errors": [
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD011",
+    "no-reversed-links"
+   ],
+   "ruleDescription": "Reversed link syntax",
+   "errorDetail": "(link)[https://example.com]",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    27
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 27,
+    "insertText": "[link](https://example.com)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD033",
+    "no-inline-html"
+   ],
+   "ruleDescription": "Inline HTML",
+   "errorDetail": "Element: hr",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com",
+   "errorRange": [
+    3,
+    19
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 19,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "* e",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD037",
+    "no-space-in-emphasis"
+   ],
+   "ruleDescription": "Spaces inside emphasis markers",
+   "errorDetail": null,
+   "errorContext": "g __",
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "` code`",
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[link ]",
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD042",
+    "no-empty-links"
+   ],
+   "ruleDescription": "No empty links",
+   "errorDetail": null,
+   "errorContext": "[link]()",
+   "errorRange": [
+    3,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD059",
+    "descriptive-link-text"
+   ],
+   "ruleDescription": "Link text should be descriptive",
+   "errorDetail": null,
+   "errorContext": "[link ]",
+   "errorRange": [
+    4,
+    5
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD059",
+    "descriptive-link-text"
+   ],
+   "ruleDescription": "Link text should be descriptive",
+   "errorDetail": null,
+   "errorContext": "[link]",
+   "errorRange": [
+    4,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Table Content With Issues\n\n| Content                      | Issue           |\n|------------------------------|-----------------|\n| Text                         | N/A             |\n| [link](https://example.com)  | {MD011}         |\n| <hr>                         | {MD033}         |\n| <https://example.com>          | {MD034}         |\n| *emphasis*                  | {MD037}         |\n| __strong__                  | {MD037}         |\n|  `code`                     | {MD038}         |\n| [link](https://example.com) | {MD039} {MD059} |\n| [link]()                     | {MD042} {MD059} |\n"
+}

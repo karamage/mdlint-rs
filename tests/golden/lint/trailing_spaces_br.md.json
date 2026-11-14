@@ -1,0 +1,81 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    46,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 46,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 3",
+   "errorContext": null,
+   "errorRange": [
+    44,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 44,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 4",
+   "errorContext": null,
+   "errorRange": [
+    43,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 43,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# trailing_spaces_br\n\nThis line has a single trailing space {MD009}\nThis line has two trailing spaces and should be allowed  \nThis line has three trailing spaces {MD009}\nThis line has four trailing spaces {MD009}\n\n{MD009:7}\n"
+}

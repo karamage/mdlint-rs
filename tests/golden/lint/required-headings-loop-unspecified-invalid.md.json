@@ -1,0 +1,18 @@
+{
+ "errors": [
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD043",
+    "required-headings"
+   ],
+   "ruleDescription": "Required heading structure",
+   "errorDetail": "Expected: ## Section; Actual: ### Charlie {MD043}",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading\n\n## Section\n\n### Alpha\n\n## Section\n\n### Beta\n\n### Charlie {MD043}\n\n## EOF\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"# Heading\",\n      \"^\",\n      \"## Section\",\n      \"?\",\n      \"^\",\n      \"## EOF\"\n    ]\n  },\n  \"no-duplicate-heading\": false\n} -->\n"
+}

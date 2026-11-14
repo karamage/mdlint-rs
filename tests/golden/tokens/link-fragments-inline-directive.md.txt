@@ -1,0 +1,102 @@
+atxHeading 1:1-1:34
+  atxHeadingSequence 1:1-1:2
+  whitespace 1:2-1:3
+  atxHeadingText 1:3-1:34
+    data 1:3-1:34
+lineEnding 1:34-2:1
+lineEndingBlank 2:1-3:1
+atxHeading 3:1-3:14
+  atxHeadingSequence 3:1-3:3
+  whitespace 3:3-3:4
+  atxHeadingText 3:4-3:14
+    data 3:4-3:14
+lineEnding 3:14-4:1
+lineEndingBlank 4:1-5:1
+content 5:1-5:19
+  paragraph 5:1-5:19
+    link 5:1-5:19
+      label 5:1-5:7
+        labelMarker 5:1-5:2
+        labelText 5:2-5:6
+          data 5:2-5:6
+        labelMarker 5:6-5:7
+      resource 5:7-5:19
+        resourceMarker 5:7-5:8
+        resourceDestination 5:8-5:18
+          resourceDestinationRaw 5:8-5:18
+            resourceDestinationString 5:8-5:18
+              data 5:8-5:18
+        resourceMarker 5:18-5:19
+lineEnding 5:19-6:1
+lineEndingBlank 6:1-7:1
+atxHeading 7:1-7:14
+  atxHeadingSequence 7:1-7:3
+  whitespace 7:3-7:4
+  atxHeadingText 7:4-7:14
+    data 7:4-7:14
+lineEnding 7:14-8:1
+lineEndingBlank 8:1-9:1
+content 9:1-9:20
+  paragraph 9:1-9:20
+    link 9:1-9:20
+      label 9:1-9:8
+        labelMarker 9:1-9:2
+        labelText 9:2-9:7
+          data 9:2-9:7
+        labelMarker 9:7-9:8
+      resource 9:8-9:20
+        resourceMarker 9:8-9:9
+        resourceDestination 9:9-9:19
+          resourceDestinationRaw 9:9-9:19
+            resourceDestinationString 9:9-9:19
+              data 9:9-9:19
+        resourceMarker 9:19-9:20
+lineEnding 9:20-10:1
+lineEndingBlank 10:1-11:1
+atxHeading 11:1-11:19
+  atxHeadingSequence 11:1-11:3
+  whitespace 11:3-11:4
+  atxHeadingText 11:4-11:19
+    data 11:4-11:19
+lineEnding 11:19-12:1
+lineEndingBlank 12:1-13:1
+content 13:1-13:25
+  paragraph 13:1-13:25
+    link 13:1-13:25
+      label 13:1-13:8
+        labelMarker 13:1-13:2
+        labelText 13:2-13:7
+          data 13:2-13:7
+        labelMarker 13:7-13:8
+      resource 13:8-13:25
+        resourceMarker 13:8-13:9
+        resourceDestination 13:9-13:24
+          resourceDestinationRaw 13:9-13:24
+            resourceDestinationString 13:9-13:24
+              data 13:9-13:24
+        resourceMarker 13:24-13:25
+lineEnding 13:25-14:1
+lineEndingBlank 14:1-15:1
+atxHeading 15:1-15:21
+  atxHeadingSequence 15:1-15:3
+  whitespace 15:3-15:4
+  atxHeadingText 15:4-15:21
+    data 15:4-15:21
+lineEnding 15:21-16:1
+lineEndingBlank 16:1-17:1
+content 17:1-17:33
+  paragraph 17:1-17:33
+    link 17:1-17:33
+      label 17:1-17:14
+        labelMarker 17:1-17:2
+        labelText 17:2-17:13
+          data 17:2-17:13
+        labelMarker 17:13-17:14
+      resource 17:14-17:33
+        resourceMarker 17:14-17:15
+        resourceDestination 17:15-17:32
+          resourceDestinationRaw 17:15-17:32
+            resourceDestinationString 17:15-17:32
+              data 17:15-17:32
+        resourceMarker 17:32-17:33
+lineEnding 17:33-18:1

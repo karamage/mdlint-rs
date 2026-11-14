@@ -1,0 +1,37 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 70; Actual: 78",
+   "errorContext": null,
+   "errorRange": [
+    71,
+    8
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 70; Actual: 85",
+   "errorContext": null,
+   "errorRange": [
+    71,
+    15
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Inline Configure File Single Line\n\nNot normally too long of a line, but it is here from an inline config. {MD013}\n\n<!-- markdownlint-configure-file { \"line-length\": { \"line_length\": 70 } } --> {MD013}\n"
+}

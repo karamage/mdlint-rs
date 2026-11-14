@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "<H2>H2 as Top-Level Heading</H2>\n\nText\n\n<!-- markdownlint-configure-file {\n    \"first-line-heading\": {\n        \"level\": 2\n    },\n    \"no-inline-html\": false\n} -->\n"
+}

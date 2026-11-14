@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Proper Names as Substrings\n\nThe proper case is: @aws-control-tower\n\nSimilarly, aws-vault and AWS and @aws-control-tower are all correct.\n\n<!-- markdownlint-configure-file {\n  \"proper-names\": {\n    \"names\": [\n      \"AWS\",\n      \"aws-vault\",\n      \"@aws-control-tower\"\n    ]\n  }\n} -->\n"
+}

@@ -1,0 +1,17 @@
+[package]
+name = "markdownlint"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "A fast Rust port of the markdownlint library"
+
+[dependencies]
+mdl-micromark = { path = "../micromark" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+regex = "1"
+fancy-regex = "0.14"
+unicode-width = "0.2"
+url = "2"
+
+[dev-dependencies]

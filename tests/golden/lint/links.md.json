@@ -1,0 +1,165 @@
+{
+ "errors": [
+  {
+   "lineNumber": 4,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://www.example.com/",
+   "errorRange": [
+    17,
+    24
+   ],
+   "fixInfo": {
+    "editColumn": 17,
+    "deleteCount": 24,
+    "insertText": "<https://www.example.com/>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://www.google.com/",
+   "errorRange": [
+    1,
+    23
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 23,
+    "insertText": "<https://www.google.com/>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 9,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "hTtPs://gOoGlE.cOm/",
+   "errorRange": [
+    1,
+    19
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 19,
+    "insertText": "<hTtPs://gOoGlE.cOm/>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 20,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com",
+   "errorRange": [
+    2,
+    19
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 19,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com}",
+   "errorRange": [
+    2,
+    20
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 20,
+    "insertText": "<https://example.com}>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/",
+   "errorRange": [
+    3,
+    20
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 20,
+    "insertText": "<https://example.com/>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/",
+   "errorRange": [
+    26,
+    20
+   ],
+   "fixInfo": {
+    "editColumn": 26,
+    "deleteCount": 20,
+    "insertText": "<https://example.com/>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com",
+   "errorRange": [
+    43,
+    19
+   ],
+   "fixInfo": {
+    "editColumn": 43,
+    "deleteCount": 19,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Link test\n\nFor more information, please see the\nfollowing page: <https://www.example.com/> {MD034}\nwhich will tell you all you want to know.\n\n<https://www.google.com/> {MD034}\n\n<hTtPs://gOoGlE.cOm/> {MD034}\n\nThis link should be fine: <https://www.google.com/>\n\nThe following are allowed to avoid conflicts with MD011/no-reversed-links:\n\n[https://example.com]\n[https://example.com/search?query=text]\n\nOther enclosures are not allowed:\n\n(<https://example.com>) {MD034}\n{<https://example.com}> {MD034}\n\nDuplicate links in tables should be handled:\n\n| Link                 | Same Link            | Violation |\n|----------------------|----------------------|-----------|\n| <https://example.com/> | <https://example.com/> | {MD034}   |\n\nThis is not a bare URL: [text [undefined] text](https://example.com).\nThis is a bare URL: [text [defined] text](<https://example.com>). {MD034}\n\n[defined]: https://example.com\n"
+}

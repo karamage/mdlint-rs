@@ -1,0 +1,14 @@
+lineEndingBlank 1:1-2:1
+atxHeading 2:1-2:12
+  atxHeadingSequence 2:1-2:2
+  whitespace 2:2-2:3
+  atxHeadingText 2:3-2:12
+    data 2:3-2:12
+lineEnding 2:12-3:1
+lineEndingBlank 3:1-4:1
+atxHeading 4:1-4:20
+  atxHeadingSequence 4:1-4:2
+  whitespace 4:2-4:3
+  atxHeadingText 4:3-4:20
+    data 4:3-4:20
+lineEnding 4:20-5:1

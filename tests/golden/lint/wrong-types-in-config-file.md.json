@@ -1,0 +1,21 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 107",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    27
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Wrong Types in Config File\n\nLong line long line long line long line long line long line long line long line long line long line {MD013}\n\n<!-- markdownlint-configure-file {\n  \"heading-style\": {\n    \"style\": 0\n  },\n  \"ul-style\": {\n    \"style\": 0\n  },\n  \"ul-indent\": {\n    \"indent\": \"2\",\n    \"start_indented\": 0\n  },\n  \"no-trailing-spaces\": {\n    \"br_spaces\": \"2\",\n    \"list_item_empty_lines\": 0,\n    \"strict\": 0\n  },\n  \"no-hard-tabs\": {\n    \"code_blocks\": 1\n  },\n  \"no-multiple-blanks\": {\n    \"maximum\": \"1\"\n  },\n  \"line-length\": {\n    \"code_block_line_length\": \"80\",\n    \"code_blocks\": 1,\n    \"heading_line_length\": \"80\",\n    \"headings\": 1,\n    \"line_length\": \"80\",\n    \"strict\": 0,\n    \"tables\": 1\n  },\n  \"blanks-around-headings\": {\n    \"lines_above\": \"1\",\n    \"lines_below\": \"1\"\n  },\n  \"no-duplicate-heading\": {\n    \"siblings_only\": 0\n  },\n  \"single-title\": {\n    \"front_matter_title\": 0,\n    \"level\": \"1\"\n  },\n  \"no-trailing-punctuation\": {\n    \"punctuation\": 0\n  },\n  \"ol-prefix\": {\n    \"style\": 0\n  },\n  \"list-marker-space\": {\n    \"ol_multi\": \"1\",\n    \"ol_single\": \"1\",\n    \"ul_multi\": \"1\",\n    \"ul_single\": \"1\"\n  },\n  \"blanks-around-fences\": {\n    \"list_items\": 1\n  },\n  \"no-inline-html\": {\n    \"allowed_elements\": 0\n  },\n  \"hr-style\": {\n    \"style\": 0\n  },\n  \"no-emphasis-as-heading\": {\n    \"punctuation\": 0\n  },\n  \"first-line-heading\": {\n    \"front_matter_title\": 0,\n    \"level\": \"1\"\n  },\n  \"required-headings\": {\n    \"headings\": 0\n  },\n  \"proper-names\": {\n    \"code_blocks\": 1,\n    \"names\": 0\n  },\n  \"code-block-style\": {\n    \"style\": 0\n  },\n  \"code-fence-style\": {\n    \"style\": 0\n  },\n  \"$schema\": \"../schema/markdownlint-config-schema.json\"\n} -->\n"
+}

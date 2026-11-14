@@ -1,0 +1,67 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 1; Actual: 0; Below",
+   "errorContext": "## Heading 2 {MD022}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 4,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 1; Actual: 0; Above",
+   "errorContext": "## Heading 3 {MD022}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 1; Actual: 0; Below",
+   "errorContext": "## Heading 3 {MD022}",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 6,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD022",
+    "blanks-around-headings"
+   ],
+   "ruleDescription": "Headings should be surrounded by blank lines",
+   "errorDetail": "Expected: 1; Actual: 0; Above",
+   "errorContext": "## Heading 4 {MD022}",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Heading 1\n\n## Heading 2 {MD022}\n\nSome text\n\n## Heading 3 {MD022}\n\nSome text\n\n## Heading 4 {MD022}\n\n## Heading 5\n\n* This shouldn't trigger MD022, but did because of some bug where we tried to\n  #catch headings that kramdown didn't parse correctly.\n"
+}

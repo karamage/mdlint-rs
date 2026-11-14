@@ -1,0 +1,224 @@
+{
+ "errors": [
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing leading pipe",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD055",
+    "table-pipe-style"
+   ],
+   "ruleDescription": "Table pipe style",
+   "errorDetail": "Expected: leading_and_trailing; Actual: no_leading_or_trailing; Missing trailing pipe",
+   "errorContext": null,
+   "errorRange": [
+    29,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD056",
+    "table-column-count"
+   ],
+   "ruleDescription": "Table column count",
+   "errorDetail": "Expected: 2; Actual: 1; Too few cells, row will be missing data",
+   "errorContext": null,
+   "errorRange": [
+    29,
+    1
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD058",
+    "blanks-around-tables"
+   ],
+   "ruleDescription": "Tables should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "| Header | {MD058} |",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD058",
+    "blanks-around-tables"
+   ],
+   "ruleDescription": "Tables should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "| Cell   | {MD058} |",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 20,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD058",
+    "blanks-around-tables"
+   ],
+   "ruleDescription": "Tables should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> | Header | {MD058} |",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD058",
+    "blanks-around-tables"
+   ],
+   "ruleDescription": "Tables should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> | Cell   | {MD058} |",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 28,
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD058",
+    "blanks-around-tables"
+   ],
+   "ruleDescription": "Tables should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "> | Cell   | {MD058} |",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 33,
+    "insertText": ">\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 36,
+   "ruleNames": [
+    "MD058",
+    "blanks-around-tables"
+   ],
+   "ruleDescription": "Tables should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "| Header | {MD058} |",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 38,
+   "ruleNames": [
+    "MD058",
+    "blanks-around-tables"
+   ],
+   "ruleDescription": "Tables should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "| Cell   | {MD058} |",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 39,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 42,
+   "ruleNames": [
+    "MD058",
+    "blanks-around-tables"
+   ],
+   "ruleDescription": "Tables should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "| Header | {MD058} |",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 44,
+   "ruleNames": [
+    "MD058",
+    "blanks-around-tables"
+   ],
+   "ruleDescription": "Tables should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "| Cell   | {MD058} |",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 45,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 48,
+   "ruleNames": [
+    "MD058",
+    "blanks-around-tables"
+   ],
+   "ruleDescription": "Tables should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "| Header | {MD058} |",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 50,
+   "ruleNames": [
+    "MD058",
+    "blanks-around-tables"
+   ],
+   "ruleDescription": "Tables should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "| Cell   | {MD058} |",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 51,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Blanks Around Tables\n\n| Header | Header |\n| ------ | ------ |\n| Cell   | Cell   |\n\nText\n\n| Header | {MD058} |\n| ------ | ------- |\n| Cell   | Cell    |\n\n| Header | Header |\n| ------ | ------ |\n| Cell   | Cell   |\nPart of table {MD055} {MD056}\n\n| Header | Header  |\n| ------ | ------- |\n| Cell   | {MD058} |\n\n> Blockquote\n\nText\n\n> Text\n>\n> | Header | {MD058} |\n> | ------ | ------- |\n> | Cell   | {MD058} |\n>\nText\n\n> | Header | Header  |\n> | ------ | ------- |\n> | Cell   | {MD058} |\n>\n> > Blockquote\n\n- List Item\n\n  | Header | {MD058} |\n  | ------ | ------- |\n  | Cell   | {MD058} |\n\n- List Item\n\n1. List Item\n\n   | Header | {MD058} |\n   | ------ | ------- |\n   | Cell   | {MD058} |\n\n1. List Item\n\n:::directive\n\n| Header | {MD058} |\n| ------ | ------- |\n| Cell   | {MD058} |\n\n:::\n"
+}

@@ -1,0 +1,389 @@
+{
+ "errors": [
+  {
+   "lineNumber": 5,
+   "ruleNames": [
+    "MD018",
+    "no-missing-space-atx"
+   ],
+   "ruleDescription": "No space after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "#A",
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD018",
+    "no-missing-space-atx"
+   ],
+   "ruleDescription": "No space after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "##G",
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD018",
+    "no-missing-space-atx"
+   ],
+   "ruleDescription": "No space after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "#MM",
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 65,
+   "ruleNames": [
+    "MD018",
+    "no-missing-space-atx"
+   ],
+   "ruleDescription": "No space after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "##SS",
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD019",
+    "no-multiple-space-atx"
+   ],
+   "ruleDescription": "Multiple spaces after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "#  C",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD019",
+    "no-multiple-space-atx"
+   ],
+   "ruleDescription": "Multiple spaces after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "##  I",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 51,
+   "ruleNames": [
+    "MD019",
+    "no-multiple-space-atx"
+   ],
+   "ruleDescription": "Multiple spaces after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "#  OO",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 71,
+   "ruleNames": [
+    "MD019",
+    "no-multiple-space-atx"
+   ],
+   "ruleDescription": "Multiple spaces after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "##  UU",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 15,
+   "ruleNames": [
+    "MD020",
+    "no-missing-space-closed-atx"
+   ],
+   "ruleDescription": "No space inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "#D#",
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 3,
+    "insertText": "# D #"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD020",
+    "no-missing-space-closed-atx"
+   ],
+   "ruleDescription": "No space inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "##J##",
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 5,
+    "insertText": "## J ##"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 55,
+   "ruleNames": [
+    "MD020",
+    "no-missing-space-closed-atx"
+   ],
+   "ruleDescription": "No space inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "#PP#",
+   "errorRange": [
+    1,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 4,
+    "insertText": "# PP #"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 75,
+   "ruleNames": [
+    "MD020",
+    "no-missing-space-closed-atx"
+   ],
+   "ruleDescription": "No space inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "##VV##",
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 6,
+    "insertText": "## VV ##"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "#  F  #",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "#  F  #",
+   "errorRange": [
+    6,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 6,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "##  L  ##",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 41,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "##  L  ##",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 61,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "#  RR  #",
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 61,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "#  RR  #",
+   "errorRange": [
+    7,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 81,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "##  XX  ##",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 81,
+   "ruleNames": [
+    "MD021",
+    "no-multiple-space-closed-atx"
+   ],
+   "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+   "errorDetail": null,
+   "errorContext": "##  XX  ##",
+   "errorRange": [
+    8,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Short Headings\n\n<!-- markdownlint-disable single-title heading-style -->\n\n# A\n\n{MD018:5}\n\n# B\n\n# C\n\n{MD019:11}\n\n# D #\n\n{MD020:15}\n\n# E #\n\n# F #\n\n{MD021:21}\n\n## G\n\n{MD018:25}\n\n## H\n\n## I\n\n{MD019:31}\n\n## J ##\n\n{MD020:35}\n\n## K ##\n\n## L ##\n\n{MD021:41}\n\n# MM\n\n{MD018:45}\n\n# NN\n\n# OO\n\n{MD019:51}\n\n# PP #\n\n{MD020:55}\n\n# QQ #\n\n# RR #\n\n{MD021:61}\n\n## SS\n\n{MD018:65}\n\n## TT\n\n## UU\n\n{MD019:71}\n\n## VV ##\n\n{MD020:75}\n\n## WW ##\n\n## XX ##\n\n{MD021:81}\n"
+}

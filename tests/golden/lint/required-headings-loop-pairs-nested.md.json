@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "# Outer Start\n\n# Inner Start\n\n# Inner End\n\n# Outer End\n\n# Outer Start\n\n# Inner Start\n\n# Inner End\n\n# Inner Start\n\n# Inner End\n\n# Outer End\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"^\",\n      \"# Outer Start\",\n      \"^^\",\n      \"# Inner Start\",\n      \"# Inner End\",\n      \"^^\",\n      \"# Outer End\",\n      \"^\"\n    ]\n  },\n  \"no-duplicate-heading\": false,\n  \"single-title\": false\n} -->\n"
+}

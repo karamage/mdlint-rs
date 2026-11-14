@@ -1,0 +1,4 @@
+{
+ "errors": [],
+ "fixed": "---\ntitle: Blanks Around Headings Zero YAML\n---\n## Subheading\n\nText\n"
+}

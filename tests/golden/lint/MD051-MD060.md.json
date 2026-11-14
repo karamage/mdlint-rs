@@ -1,0 +1,55 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[link with a missing](#fragment)",
+   "errorRange": [
+    3,
+    32
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 7,
+   "ruleNames": [
+    "MD052",
+    "reference-links-images"
+   ],
+   "ruleDescription": "Reference links and images should use a label that is defined",
+   "errorDetail": "Missing link or image reference definition: \"undefined-label\"",
+   "errorContext": "[link with a][undefined-label]",
+   "errorRange": [
+    3,
+    30
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD053",
+    "link-image-reference-definitions"
+   ],
+   "ruleDescription": "Link and image reference definitions should be needed",
+   "errorDetail": "Unused link or image reference definition: \"unused-label\"",
+   "errorContext": "[unused-label]: {MD053}",
+   "errorRange": [
+    1,
+    23
+   ],
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# detailed-results-MD051-MD060\n\nA [link with a missing](#fragment) {MD051}\n\nA [link with a][defined-label]\n\nA [link with a][undefined-label] {MD052}\n\n[defined-label]: https://example.com\n"
+}

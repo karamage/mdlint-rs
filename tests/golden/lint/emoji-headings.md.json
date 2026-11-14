@@ -1,0 +1,24 @@
+{
+ "errors": [
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD018",
+    "no-missing-space-atx"
+   ],
+   "ruleDescription": "No space after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "##️⃣ Keycap Number Sign {MD018...",
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "insertText": " "
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Emoji Headings\n\n#️⃣ Keycap Number Sign\n\n<https://emojipedia.org/keycap-number-sign/>\n\n# #️⃣ Keycap Number Sign\n\nText\n\n## ️⃣ Keycap Number Sign {MD018}\n\nText\n\n# Keycap Number Sign #️⃣\n\nText\n\n# Keycap Number Sign#️⃣\n\nText\n\n<!-- markdownlint-disable-file MD025 -->\n"
+}

@@ -1,0 +1,45 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: asterisk",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 4,
+   "ruleNames": [
+    "MD004",
+    "ul-style"
+   ],
+   "ruleDescription": "Unordered list style",
+   "errorDetail": "Expected: plus; Actual: dash",
+   "errorContext": null,
+   "errorRange": [
+    3,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 3,
+    "deleteCount": 1,
+    "insertText": "+"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# incorrect_bullet_style_plus\n\n+ Item {MD004}\n  + Item {MD004}\n  + Item\n\n<!-- markdownlint-configure-file {\n  \"ul-style\": {\n    \"style\": \"plus\"\n  }\n} -->\n"
+}

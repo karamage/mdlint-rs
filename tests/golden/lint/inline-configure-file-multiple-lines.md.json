@@ -1,0 +1,31 @@
+{
+ "errors": [
+  {
+   "lineNumber": 3,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ---; Actual: ***",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD035",
+    "hr-style"
+   ],
+   "ruleDescription": "Horizontal rule style",
+   "errorDetail": "Expected: ---; Actual: ***",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Inline Configure File Multiple Lines\n\n***\n{MD035:3}\n\nTrailing spaces:    \n\n<!-- markdownlint-configure-file\n{\n  \"hr-style\": {\n    \"style\": \"---\"\n  },\n  \"no-trailing-spaces\": false\n}\n-->\n\n***\n{MD035:17}\n\nTrailing spaces:    \n"
+}
