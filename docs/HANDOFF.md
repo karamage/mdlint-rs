@@ -1,4 +1,4 @@
-# markdownlint-rust 引き継ぎメモ
+# mdlint-rs 引き継ぎメモ
 
 markdownlint-cli2（Node.js）を Rust で書き直して高速化するプロジェクトの進捗と残タスク。
 最終更新: 2026-11-14
@@ -17,7 +17,7 @@ markdownlint-cli2（Node.js）を Rust で書き直して高速化するプロ�
 | DavidAnson/markdownlint-cli2 | 0.24.1 | c01a1853c19b175aee6a09f24e2ad9b748c485ad |
 | wooorm/markdown-rs（vendor 元） | 1.0.0 | 1506572f9b406431402928f3a8b3df0b4ae2d8f5 |
 
-上流は scratchpad に clone してあったが、消えている可能性がある。必要なら再度 clone して `npm install --ignore-scripts` する。
+オラクルを動かすには、上流を上表の commit で clone し、`npm install --ignore-scripts` しておく（リポジトリには含めない）。
 
 ## ツールチェーン
 
@@ -29,8 +29,8 @@ markdownlint-cli2（Node.js）を Rust で書き直して高速化するプロ�
 
 ```text
 Cargo.toml                  workspace（release: lto=fat, codegen-units=1, panic=abort）
-crates/micromark/           markdown-rs を vendor して改造した tokenizer（mdl-micromark）
-crates/markdownlint/        lint エンジン本体
+crates/micromark/           markdown-rs を vendor して改造した tokenizer（package: mdlint-micromark）
+crates/core/                lint エンジン本体（package: mdlint-core）
   src/parse/                markdown-rs のイベント → micromark 互換の token 木
     kind.rs                 token 種別 enum（golden に出る種別から生成）
     convert.rs              イベント変換（本プロジェクトの肝）
@@ -42,7 +42,7 @@ crates/markdownlint/        lint エンジン本体
   src/rules/mod.rs          Rule 構造体と RULES（いまは空）
   examples/dump_tokens.rs   token 木を golden と比較する
   examples/raw_events.rs    markdown-rs の生イベントを表示する（デバッグ用）
-crates/cli/                 CLI（まだ空）
+crates/cli/                 CLI（package・バイナリ: mdlint-rs。まだ空）
 tests/fixtures/markdownlint/  上流の test/*.md（436 件。MIT、LICENSE 同梱）
 tests/golden/lint/          上流で lint した結果と fix 後の本文（JSON）
 tests/golden/tokens/        上流の micromark token 木
@@ -57,7 +57,7 @@ tools/tokdiff.sh            1 ファイル分の token 差分を表示（例: to
 
 1. **オラクル**: 上流のテスト 436 件の golden（lint 結果・fix 後本文・token 木）を生成済み。
 2. **パーサ**: token 木が **436 件中 433 件で上流と完全一致**。
-   - 確認: `cargo +stable-aarch64-apple-darwin run -q -p markdownlint --example dump_tokens -- tests/fixtures/markdownlint tests/golden/tokens`
+   - 確認: `cargo +stable-aarch64-apple-darwin run -q -p mdlint-core --example dump_tokens -- tests/fixtures/markdownlint tests/golden/tokens`
    - 比較では、どのルールも参照しない 2 つの値を除外している（`lineEnding` の終端と、`undefinedReference` の子 data の分割位置）。
 3. **エンジン**（`engine.rs`）: 移植済みだが、ルールがないので未検証。
    - 移植済みの機能: BOM 除去、改行の正規化、front matter、インライン設定（configure-file・disable/enable・capture/restore・disable-line・disable-next-line、`lastIndex` の持ち越しも再現）、getEffectiveConfig（alias・tag・severity）、結果のソート、applyFixes。
@@ -100,7 +100,7 @@ micromark との差を埋めるために入れた改造。どれも上流のソ�
 
 ### 2. golden との突き合わせテスト
 
-`crates/markdownlint/tests/scenarios.rs` を作り、全 fixture で次を比較する。
+`crates/core/tests/scenarios.rs` を作り、全 fixture で次を比較する。
 - `lint_content(name, content, &Options::default())` を JSON にした結果と `tests/golden/lint/*.json` の `errors`（`ruleInformation` は除く）。serde_json の Value で比較する。
 - `apply_fixes` の結果と golden の `fixed`。
 

@@ -1,5 +1,5 @@
 // デバッグ用: markdown-rs の生イベントをツリー表示する。
-use mdl_micromark::{parse, Constructs, Kind, ParseOptions};
+use mdlint_micromark::{parse, Constructs, Kind, ParseOptions};
 fn main() {
     let path = std::env::args().nth(1).unwrap();
     let src = std::fs::read_to_string(path).unwrap();

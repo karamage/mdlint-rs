@@ -1,6 +1,6 @@
 //! Markdown を micromark 互換の token 木へ変換する。
 //!
-//! トークナイザは markdown-rs を vendor した `mdl-micromark` を使い、
+//! トークナイザは markdown-rs を vendor した `mdlint-micromark` を使い、
 //! そのイベント列を micromark（markdownlint が前提とする構造）へ写像する。
 
 mod convert;
@@ -9,7 +9,7 @@ pub mod kind;
 pub use convert::is_html_flow_comment;
 pub use kind::T;
 
-use mdl_micromark::{Constructs, ParseOptions};
+use mdlint_micromark::{Constructs, ParseOptions};
 
 /// token の番号。`Tokens` 内の添字。
 pub type Id = u32;

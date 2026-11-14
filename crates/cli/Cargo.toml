@@ -1,12 +1,12 @@
 [package]
-name = "markdownlint-cli2-rs"
+name = "mdlint-rs"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
 
 [[bin]]
-name = "markdownlint-rs"
+name = "mdlint-rs"
 path = "src/main.rs"
 
 [dependencies]
-markdownlint = { path = "../markdownlint" }
+mdlint-core = { path = "../core" }

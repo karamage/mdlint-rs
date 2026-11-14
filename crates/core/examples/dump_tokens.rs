@@ -12,7 +12,7 @@ fn main() {
     let path = Path::new(&args[0]);
     if path.is_file() {
         let source = normalize(&std::fs::read_to_string(path).unwrap());
-        print!("{}", markdownlint::parse::parse(&source).dump());
+        print!("{}", mdlint_core::parse::parse(&source).dump());
         return;
     }
     let golden = Path::new(&args[1]);
@@ -26,8 +26,8 @@ fn main() {
     let (mut ok, mut bad) = (0, 0);
     for name in names {
         let source = normalize(&std::fs::read_to_string(path.join(&name)).unwrap());
-        let body = markdownlint::parse::strip_front_matter_for_test(&source);
-        let actual = markdownlint::parse::parse(body).dump();
+        let body = mdlint_core::parse::strip_front_matter_for_test(&source);
+        let actual = mdlint_core::parse::parse(body).dump();
         let expected = std::fs::read_to_string(golden.join(format!("{name}.txt"))).unwrap();
         let expected = if expected == "\n" {
             String::new()

@@ -1,12 +1,12 @@
 [package]
-name = "markdownlint"
+name = "mdlint-core"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-description = "A fast Rust port of the markdownlint library"
+description = "Lint engine of mdlint-rs: a fast Rust port of the markdownlint library"
 
 [dependencies]
-mdl-micromark = { path = "../micromark" }
+mdlint-micromark = { path = "../micromark" }
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["preserve_order"] }
 regex = "1"

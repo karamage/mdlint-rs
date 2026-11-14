@@ -202,11 +202,11 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "47d9d19d1d6efa0109d2f65ff4c85cddd50bd572e5a00127ab10987290bcefae"
 
 [[package]]
-name = "markdownlint"
+name = "mdlint-core"
 version = "0.1.0"
 dependencies = [
  "fancy-regex",
- "mdl-micromark",
+ "mdlint-micromark",
  "regex",
  "serde",
  "serde_json",
@@ -215,17 +215,17 @@ dependencies = [
 ]
 
 [[package]]
-name = "markdownlint-cli2-rs"
-version = "0.1.0"
-dependencies = [
- "markdownlint",
-]
-
-[[package]]
-name = "mdl-micromark"
+name = "mdlint-micromark"
 version = "0.1.0"
 dependencies = [
  "unicode-id",
+]
+
+[[package]]
+name = "mdlint-rs"
+version = "0.1.0"
+dependencies = [
+ "mdlint-core",
 ]
 
 [[package]]

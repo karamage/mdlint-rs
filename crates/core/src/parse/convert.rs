@@ -1,7 +1,7 @@
 //! markdown-rs のイベント列を micromark 互換の token 木へ写像する。
 
 use super::{parse_options, Token, Tokens, NONE, T};
-use mdl_micromark::{Event, Kind, Name};
+use mdlint_micromark::{Event, Kind, Name};
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 struct Pt {
@@ -666,7 +666,7 @@ impl Converter<'_> {
             let begin = self.line_starts[(first_line - 1) as usize] as usize;
             let end = line_end(self.source, self.line_starts, last_line);
             let slice = &self.source[begin..end];
-            let events = mdl_micromark::parse(slice, &parse_options(true));
+            let events = mdlint_micromark::parse(slice, &parse_options(true));
             let raws = raw_tree(&events, begin as u32, first_line - 1);
             let inner = Converter {
                 source: self.source,
@@ -1037,7 +1037,7 @@ pub(super) fn parse(source: &str) -> Tokens<'_> {
             line_starts.push(index as u32 + 1);
         }
     }
-    let events = mdl_micromark::parse(source, &parse_options(false));
+    let events = mdlint_micromark::parse(source, &parse_options(false));
     let raws = raw_tree(&events, 0, 0);
     let converter = Converter {
         source,
