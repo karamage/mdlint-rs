@@ -14,8 +14,8 @@
 | 項目 | 状態 |
 |---|---|
 | パーサ（micromark 互換の token 木） | 上流の fixture 436 件中 433 件で完全一致 |
-| エンジン（インライン設定、front matter、fix の適用など） | 移植済み。ルールがないため未検証 |
-| ルール（MD001 など） | 未移植 |
+| エンジン（インライン設定、front matter、fix の適用など） | 移植済み |
+| ルール（MD001 など 53 件） | 移植済み。上流の fixture 436 件中 435 件で、lint 結果と fix 後の本文が一致（残る 1 件はパーサの directive 構文が未実装のため） |
 | CLI（`crates/cli`） | 未実装 |
 
 進捗と残タスクは [docs/HANDOFF.md](docs/HANDOFF.md) にまとめています。

@@ -13,8 +13,23 @@ pub const RULE: Rule = Rule {
     run,
 };
 
-lazy_regex!(start_re, r"^[^\S\r\n]+");
-lazy_regex!(end_re, r"[^\S\r\n]+$");
+/// `[^\S\r\n]` に当たる文字（改行以外の JS の空白）。
+fn is_inline_space(c: char) -> bool {
+    js::is_space(c) && c != '\r' && c != '\n'
+}
+
+/// `/^[^\S\r\n]+/` の一致。
+fn leading_space(text: &str) -> Option<&str> {
+    let rest = text.trim_start_matches(is_inline_space);
+    let len = text.len() - rest.len();
+    (len > 0).then(|| &text[..len])
+}
+
+/// `/[^\S\r\n]+$/` の一致。
+fn trailing_space(text: &str) -> Option<&str> {
+    let rest = text.trim_end_matches(is_inline_space);
+    (rest.len() < text.len()).then(|| &text[rest.len()..])
+}
 
 /// `text.replace(/\s+/g, " ")`。
 fn collapse_whitespace(text: &str) -> String {
@@ -44,9 +59,13 @@ fn add_label_space_error(
     let doc = params.doc;
     let lt = doc.get(label_text);
     let text = doc.text(label_text);
-    let m = if is_start { start_re() } else { end_re() }.find(text);
+    let m = if is_start {
+        leading_space(text)
+    } else {
+        trailing_space(text)
+    };
     let range = m.map(|m| {
-        let len = js::len(m.as_str());
+        let len = js::len(m);
         let column = if is_start {
             lt.start_column as usize
         } else {

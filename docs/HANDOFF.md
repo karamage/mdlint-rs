@@ -84,12 +84,14 @@ micromark との差を埋めるために入れた改造。どれも上流のソ�
 
 ## 残タスク（優先順）
 
-### 1. golden の拡充（最優先）
+### 1. golden の穴を埋める
 
-現在の golden は **既定設定のみ** で取っている。fixture に埋め込まれた `markdownlint-configure-file` コメントで設定が入るルールは検証できているが、次は既定設定では通らないので、実質ほぼ未検証。
-- MD043（`headings` が必要）、MD013 の `strict`/`stern`、MD007 の `indent`/`start_indented`、MD022 の配列指定、MD029 の `style`、MD035/MD046/MD048 の `style`、MD055 の `per_table`、MD060 の `aligned`/`compact`/`tight` など。
-- オラクル（`tools/oracle/dump.mjs`）に設定付きの実行を足し、設定ごとの golden を作って `scenarios.rs` に加える。上流の `test/*.json`（fixture と同名の設定ファイル）が使えるか確認する。
-- 自前の CJK・絵文字 fixture も追加する（UTF-16 の列、MD060 の幅、MD044 の `\b`）。
+golden は既定設定で取っているが、上流の fixture が `markdownlint-configure-file` で設定を埋め込んでいるため、設定依存の経路もおおむね検証できている（測定: 全 53 ルールに golden の違反があり、件数が最も少ないのは MD028=7・MD047=7・MD023=8・MD040=9。`strict`・`stern`・`per_table`・`aligned_delimiter`・`start_indented`・`lines_above`・`allowed_languages`・`language_only`・`ignored_pattern`・`shortcut_syntax`・`prohibited_texts` はどれも 1 件以上の fixture が使う）。
+残る穴は次のとおり。
+- fixture に現れない設定の組み合わせ（上流の `test/*.json` や、設定の型が不正な場合）。
+- CJK・絵文字を含む自前 fixture（UTF-16 の列、MD060 の幅、MD044 の `\b`）。上流の fixture にはほとんどない。
+- `blanks-around-tables.md` が `KNOWN_PARSER_GAPS` でテストから丸ごと除外されているため、そのファイルでの他ルールの結果も未検証。
+オラクル（`tools/oracle/dump.mjs`）に設定付きの実行や自前 fixture を足して golden を作り、`scenarios.rs` に加える。
 
 ### 2. 近似で済ませている箇所（golden で差が出たら正確に直す）
 
@@ -97,7 +99,7 @@ micromark との差を埋めるために入れた改造。どれも上流のソ�
 - MD060: `string-width` は `unicode-width` で近似している。上流は書記素クラスタ単位で、RGI 絵文字・ハングル字母の結合に専用規則がある。
 - MD054: `new URL()` は `url` crate で判定している。
 - MD043: `%` 指定の見出しが `prefixedHeadingPartsRe` に一致しないとき、上流は TypeError で落ちる。こちらは不一致として扱う。
-- `js::translate_regex` は文字クラス内の `\S`・`\W`・`\D` を変換しない（Rust の Unicode 版のまま）。MD039 の `[^\S\r\n]` が該当する。
+- `js::translate_regex` は文字クラス内の `\S`・`\W`・`\D` を変換しない（Rust の Unicode 版のまま）。組み込みのパターンでは使わないようにしてある（MD039 は手書きの走査）。ユーザー指定のパターン（MD026・MD036・MD043・MD044・MD051）では起こりうる。
 - `js::regex`（fancy-regex 用）は、`(?-u:\b)` を解釈できないので ASCII の単語境界を先読み・後読みへ置き換えている。`regex` crate 側（`js::builtin`）はそのまま。
 
 ### 3. directive 構文（残り 3 件の token 差分。lint の不一致は blanks-around-tables.md の 1 件）
@@ -123,7 +125,6 @@ micromark との差を埋めるために入れた改造。どれも上流のソ�
 
 - 同じコーパス（例: mdn/content、dotnet/docs）で upstream と hyperfine で比較する。
 - `rust-toolchain.toml`、README（使い方・互換性・制限・ライセンス表記: markdownlint / markdown-rs はどちらも MIT）。
-- `git init` 済みだがコミットはまだない。
 
 ## 知見メモ
 

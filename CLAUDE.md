@@ -14,7 +14,8 @@ The default toolchain (`rustc 1.82`, x86_64) is too old for the dependencies. Al
 
 ```sh
 cargo +stable-aarch64-apple-darwin build --workspace --examples
-cargo +stable-aarch64-apple-darwin test -p mdlint-core                      # unit tests
+cargo +stable-aarch64-apple-darwin test -p mdlint-core                      # unit tests + golden comparison
+cargo +stable-aarch64-apple-darwin test -p mdlint-core --test scenarios -- --nocapture   # golden only (MDLINT_RULE=MD044 to filter, MDLINT_VERBOSE=1 for diffs)
 cargo +stable-aarch64-apple-darwin test -p mdlint-core front_matter::tests  # single test module
 cargo +stable-aarch64-apple-darwin fmt --all
 ```
@@ -48,7 +49,7 @@ Processing flows through three layers:
    - `kind.rs` defines the token-kind enum `T`, whose variant names match micromark's type names.
 3. **The engine and rules** (`crates/core`, package `mdlint-core`).
    - `engine.rs` ports `lintContent`: BOM removal, newline normalization, front matter, inline `<!-- markdownlint-* -->` config (including the upstream global-regex `lastIndex` quirk), `getEffectiveConfig`, result sorting, and `applyFixes`. Per-line rule enablement is stored as a `u64` bitmask, with one bit per rule index in `RULES`.
-   - `rules/mod.rs` holds `RULES`, which must keep upstream's order from `lib/rules.mjs` because that order determines bit indices and result ordering. Rules are not ported yet.
+   - `rules/mod.rs` holds `RULES`, which must keep upstream's order from `lib/rules.mjs` because that order determines bit indices and result ordering. All 53 rules are ported (`rules/mdXXX.rs`); `crates/core/tests/scenarios.rs` compares every fixture against the golden output and also checks the registration order.
    - Rules receive `Params`, which provides cached `filter`, `reference_data`, and `cfg`. They also use `Doc` (`doc.rs`, a port of `micromark-helpers.cjs`) and `helpers.rs` (a port of `helpers.cjs`).
    - `js.rs` contains the JavaScript-compatibility primitives. Use them instead of Rust built-ins whenever upstream semantics matter:
      - UTF-16 `len`, `slice`, and index conversion

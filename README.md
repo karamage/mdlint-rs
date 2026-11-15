@@ -13,8 +13,8 @@ This project is at an early stage and is not usable as a linter yet.
 | Item | Status |
 |---|---|
 | Parser (micromark-compatible token tree) | Matches upstream exactly on 433 of 436 fixtures |
-| Engine (inline config, front matter, applying fixes, etc.) | Ported, but unverified because there are no rules yet |
-| Rules (MD001, etc.) | Not ported |
+| Engine (inline config, front matter, applying fixes, etc.) | Ported |
+| Rules (MD001, etc.; 53 rules) | Ported. Lint results and fixed text match upstream on 435 of 436 fixtures (the remaining one needs directive syntax in the parser) |
 | CLI (`crates/cli`) | Not implemented |
 
 Progress and the remaining task list are in [docs/HANDOFF.md](docs/HANDOFF.md) (written in Japanese).
