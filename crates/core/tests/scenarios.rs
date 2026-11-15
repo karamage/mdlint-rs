@@ -10,7 +10,7 @@ use std::fs;
 use std::path::PathBuf;
 
 /// 上流のルール数（MD001〜MD060 の欠番を除く）。
-const FULL_RULE_COUNT: usize = 54;
+const FULL_RULE_COUNT: usize = 53;
 
 /// パーサの既知の差分（directive 構文が未実装。HANDOFF のタスク 3）で一致しない fixture。
 /// 解消したらここから外す。ここに挙げたものが一致した場合もテストを失敗させて気づけるようにする。
@@ -126,4 +126,15 @@ fn golden_scenarios() {
         "{} 件が golden と一致しません",
         failed.len()
     );
+}
+
+/// 登録順は結果のソートとビット位置を決めるので、上流の lib/rules.mjs と同じでなければならない。
+#[test]
+fn rule_order_matches_upstream() {
+    let expected = "MD001,MD003,MD004,MD005,MD007,MD009,MD010,MD011,MD012,MD013,MD014,MD018,MD019,\
+MD020,MD021,MD022,MD023,MD024,MD025,MD026,MD027,MD028,MD029,MD030,MD031,MD032,MD033,MD034,MD035,\
+MD036,MD037,MD038,MD039,MD040,MD041,MD042,MD043,MD044,MD045,MD046,MD047,MD048,MD049,MD050,MD051,\
+MD052,MD053,MD054,MD055,MD056,MD058,MD059,MD060";
+    let actual: Vec<&str> = RULES.iter().map(|r| r.names[0]).collect();
+    assert_eq!(actual.join(","), expected);
 }

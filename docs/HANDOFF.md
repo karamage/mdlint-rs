@@ -1,7 +1,7 @@
 # mdlint-rs 引き継ぎメモ
 
 markdownlint-cli2（Node.js）を Rust で書き直して高速化するプロジェクトの進捗と残タスク。
-最終更新: 2026-11-14
+最終更新: 2026-11-15
 
 ## 目標と方針
 
@@ -39,7 +39,9 @@ crates/core/                lint エンジン本体（package: mdlint-core）
   src/doc.rs                token 検索（micromark-helpers.cjs 相当）
   src/helpers.rs            helpers.cjs 相当（isBlankLine, clearHtmlCommentText, getReferenceLinkImageData など）
   src/engine.rs             lintContent / インライン設定 / getEffectiveConfig / applyFixes
-  src/rules/mod.rs          Rule 構造体と RULES（いまは空）
+  src/rules/mod.rs          Rule 構造体、RULES（53 ルール、上流と同じ順序）、add_error 系の共通ヘルパ
+  src/rules/mdXXX.rs        各ルール（MD019/MD021 と MD049/MD050 は共通関数のため 1 ファイル）
+  tests/scenarios.rs        golden との突き合わせ（lint 結果と fix 後の本文）。rule_order_matches_upstream で登録順も検証
   examples/dump_tokens.rs   token 木を golden と比較する
   examples/raw_events.rs    markdown-rs の生イベントを表示する（デバッグ用）
 crates/cli/                 CLI（package・バイナリ: mdlint-rs。まだ空）
@@ -59,9 +61,12 @@ tools/tokdiff.sh            1 ファイル分の token 差分を表示（例: to
 2. **パーサ**: token 木が **436 件中 433 件で上流と完全一致**。
    - 確認: `cargo +stable-aarch64-apple-darwin run -q -p mdlint-core --example dump_tokens -- tests/fixtures/markdownlint tests/golden/tokens`
    - 比較では、どのルールも参照しない 2 つの値を除外している（`lineEnding` の終端と、`undefinedReference` の子 data の分割位置）。
-3. **エンジン**（`engine.rs`）: 移植済みだが、ルールがないので未検証。
+3. **エンジン**（`engine.rs`）: 移植済み。ルールと合わせて golden で検証済み（下記 5）。
    - 移植済みの機能: BOM 除去、改行の正規化、front matter、インライン設定（configure-file・disable/enable・capture/restore・disable-line・disable-next-line、`lastIndex` の持ち越しも再現）、getEffectiveConfig（alias・tag・severity）、結果のソート、applyFixes。
 4. **helpers / doc / js** の移植。単体テストは 8 件すべて通過。
+5. **全 53 ルールの移植と golden 突き合わせ**: `cargo +stable-aarch64-apple-darwin test -p mdlint-core --test scenarios -- --nocapture` で **436 件中 435 件が一致**（lint 結果と fix 後の本文の両方）。
+   - 一致しない 1 件は `blanks-around-tables.md`。directive 構文が未実装のためで、`KNOWN_PARSER_GAPS` に登録してある。directive を実装して一致したらテストが失敗するので、その一覧から外す。
+   - `MDLINT_RULE=MD044` で 1 ルールに絞れる。`MDLINT_VERBOSE=1` で差分を表示する。
 
 ### vendor 版 markdown-rs への主な改造
 
@@ -79,34 +84,23 @@ micromark との差を埋めるために入れた改造。どれも上流のソ�
 
 ## 残タスク（優先順）
 
-### 1. 全ルールの移植（最優先）
+### 1. golden の拡充（最優先）
 
-`src/rules/mdXXX.rs` を作り、`RULES` に上流と同じ順序で登録する。順序は MD001, 003, 004, 005, 007, 009〜014, 018, 019, **020, 021**, 022〜056, 058, 059, 060。
+現在の golden は **既定設定のみ** で取っている。fixture に埋め込まれた `markdownlint-configure-file` コメントで設定が入るルールは検証できているが、次は既定設定では通らないので、実質ほぼ未検証。
+- MD043（`headings` が必要）、MD013 の `strict`/`stern`、MD007 の `indent`/`start_indented`、MD022 の配列指定、MD029 の `style`、MD035/MD046/MD048 の `style`、MD055 の `per_table`、MD060 の `aligned`/`compact`/`tight` など。
+- オラクル（`tools/oracle/dump.mjs`）に設定付きの実行を足し、設定ごとの golden を作って `scenarios.rs` に加える。上流の `test/*.json`（fixture と同名の設定ファイル）が使えるか確認する。
+- 自前の CJK・絵文字 fixture も追加する（UTF-16 の列、MD060 の幅、MD044 の `\b`）。
 
-- 各ルールは `pub const RULE: Rule = Rule { names, description, tags, uses_tokens, run }` の形にする。
-- `uses_tokens = false` は MD047・MD052・MD053 の 3 つだけ。
-- 使える道具:
-  - `Params`: `filter` / `filter_html` / `reference_data` / `cfg` / `line`
-  - `Doc`: `filter_by_predicate` / `descendants` / `parent_of_type` / `heading_*` / `html_tag_info` / `block_quote_prefix_text` / `is_docfx_tab`
-  - `helpers`: `is_blank_line` / `ellipsify` / `front_matter_has_title` / `html_attribute`
-  - `js`: `number_or` / `truthy` / `default_true` / `len` / `slice` / `trim` / `lazy_regex!`
-- 移植で守ること:
-  - 行に正規表現を当てて得たバイト位置は、`js::utf16_index` で UTF-16 の列に直す。
-  - `addErrorDetailIf` の expected・actual は JS の文字列化（`js::number_to_string`）で比較する。
-  - `addErrorContext` の context は、`\r\n?` を `\n` にそろえてから `ellipsify` する。
-  - MD044 は `parse::parse(token_text)` で再パースし、literalAutolink を除外する（上流のバグ `token.endColumn + tok.endColumn - 1` も再現する）。
-  - MD060 の string-width は `unicode-width` で近似する（絵文字・東アジア文字の幅の差に注意）。
-  - MD054 の `new URL()` は `url` crate で判定する。
+### 2. 近似で済ませている箇所（golden で差が出たら正確に直す）
 
-### 2. golden との突き合わせテスト
+- MD044: `names` の並べ替えに使う `localeCompare` は、小文字優先の単純な比較で近似している（`locale_compare`）。ICU の照合順序とは異なりうる。
+- MD060: `string-width` は `unicode-width` で近似している。上流は書記素クラスタ単位で、RGI 絵文字・ハングル字母の結合に専用規則がある。
+- MD054: `new URL()` は `url` crate で判定している。
+- MD043: `%` 指定の見出しが `prefixedHeadingPartsRe` に一致しないとき、上流は TypeError で落ちる。こちらは不一致として扱う。
+- `js::translate_regex` は文字クラス内の `\S`・`\W`・`\D` を変換しない（Rust の Unicode 版のまま）。MD039 の `[^\S\r\n]` が該当する。
+- `js::regex`（fancy-regex 用）は、`(?-u:\b)` を解釈できないので ASCII の単語境界を先読み・後読みへ置き換えている。`regex` crate 側（`js::builtin`）はそのまま。
 
-`crates/core/tests/scenarios.rs` を作り、全 fixture で次を比較する。
-- `lint_content(name, content, &Options::default())` を JSON にした結果と `tests/golden/lint/*.json` の `errors`（`ruleInformation` は除く）。serde_json の Value で比較する。
-- `apply_fixes` の結果と golden の `fixed`。
-
-不一致は golden を正として、エンジンかパーサを直す。
-
-### 3. directive 構文（残り 3 件の token 差分）
+### 3. directive 構文（残り 3 件の token 差分。lint の不一致は blanks-around-tables.md の 1 件）
 
 `blanks-around-tables.md` / `micromark-directive-extension-syntax.md` / `micromark-regressions.md` が該当する。
 - markdownlint は `micromark-extension-directive` の container（`:::name`）と leaf（`::name`）を有効にしている。text（インライン）は無効。
@@ -129,7 +123,6 @@ micromark との差を埋めるために入れた改造。どれも上流のソ�
 
 - 同じコーパス（例: mdn/content、dotnet/docs）で upstream と hyperfine で比較する。
 - `rust-toolchain.toml`、README（使い方・互換性・制限・ライセンス表記: markdownlint / markdown-rs はどちらも MIT）。
-- 自前の CJK・絵文字 fixture を追加して golden を取る（UTF-16 の列の検証）。
 - `git init` 済みだがコミットはまだない。
 
 ## 知見メモ
