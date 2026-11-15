@@ -377,7 +377,14 @@ pub fn translate_regex(pattern: &str, ignore_case: bool) -> String {
 
 /// JavaScript の正規表現をコンパイルする（後方参照・先読みなどを含んでもよい）。
 pub fn regex(pattern: &str, ignore_case: bool) -> Result<fancy_regex::Regex, String> {
-    fancy_regex::Regex::new(&translate_regex(pattern, ignore_case)).map_err(|e| e.to_string())
+    // fancy-regex は `(?-u:\b)` を解釈できないので、ASCII の単語境界を先読み・後読みで表す。
+    const WORD: &str = "[0-9A-Za-z_]";
+    let boundary = format!("(?:(?<={WORD})(?!{WORD})|(?<!{WORD})(?={WORD}))");
+    let not_boundary = format!("(?:(?<={WORD})(?={WORD})|(?<!{WORD})(?!{WORD}))");
+    let translated = translate_regex(pattern, ignore_case)
+        .replace(r"(?-u:\b)", &boundary)
+        .replace(r"(?-u:\B)", &not_boundary);
+    fancy_regex::Regex::new(&translated).map_err(|e| e.to_string())
 }
 
 /// 組み込みの正規表現（JavaScript の文法で書く）をコンパイルする。
