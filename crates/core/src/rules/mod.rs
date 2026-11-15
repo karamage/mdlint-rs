@@ -9,7 +9,14 @@ use crate::helpers;
 use std::collections::BTreeSet;
 
 mod md001;
+mod md003;
+mod md004;
+mod md005;
+mod md007;
 mod md009;
+mod md010;
+mod md011;
+mod md012;
 
 /// ルールの定義。
 pub struct Rule {
@@ -22,7 +29,17 @@ pub struct Rule {
 }
 
 /// 上流と同じ順序のルール一覧。
-pub static RULES: &[Rule] = &[md001::RULE, md009::RULE];
+pub static RULES: &[Rule] = &[
+    md001::RULE,
+    md003::RULE,
+    md004::RULE,
+    md005::RULE,
+    md007::RULE,
+    md009::RULE,
+    md010::RULE,
+    md011::RULE,
+    md012::RULE,
+];
 
 /// 行内の `fix` を組み立てる省略記法。
 pub fn fix(
@@ -109,5 +126,38 @@ pub fn add_error_context(
 pub fn add_range_to_set(set: &mut BTreeSet<i64>, start: i64, end: i64) {
     for i in start..=end {
         set.insert(i);
+    }
+}
+
+/// 位置の範囲（開始行・開始列・終了行・終了列）。token も同じ形に変換して使う。
+pub type Span = (i64, i64, i64, i64);
+
+/// token の範囲。
+pub fn span_of(token: &crate::parse::Token) -> Span {
+    (
+        token.start_line as i64,
+        token.start_column as i64,
+        token.end_line as i64,
+        token.end_column as i64,
+    )
+}
+
+fn position_lte(line_a: i64, col_a: i64, line_b: i64, col_b: i64) -> bool {
+    line_a < line_b || (line_a == line_b && col_a <= col_b)
+}
+
+/// `hasOverlap`。
+pub fn has_overlap(a: Span, b: Span) -> bool {
+    let lte = position_lte(a.0, a.1, b.0, b.1);
+    let (first, second) = if lte { (a, b) } else { (b, a) };
+    position_lte(second.0, second.1, first.2, first.3)
+}
+
+/// 文字列設定値（`String(config.x || fallback)`）。
+pub fn string_or(value: Option<&serde_json::Value>, fallback: &str) -> String {
+    if crate::js::truthy(value) {
+        crate::js::to_string(value.unwrap())
+    } else {
+        fallback.to_string()
     }
 }
