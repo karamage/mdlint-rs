@@ -28,6 +28,12 @@ mod md024;
 mod md025;
 mod md026;
 mod md027;
+mod md028;
+mod md029;
+mod md030;
+mod md031;
+mod md032;
+mod md033;
 
 /// ルールの定義。
 pub struct Rule {
@@ -62,6 +68,12 @@ pub static RULES: &[Rule] = &[
     md025::RULE,
     md026::RULE,
     md027::RULE,
+    md028::RULE,
+    md029::RULE,
+    md030::RULE,
+    md031::RULE,
+    md032::RULE,
+    md033::RULE,
 ];
 
 /// 行内の `fix` を組み立てる省略記法。
@@ -182,5 +194,13 @@ pub fn string_or(value: Option<&serde_json::Value>, fallback: &str) -> String {
         crate::js::to_string(value.unwrap())
     } else {
         fallback.to_string()
+    }
+}
+
+/// `text.replace(nextLinesRe, "")`（最初の改行以降を切り落とす）。
+pub fn first_line(text: &str) -> &str {
+    match text.find(['\r', '\n']) {
+        Some(i) => &text[..i],
+        None => text,
     }
 }
