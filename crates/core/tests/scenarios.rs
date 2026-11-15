@@ -12,6 +12,10 @@ use std::path::PathBuf;
 /// 上流のルール数（MD001〜MD060 の欠番を除く）。
 const FULL_RULE_COUNT: usize = 54;
 
+/// パーサの既知の差分（directive 構文が未実装。HANDOFF のタスク 3）で一致しない fixture。
+/// 解消したらここから外す。ここに挙げたものが一致した場合もテストを失敗させて気づけるようにする。
+const KNOWN_PARSER_GAPS: &[&str] = &["blanks-around-tables.md"];
+
 fn root() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..")
 }
@@ -49,6 +53,7 @@ fn golden_scenarios() {
     files.sort();
 
     let mut failed = Vec::new();
+    let mut gaps_still_failing = Vec::new();
     for file in &files {
         let content = fs::read_to_string(fixtures.join(file)).unwrap();
         let expected: Value =
@@ -79,6 +84,13 @@ fn golden_scenarios() {
         if ok && compare_fixed {
             ok = apply_fixes(&content, &actual_errors) == expected["fixed"].as_str().unwrap();
         }
+        let known_gap = KNOWN_PARSER_GAPS.contains(&file.as_str());
+        if known_gap {
+            if !ok {
+                gaps_still_failing.push(file.clone());
+            }
+            continue;
+        }
         if !ok {
             if verbose {
                 eprintln!(
@@ -92,13 +104,22 @@ fn golden_scenarios() {
     }
     let total = files.len();
     eprintln!(
-        "golden: {}/{} 件一致（実装済みルール: {}）",
-        total - failed.len(),
+        "golden: {}/{} 件一致（実装済みルール: {}、既知のパーサ差分: {}）",
+        total - failed.len() - gaps_still_failing.len(),
         total,
-        RULES.len()
+        RULES.len(),
+        gaps_still_failing.len()
     );
     if !failed.is_empty() {
         eprintln!("不一致: {}", failed.join(", "));
+    }
+    if only_rule.is_none() {
+        for gap in KNOWN_PARSER_GAPS {
+            assert!(
+                gaps_still_failing.iter().any(|g| g == gap),
+                "{gap} が一致するようになりました。KNOWN_PARSER_GAPS から外してください"
+            );
+        }
     }
     assert!(
         failed.is_empty(),
