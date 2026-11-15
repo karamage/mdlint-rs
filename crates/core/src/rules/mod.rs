@@ -34,6 +34,14 @@ mod md030;
 mod md031;
 mod md032;
 mod md033;
+mod md034;
+mod md035;
+mod md036;
+mod md037;
+mod md038;
+mod md039;
+mod md040;
+mod md041;
 
 /// ルールの定義。
 pub struct Rule {
@@ -74,6 +82,14 @@ pub static RULES: &[Rule] = &[
     md031::RULE,
     md032::RULE,
     md033::RULE,
+    md034::RULE,
+    md035::RULE,
+    md036::RULE,
+    md037::RULE,
+    md038::RULE,
+    md039::RULE,
+    md040::RULE,
+    md041::RULE,
 ];
 
 /// 行内の `fix` を組み立てる省略記法。
