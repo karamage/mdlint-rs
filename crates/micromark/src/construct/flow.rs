@@ -155,9 +155,20 @@ pub fn before_html(tokenizer: &mut Tokenizer) -> State {
 pub fn before_mdx_jsx(tokenizer: &mut Tokenizer) -> State {
     tokenizer.attempt(
         State::Next(StateName::FlowAfter),
-        State::Next(StateName::FlowBeforeHeadingAtx),
+        State::Next(StateName::FlowBeforeDirectiveLeaf),
     );
     State::Retry(StateName::MdxJsxFlowStart)
+}
+
+/// At directive leaf.
+///
+/// micromark 互換: micromark-extension-directive の leaf（`::name`）。
+pub fn before_directive_leaf(tokenizer: &mut Tokenizer) -> State {
+    tokenizer.attempt(
+        State::Next(StateName::FlowAfter),
+        State::Next(StateName::FlowBeforeHeadingAtx),
+    );
+    State::Retry(StateName::DirectiveLeafStart)
 }
 
 /// At heading (atx).

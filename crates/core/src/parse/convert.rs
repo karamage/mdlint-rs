@@ -269,6 +269,131 @@ impl Converter<'_> {
             Name::ListItemMarker => self.leaf(T::ListItemMarker, raw, out),
             Name::ListItemValue => self.leaf(T::ListItemValue, raw, out),
 
+            // micromark 互換: directive（leaf と container）
+            Name::DirectiveLeaf => {
+                let inner = Ctx {
+                    ws: Ws::FirstPrefix,
+                    ..plain
+                };
+                self.branch(T::DirectiveLeaf, raw, inner, out);
+            }
+            Name::DirectiveContainer => {
+                let mut node = Node::new(T::DirectiveContainer, raw.start, raw.end);
+                self.convert_list(&raw.children, flow, &mut node.children);
+                wrap_directive_content(&mut node);
+                push_hoisting_trailing(node, out);
+            }
+            Name::DirectiveContainerFence => {
+                self.branch(T::DirectiveContainerFence, raw, plain, out)
+            }
+            Name::DirectiveLeafLabelString | Name::DirectiveContainerLabelString => {
+                let inner = Ctx { span: true, ..line };
+                let kind = if raw.name == Name::DirectiveLeafLabelString {
+                    T::DirectiveLeafLabelString
+                } else {
+                    T::DirectiveContainerLabelString
+                };
+                self.branch(kind, raw, inner, out);
+            }
+            Name::DirectiveLeafSequence => self.leaf(T::DirectiveLeafSequence, raw, out),
+            Name::DirectiveLeafName => self.leaf(T::DirectiveLeafName, raw, out),
+            Name::DirectiveLeafLabelMarker => self.leaf(T::DirectiveLeafLabelMarker, raw, out),
+            Name::DirectiveLeafAttributesMarker => {
+                self.leaf(T::DirectiveLeafAttributesMarker, raw, out)
+            }
+            Name::DirectiveLeafAttributeName => self.leaf(T::DirectiveLeafAttributeName, raw, out),
+            Name::DirectiveLeafAttributeInitializerMarker => {
+                self.leaf(T::DirectiveLeafAttributeInitializerMarker, raw, out)
+            }
+            Name::DirectiveLeafAttributeValueMarker => {
+                self.leaf(T::DirectiveLeafAttributeValueMarker, raw, out)
+            }
+            Name::DirectiveLeafAttributeValueData => {
+                self.leaf(T::DirectiveLeafAttributeValueData, raw, out)
+            }
+            Name::DirectiveLeafAttributeIdMarker => {
+                self.leaf(T::DirectiveLeafAttributeIdMarker, raw, out)
+            }
+            Name::DirectiveLeafAttributeIdValue => {
+                self.leaf(T::DirectiveLeafAttributeIdValue, raw, out)
+            }
+            Name::DirectiveLeafAttributeClassMarker => {
+                self.leaf(T::DirectiveLeafAttributeClassMarker, raw, out)
+            }
+            Name::DirectiveLeafAttributeClassValue => {
+                self.leaf(T::DirectiveLeafAttributeClassValue, raw, out)
+            }
+            Name::DirectiveLeafLabel => self.branch(T::DirectiveLeafLabel, raw, plain, out),
+            Name::DirectiveLeafAttributes => {
+                self.branch(T::DirectiveLeafAttributes, raw, plain, out)
+            }
+            Name::DirectiveLeafAttribute => self.branch(T::DirectiveLeafAttribute, raw, plain, out),
+            Name::DirectiveLeafAttributeId => {
+                self.branch(T::DirectiveLeafAttributeId, raw, plain, out)
+            }
+            Name::DirectiveLeafAttributeClass => {
+                self.branch(T::DirectiveLeafAttributeClass, raw, plain, out)
+            }
+            Name::DirectiveLeafAttributeValueLiteral => {
+                self.branch(T::DirectiveLeafAttributeValueLiteral, raw, plain, out)
+            }
+            Name::DirectiveLeafAttributeValue => {
+                self.branch(T::DirectiveLeafAttributeValue, raw, plain, out)
+            }
+            Name::DirectiveContainerSequence => self.leaf(T::DirectiveContainerSequence, raw, out),
+            Name::DirectiveContainerName => self.leaf(T::DirectiveContainerName, raw, out),
+            Name::DirectiveContainerLabelMarker => {
+                self.leaf(T::DirectiveContainerLabelMarker, raw, out)
+            }
+            Name::DirectiveContainerAttributesMarker => {
+                self.leaf(T::DirectiveContainerAttributesMarker, raw, out)
+            }
+            Name::DirectiveContainerAttributeName => {
+                self.leaf(T::DirectiveContainerAttributeName, raw, out)
+            }
+            Name::DirectiveContainerAttributeInitializerMarker => {
+                self.leaf(T::DirectiveContainerAttributeInitializerMarker, raw, out)
+            }
+            Name::DirectiveContainerAttributeValueMarker => {
+                self.leaf(T::DirectiveContainerAttributeValueMarker, raw, out)
+            }
+            Name::DirectiveContainerAttributeValueData => {
+                self.leaf(T::DirectiveContainerAttributeValueData, raw, out)
+            }
+            Name::DirectiveContainerAttributeIdMarker => {
+                self.leaf(T::DirectiveContainerAttributeIdMarker, raw, out)
+            }
+            Name::DirectiveContainerAttributeIdValue => {
+                self.leaf(T::DirectiveContainerAttributeIdValue, raw, out)
+            }
+            Name::DirectiveContainerAttributeClassMarker => {
+                self.leaf(T::DirectiveContainerAttributeClassMarker, raw, out)
+            }
+            Name::DirectiveContainerAttributeClassValue => {
+                self.leaf(T::DirectiveContainerAttributeClassValue, raw, out)
+            }
+            Name::DirectiveContainerLabel => {
+                self.branch(T::DirectiveContainerLabel, raw, plain, out)
+            }
+            Name::DirectiveContainerAttributes => {
+                self.branch(T::DirectiveContainerAttributes, raw, plain, out)
+            }
+            Name::DirectiveContainerAttribute => {
+                self.branch(T::DirectiveContainerAttribute, raw, plain, out)
+            }
+            Name::DirectiveContainerAttributeId => {
+                self.branch(T::DirectiveContainerAttributeId, raw, plain, out)
+            }
+            Name::DirectiveContainerAttributeClass => {
+                self.branch(T::DirectiveContainerAttributeClass, raw, plain, out)
+            }
+            Name::DirectiveContainerAttributeValueLiteral => {
+                self.branch(T::DirectiveContainerAttributeValueLiteral, raw, plain, out)
+            }
+            Name::DirectiveContainerAttributeValue => {
+                self.branch(T::DirectiveContainerAttributeValue, raw, plain, out)
+            }
+
             // 引用
             Name::BlockQuote => {
                 let mut node = Node::new(T::BlockQuote, raw.start, raw.end);
@@ -720,7 +845,11 @@ fn push_hoisting_trailing(mut node: Node, out: &mut Vec<Node>) {
 fn is_container(kind: T) -> bool {
     matches!(
         kind,
-        T::ListOrdered | T::ListUnordered | T::BlockQuote | T::GfmFootnoteDefinition
+        T::ListOrdered
+            | T::ListUnordered
+            | T::BlockQuote
+            | T::GfmFootnoteDefinition
+            | T::DirectiveContainer
     )
 }
 
@@ -812,6 +941,7 @@ fn hoists_line_prefix(name: &Name) -> bool {
             | Name::Definition
             | Name::Paragraph
             | Name::CodeFenced
+            | Name::DirectiveLeaf
             | Name::MathFlow
     )
 }
@@ -1064,4 +1194,46 @@ pub(super) fn parse(source: &str) -> Tokens<'_> {
         source,
         list: flattener.list,
     }
+}
+
+/// micromark 互換: `directiveContainerContent` で、開きフェンスの次の改行より後ろを包む。
+///
+/// 上流は開きフェンスの行の改行をコンテナの直下に置き、その後ろ（閉じフェンスを含む）を
+/// `directiveContainerContent` にまとめる。末尾の改行は包まない。
+fn wrap_directive_content(node: &mut Node) {
+    let Some(fence) = node
+        .children
+        .iter()
+        .position(|c| c.kind == T::DirectiveContainerFence)
+    else {
+        return;
+    };
+    // 開きフェンスの行の改行（先頭の lineEndingBlank は lineEnding にする）。
+    let mut start = fence + 1;
+    if let Some(eol) = node.children.get_mut(start) {
+        if matches!(eol.kind, T::LineEnding | T::LineEndingBlank) {
+            eol.kind = T::LineEnding;
+            start += 1;
+        }
+    }
+    let mut end = node.children.len();
+    while end > start
+        && matches!(
+            node.children[end - 1].kind,
+            T::LineEnding | T::LineEndingBlank
+        )
+    {
+        end -= 1;
+    }
+    if start >= end {
+        return;
+    }
+    let inner: Vec<Node> = node.children.drain(start..end).collect();
+    let mut content = Node::new(
+        T::DirectiveContainerContent,
+        inner[0].start,
+        inner[inner.len() - 1].end,
+    );
+    content.children = inner;
+    node.children.insert(start, content);
 }

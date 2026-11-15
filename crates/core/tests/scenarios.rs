@@ -14,7 +14,7 @@ const FULL_RULE_COUNT: usize = 53;
 
 /// パーサの既知の差分（directive 構文が未実装。HANDOFF のタスク 3）で一致しない fixture。
 /// 解消したらここから外す。ここに挙げたものが一致した場合もテストを失敗させて気づけるようにする。
-const KNOWN_PARSER_GAPS: &[&str] = &["blanks-around-tables.md"];
+const KNOWN_PARSER_GAPS: &[&str] = &[];
 
 fn root() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..")

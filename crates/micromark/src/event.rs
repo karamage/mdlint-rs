@@ -20,6 +20,95 @@ pub enum Name {
     /// 対応しなかった attention 列の data。micromark では強調やリンクラベルの内側に
     /// あるときだけ隣接 data と結合される。
     DataAttention,
+    // micromark 互換: micromark-extension-directive の leaf / container（text は markdownlint が無効にしている）。
+    /// micromark の `directiveLeaf`。
+    DirectiveLeaf,
+    /// micromark の `directiveLeafSequence`。
+    DirectiveLeafSequence,
+    /// micromark の `directiveLeafName`。
+    DirectiveLeafName,
+    /// micromark の `directiveLeafLabel`。
+    DirectiveLeafLabel,
+    /// micromark の `directiveLeafLabelMarker`。
+    DirectiveLeafLabelMarker,
+    /// micromark の `directiveLeafLabelString`。
+    DirectiveLeafLabelString,
+    /// micromark の `directiveLeafAttributes`。
+    DirectiveLeafAttributes,
+    /// micromark の `directiveLeafAttributesMarker`。
+    DirectiveLeafAttributesMarker,
+    /// micromark の `directiveLeafAttribute`。
+    DirectiveLeafAttribute,
+    /// micromark の `directiveLeafAttributeId`。
+    DirectiveLeafAttributeId,
+    /// micromark の `directiveLeafAttributeIdMarker`。
+    DirectiveLeafAttributeIdMarker,
+    /// micromark の `directiveLeafAttributeIdValue`。
+    DirectiveLeafAttributeIdValue,
+    /// micromark の `directiveLeafAttributeClass`。
+    DirectiveLeafAttributeClass,
+    /// micromark の `directiveLeafAttributeClassMarker`。
+    DirectiveLeafAttributeClassMarker,
+    /// micromark の `directiveLeafAttributeClassValue`。
+    DirectiveLeafAttributeClassValue,
+    /// micromark の `directiveLeafAttributeName`。
+    DirectiveLeafAttributeName,
+    /// micromark の `directiveLeafAttributeInitializerMarker`。
+    DirectiveLeafAttributeInitializerMarker,
+    /// micromark の `directiveLeafAttributeValueLiteral`。
+    DirectiveLeafAttributeValueLiteral,
+    /// micromark の `directiveLeafAttributeValue`。
+    DirectiveLeafAttributeValue,
+    /// micromark の `directiveLeafAttributeValueMarker`。
+    DirectiveLeafAttributeValueMarker,
+    /// micromark の `directiveLeafAttributeValueData`。
+    DirectiveLeafAttributeValueData,
+    /// micromark の `directiveContainer`。
+    DirectiveContainer,
+    /// micromark の `directiveContainerSequence`。
+    DirectiveContainerSequence,
+    /// micromark の `directiveContainerName`。
+    DirectiveContainerName,
+    /// micromark の `directiveContainerLabel`。
+    DirectiveContainerLabel,
+    /// micromark の `directiveContainerLabelMarker`。
+    DirectiveContainerLabelMarker,
+    /// micromark の `directiveContainerLabelString`。
+    DirectiveContainerLabelString,
+    /// micromark の `directiveContainerAttributes`。
+    DirectiveContainerAttributes,
+    /// micromark の `directiveContainerAttributesMarker`。
+    DirectiveContainerAttributesMarker,
+    /// micromark の `directiveContainerAttribute`。
+    DirectiveContainerAttribute,
+    /// micromark の `directiveContainerAttributeId`。
+    DirectiveContainerAttributeId,
+    /// micromark の `directiveContainerAttributeIdMarker`。
+    DirectiveContainerAttributeIdMarker,
+    /// micromark の `directiveContainerAttributeIdValue`。
+    DirectiveContainerAttributeIdValue,
+    /// micromark の `directiveContainerAttributeClass`。
+    DirectiveContainerAttributeClass,
+    /// micromark の `directiveContainerAttributeClassMarker`。
+    DirectiveContainerAttributeClassMarker,
+    /// micromark の `directiveContainerAttributeClassValue`。
+    DirectiveContainerAttributeClassValue,
+    /// micromark の `directiveContainerAttributeName`。
+    DirectiveContainerAttributeName,
+    /// micromark の `directiveContainerAttributeInitializerMarker`。
+    DirectiveContainerAttributeInitializerMarker,
+    /// micromark の `directiveContainerAttributeValueLiteral`。
+    DirectiveContainerAttributeValueLiteral,
+    /// micromark の `directiveContainerAttributeValue`。
+    DirectiveContainerAttributeValue,
+    /// micromark の `directiveContainerAttributeValueMarker`。
+    DirectiveContainerAttributeValueMarker,
+    /// micromark の `directiveContainerAttributeValueData`。
+    DirectiveContainerAttributeValueData,
+    /// micromark の `directiveContainerFence`。
+    DirectiveContainerFence,
+    /// micromark の `directiveContainerContent`。
+    DirectiveContainerContent,
     /// リスト項目の継続行のインデント（micromark の `listItemIndent`）。
     ListItemIndent,
     /// 脚注定義の継続行のインデント（micromark の `gfmFootnoteDefinitionIndent`）。

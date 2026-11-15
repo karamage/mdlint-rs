@@ -59,6 +59,14 @@ pub enum Name {
     BlankLineStart,
     BlankLineAfter,
 
+    DirectiveLeafStart,
+    DirectiveLeafBefore,
+    DirectiveContainerStart,
+    DirectiveContainerBefore,
+    DirectiveContainerContStart,
+    DirectiveEmit,
+    DocumentContainerNewBeforeNotDirective,
+    FlowBeforeDirectiveLeaf,
     BlockQuoteStart,
     BlockQuoteContStart,
     BlockQuoteContBefore,
@@ -488,6 +496,16 @@ pub fn call(tokenizer: &mut Tokenizer, name: Name) -> State {
         Name::BlankLineStart => construct::blank_line::start,
         Name::BlankLineAfter => construct::blank_line::after,
 
+        Name::DirectiveLeafStart => construct::directive::leaf_start,
+        Name::DirectiveLeafBefore => construct::directive::leaf_before,
+        Name::DirectiveContainerStart => construct::directive::container_start,
+        Name::DirectiveContainerBefore => construct::directive::container_before,
+        Name::DirectiveContainerContStart => construct::directive::container_cont_start,
+        Name::DirectiveEmit => construct::directive::emit,
+        Name::DocumentContainerNewBeforeNotDirective => {
+            construct::document::container_new_before_not_directive
+        }
+        Name::FlowBeforeDirectiveLeaf => construct::flow::before_directive_leaf,
         Name::BlockQuoteStart => construct::block_quote::start,
         Name::BlockQuoteContStart => construct::block_quote::cont_start,
         Name::BlockQuoteContBefore => construct::block_quote::cont_before,

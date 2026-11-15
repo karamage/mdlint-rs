@@ -36,6 +36,8 @@ pub enum Container {
     ListItem,
     /// [GFM: Footnote definition][crate::construct::gfm_footnote_definition].
     GfmFootnoteDefinition,
+    /// micromark 互換: [Directive container][crate::construct::directive].
+    DirectiveContainer,
 }
 
 /// Info used to tokenize a container.
@@ -49,6 +51,8 @@ pub struct ContainerState {
     pub blank_initial: bool,
     /// Size.
     pub size: usize,
+    /// micromark 互換: directive container の閉じフェンスを見つけたか。
+    pub closed: bool,
 }
 
 /// How to handle a byte.
@@ -189,6 +193,10 @@ pub struct TokenizeState<'a> {
     pub document_child_state: Option<State>,
     /// Stack of currently active containers.
     pub document_container_stack: Vec<ContainerState>,
+    /// micromark 互換: directive の走査結果（出力待ちの enter / exit）。
+    pub directive_ops: Vec<crate::construct::directive::Op>,
+    /// micromark 互換: `directive_ops` のうち出力済みの数。
+    pub directive_position: usize,
     /// How many active containers continued.
     pub document_continued: usize,
     /// Index of last `data`.
@@ -342,6 +350,8 @@ impl<'a> Tokenizer<'a> {
             tokenize_state: TokenizeState {
                 connect: false,
                 document_container_stack: vec![],
+                directive_ops: vec![],
+                directive_position: 0,
                 document_exits: vec![],
                 document_continued: 0,
                 document_lazy_accepting_before: false,

@@ -103,6 +103,7 @@ pub fn container_existing_before(tokenizer: &mut Tokenizer) -> State {
             Container::BlockQuote => StateName::BlockQuoteContStart,
             Container::GfmFootnoteDefinition => StateName::GfmFootnoteDefinitionContStart,
             Container::ListItem => StateName::ListItemContStart,
+            Container::DirectiveContainer => StateName::DirectiveContainerContStart,
         };
 
         tokenizer.attempt(
@@ -127,6 +128,13 @@ pub fn container_existing_before(tokenizer: &mut Tokenizer) -> State {
 /// ```
 pub fn container_existing_after(tokenizer: &mut Tokenizer) -> State {
     tokenizer.tokenize_state.document_continued += 1;
+    // micromark 互換: directive container の閉じフェンスの行は、中にあるコンテナ
+    // （リストなど）には属さない。これ以上は継続させず、それらを閉じる。
+    let continued = tokenizer.tokenize_state.document_continued;
+    let last = &tokenizer.tokenize_state.document_container_stack[continued - 1];
+    if last.kind == Container::DirectiveContainer && last.closed {
+        return State::Retry(StateName::DocumentContainerNewBefore);
+    }
     State::Retry(StateName::DocumentContainerExistingBefore)
 }
 
@@ -166,6 +174,7 @@ pub fn container_new_before(tokenizer: &mut Tokenizer) -> State {
             kind: Container::BlockQuote,
             blank_initial: false,
             size: 0,
+            closed: false,
         });
     // Swap the existing container with the new one.
     tokenizer
@@ -194,6 +203,7 @@ pub fn container_new_before_not_block_quote(tokenizer: &mut Tokenizer) -> State 
         kind: Container::ListItem,
         blank_initial: false,
         size: 0,
+        closed: false,
     };
 
     tokenizer.attempt(
@@ -218,6 +228,7 @@ pub fn container_new_before_not_list(tokenizer: &mut Tokenizer) -> State {
         kind: Container::GfmFootnoteDefinition,
         blank_initial: false,
         size: 0,
+        closed: false,
     };
 
     tokenizer.attempt(
@@ -234,7 +245,26 @@ pub fn container_new_before_not_list(tokenizer: &mut Tokenizer) -> State {
 ///     ^
 /// ```
 pub fn container_new_before_not_footnote_definition(tokenizer: &mut Tokenizer) -> State {
-    // It wasn’t a new block quote, list item, or footnote definition.
+    // micromark 互換: directive container?
+    // We replace the empty footnote definition container for this new one.
+    tokenizer.tokenize_state.document_container_stack
+        [tokenizer.tokenize_state.document_continued] = ContainerState {
+        kind: Container::DirectiveContainer,
+        blank_initial: false,
+        size: 0,
+        closed: false,
+    };
+
+    tokenizer.attempt(
+        State::Next(StateName::DocumentContainerNewAfter),
+        State::Next(StateName::DocumentContainerNewBeforeNotDirective),
+    );
+    State::Retry(StateName::DirectiveContainerStart)
+}
+
+/// At new containers, after not a directive container.
+pub fn container_new_before_not_directive(tokenizer: &mut Tokenizer) -> State {
+    // It wasn’t a new block quote, list item, footnote definition, or directive.
     // Swap the new container (in the middle) with the existing one (at the end).
     // Drop what was in the middle.
     tokenizer
@@ -495,6 +525,7 @@ fn exit_containers(tokenizer: &mut Tokenizer, phase: &Phase) -> Result<(), messa
                 Container::BlockQuote => Name::BlockQuote,
                 Container::GfmFootnoteDefinition => Name::GfmFootnoteDefinition,
                 Container::ListItem => Name::ListItem,
+                Container::DirectiveContainer => Name::DirectiveContainer,
             };
 
             exits.push(Event {
