@@ -816,6 +816,19 @@ impl Converter<'_> {
 ///
 /// micromark はコンテナを「最後の中身の終端」で閉じるため、末尾の改行は外側に並ぶ。
 fn push_hoisting_trailing(mut node: Node, out: &mut Vec<Node>) {
+    // micromark 互換: 開きフェンスだけの directive container は、次の行が lazy で
+    // nonLazyLine の確認に失敗するため、フェンス行の改行まで自身に含めて閉じる。
+    // 親のコンテナも、その改行を含めた位置で閉じる。
+    if ends_with_fence_eol(&node) {
+        if let Some(last) = node.children.last_mut() {
+            if last.kind == T::LineEndingBlank {
+                last.kind = T::LineEnding;
+            }
+        }
+        out.push(node);
+        hoist_leading(out);
+        return;
+    }
     let mut keep = node.children.len();
     while keep > 0
         && matches!(
@@ -840,6 +853,22 @@ fn push_hoisting_trailing(mut node: Node, out: &mut Vec<Node>) {
     out.push(node);
     hoist_leading(out);
     out.extend(hoisted);
+}
+
+/// 末尾の子をたどった先が「フェンス + 改行だけ」の directive container か。
+fn ends_with_fence_eol(node: &Node) -> bool {
+    match node.kind {
+        T::DirectiveContainer => {
+            matches!(node.children.as_slice(),
+                [f, e] if f.kind == T::DirectiveContainerFence
+                    && matches!(e.kind, T::LineEnding | T::LineEndingBlank))
+        }
+        T::ListUnordered | T::ListOrdered | T::BlockQuote => node
+            .children
+            .last()
+            .map_or(false, ends_with_fence_eol),
+        _ => false,
+    }
 }
 
 fn is_container(kind: T) -> bool {

@@ -12,7 +12,7 @@ use std::path::PathBuf;
 /// 上流のルール数（MD001〜MD060 の欠番を除く）。
 const FULL_RULE_COUNT: usize = 53;
 
-/// パーサの既知の差分（directive 構文が未実装。HANDOFF のタスク 3）で一致しない fixture。
+/// パーサの既知の差分で一致しない fixture（現在は無し）。
 /// 解消したらここから外す。ここに挙げたものが一致した場合もテストを失敗させて気づけるようにする。
 const KNOWN_PARSER_GAPS: &[&str] = &[];
 

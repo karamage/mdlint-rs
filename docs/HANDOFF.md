@@ -58,20 +58,21 @@ tools/tokdiff.sh            1 ファイル分の token 差分を表示（例: to
 ### 完了
 
 1. **オラクル**: 上流のテスト 436 件の golden（lint 結果・fix 後本文・token 木）を生成済み。
-2. **パーサ**: token 木が **436 件中 433 件で上流と完全一致**。
+2. **パーサ**: token 木が **436 件すべてで上流と完全一致**。
    - 確認: `cargo +stable-aarch64-apple-darwin run -q -p mdlint-core --example dump_tokens -- tests/fixtures/markdownlint tests/golden/tokens`
    - 比較では、どのルールも参照しない 2 つの値を除外している（`lineEnding` の終端と、`undefinedReference` の子 data の分割位置）。
 3. **エンジン**（`engine.rs`）: 移植済み。ルールと合わせて golden で検証済み（下記 5）。
    - 移植済みの機能: BOM 除去、改行の正規化、front matter、インライン設定（configure-file・disable/enable・capture/restore・disable-line・disable-next-line、`lastIndex` の持ち越しも再現）、getEffectiveConfig（alias・tag・severity）、結果のソート、applyFixes。
 4. **helpers / doc / js** の移植。単体テストは 8 件すべて通過。
-5. **全 53 ルールの移植と golden 突き合わせ**: `cargo +stable-aarch64-apple-darwin test -p mdlint-core --test scenarios -- --nocapture` で **436 件中 435 件が一致**（lint 結果と fix 後の本文の両方）。
-   - 一致しない 1 件は `blanks-around-tables.md`。directive 構文が未実装のためで、`KNOWN_PARSER_GAPS` に登録してある。directive を実装して一致したらテストが失敗するので、その一覧から外す。
+5. **全 53 ルールの移植と golden 突き合わせ**: `cargo +stable-aarch64-apple-darwin test -p mdlint-core --test scenarios -- --nocapture` で **436 件すべてが一致**（lint 結果と fix 後の本文の両方）。
+   - `KNOWN_PARSER_GAPS` は空。パーサに差分が出たらここへ登録すると、解消時にテストが失敗して気づける。
    - `MDLINT_RULE=MD044` で 1 ルールに絞れる。`MDLINT_VERBOSE=1` で差分を表示する。
 
 ### vendor 版 markdown-rs への主な改造
 
 micromark との差を埋めるために入れた改造。どれも上流のソースか golden で根拠を確認済み。
 
+- directive 構文（`construct/directive.rs`。leaf `::name` と container `:::name`、text は無効）を常に有効にした。`DirectiveLeaf*`・`DirectiveContainer*` イベント、`ContainerState.closed`（閉じフェンス）を追加。`directiveContainerContent` は convert.rs で合成する。開きフェンスだけで lazy 行が続く container は、フェンス行の改行まで含めて閉じる（`ends_with_fence_eol`）。
 - 新しいイベント名: `DataUnmerged`（ラベル開始の残骸）、`DataAttention`（未対応の `*`・`_` 列）、`ListItemIndent`、`GfmFootnoteDefinitionIndent`、`UndefinedReference*`。
 - `label_end.rs`: markdownlint の shim を再現し、未定義参照の合成 token を作る（`record_undefined_reference`）。
 - `heading_atx.rs`: resolver を micromark の `resolveHeadingAtx` と同じ規則にした。
@@ -90,7 +91,6 @@ golden は既定設定で取っているが、上流の fixture が `markdownlin
 残る穴は次のとおり。
 - fixture に現れない設定の組み合わせ（上流の `test/*.json` や、設定の型が不正な場合）。
 - CJK・絵文字を含む自前 fixture（UTF-16 の列、MD060 の幅、MD044 の `\b`）。上流の fixture にはほとんどない。
-- `blanks-around-tables.md` が `KNOWN_PARSER_GAPS` でテストから丸ごと除外されているため、そのファイルでの他ルールの結果も未検証。
 オラクル（`tools/oracle/dump.mjs`）に設定付きの実行や自前 fixture を足して golden を作り、`scenarios.rs` に加える。
 
 ### 2. 近似で済ませている箇所（golden で差が出たら正確に直す）
@@ -102,12 +102,11 @@ golden は既定設定で取っているが、上流の fixture が `markdownlin
 - `js::translate_regex` は文字クラス内の `\S`・`\W`・`\D` を変換しない（Rust の Unicode 版のまま）。組み込みのパターンでは使わないようにしてある（MD039 は手書きの走査）。ユーザー指定のパターン（MD026・MD036・MD043・MD044・MD051）では起こりうる。
 - `js::regex`（fancy-regex 用）は、`(?-u:\b)` を解釈できないので ASCII の単語境界を先読み・後読みへ置き換えている。`regex` crate 側（`js::builtin`）はそのまま。
 
-### 3. directive 構文（残り 3 件の token 差分。lint の不一致は blanks-around-tables.md の 1 件）
+### 3. directive 構文の差分検証
 
-`blanks-around-tables.md` / `micromark-directive-extension-syntax.md` / `micromark-regressions.md` が該当する。
-- markdownlint は `micromark-extension-directive` の container（`:::name`）と leaf（`::name`）を有効にしている。text（インライン）は無効。
-- markdown-rs には実装がないので、vendor 側に construct を追加する。container の中身はネストした flow として扱う。
-- Docusaurus の admonition（`:::note`）で実際に使われる構文なので、省略しない。
+fixture 436 件は一致済み。未検証の挙動をオラクル（`tools/oracle/tokens.mjs`）と突き合わせる。
+- 名前中のタブ、colon 数によるネスト、閉じていない container、ラベルのエスケープ・入れ子の `[]`、属性の端のケース。
+- インデントされたフェンス（`initialSize` は未実装）、lazy 行、リスト・引用内の container、コードフェンス内。
 
 ### 4. CLI（crates/cli、markdownlint-cli2 互換）
 
