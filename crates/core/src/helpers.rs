@@ -257,7 +257,9 @@ pub fn reference_link_image_data(doc: &Doc) -> ReferenceData {
         } else {
             &mut data.references
         };
-        dictionary.get_or_insert_with(reference, Vec::new).push(datum);
+        dictionary
+            .get_or_insert_with(reference, Vec::new)
+            .push(datum);
     };
     let tokens = doc.filter(
         &[
@@ -315,10 +317,11 @@ pub fn reference_link_image_data(doc: &Doc) -> ReferenceData {
             T::GfmFootnoteCall | T::Image | T::Link => {
                 let children = doc.children(id);
                 let mut is_shortcut = children.len() == 1;
-                let is_full_or_collapsed = children.len() == 2
-                    && !children.iter().any(|&c| doc.kind(c) == T::Resource);
+                let is_full_or_collapsed =
+                    children.len() == 2 && !children.iter().any(|&c| doc.kind(c) == T::Resource);
                 let label_text = doc.descendant(id, &[&[T::Label], &[T::LabelText]]);
-                let reference_string = doc.descendant(id, &[&[T::Reference], &[T::ReferenceString]]);
+                let reference_string =
+                    doc.descendant(id, &[&[T::Reference], &[T::ReferenceString]]);
                 let mut label = get_text(label_text);
                 if !is_shortcut && !is_full_or_collapsed {
                     let marker = children
@@ -331,7 +334,10 @@ pub fn reference_link_image_data(doc: &Doc) -> ReferenceData {
                         .iter()
                         .copied()
                         .filter(|&c| {
-                            matches!(doc.kind(c), T::GfmFootnoteCallMarker | T::GfmFootnoteCallString)
+                            matches!(
+                                doc.kind(c),
+                                T::GfmFootnoteCallMarker | T::GfmFootnoteCallString
+                            )
                         })
                         .collect();
                     if let (Some(_), Some(_)) = (marker, string) {
@@ -343,16 +349,27 @@ pub fn reference_link_image_data(doc: &Doc) -> ReferenceData {
                 }
                 if is_shortcut || is_full_or_collapsed {
                     let reference = get_text(reference_string);
-                    let label = if reference.is_empty() { label } else { reference };
+                    let label = if reference.is_empty() {
+                        label
+                    } else {
+                        reference
+                    };
                     add(&mut data, id, &label, is_shortcut);
                 }
             }
-            T::UndefinedReferenceCollapsed | T::UndefinedReferenceFull | T::UndefinedReferenceShortcut => {
+            T::UndefinedReferenceCollapsed
+            | T::UndefinedReferenceFull
+            | T::UndefinedReferenceShortcut => {
                 let inner = doc.descendant(id, &[&[T::UndefinedReference]]);
                 let label: String = inner
                     .map(|inner| doc.tokens.children(inner).map(|c| doc.text(c)).collect())
                     .unwrap_or_default();
-                add(&mut data, id, &label, t.kind == T::UndefinedReferenceShortcut);
+                add(
+                    &mut data,
+                    id,
+                    &label,
+                    t.kind == T::UndefinedReferenceShortcut,
+                );
             }
             _ => {}
         }
@@ -424,9 +441,18 @@ mod tests {
 
     #[test]
     fn clear_comments() {
-        assert_eq!(clear_html_comment_text("a <!-- bc --> d"), "a <!-- .. --> d");
-        assert_eq!(clear_html_comment_text("<!--\nab  \nc\n-->"), "<!--\n....\n.\n-->");
-        assert_eq!(clear_html_comment_text("x <!-- a--b --> y"), "x <!-- a--b --> y");
+        assert_eq!(
+            clear_html_comment_text("a <!-- bc --> d"),
+            "a <!-- .. --> d"
+        );
+        assert_eq!(
+            clear_html_comment_text("<!--\nab  \nc\n-->"),
+            "<!--\n....\n.\n-->"
+        );
+        assert_eq!(
+            clear_html_comment_text("x <!-- a--b --> y"),
+            "x <!-- a--b --> y"
+        );
     }
 
     #[test]

@@ -1,0 +1,108 @@
+//! 上流の golden（tests/golden/lint）との突き合わせ。
+//!
+//! 実装済みのルール（`RULES`）に関する違反だけを比較する。
+//! 全ルールが揃っている場合は fix 後の本文も比較する。
+//! `MDLINT_RULE=MD009` で 1 ルールに絞り、`MDLINT_VERBOSE=1` で差分を表示する。
+
+use mdlint_core::{apply_fixes, lint_content, Options, RULES};
+use serde_json::{json, Value};
+use std::fs;
+use std::path::PathBuf;
+
+/// 上流のルール数（MD001〜MD060 の欠番を除く）。
+const FULL_RULE_COUNT: usize = 54;
+
+fn root() -> PathBuf {
+    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..")
+}
+
+/// `null` のキーを取り除く（上流は undefined のキーを出力しない）。
+fn strip_nulls(value: &mut Value) {
+    match value {
+        Value::Object(map) => {
+            map.retain(|_, v| !v.is_null());
+            map.values_mut().for_each(strip_nulls);
+        }
+        Value::Array(items) => items.iter_mut().for_each(strip_nulls),
+        _ => {}
+    }
+}
+
+#[test]
+fn golden_scenarios() {
+    let only_rule = std::env::var("MDLINT_RULE").ok();
+    let verbose = std::env::var("MDLINT_VERBOSE").is_ok();
+    let implemented: Vec<&str> = RULES.iter().map(|r| r.names[0]).collect();
+    let in_scope = |name: &str| match &only_rule {
+        Some(only) => name == only,
+        None => implemented.contains(&name),
+    };
+    let compare_fixed = RULES.len() == FULL_RULE_COUNT && only_rule.is_none();
+
+    let fixtures = root().join("tests/fixtures/markdownlint");
+    let golden = root().join("tests/golden/lint");
+    let mut files: Vec<_> = fs::read_dir(&fixtures)
+        .unwrap()
+        .map(|e| e.unwrap().file_name().into_string().unwrap())
+        .filter(|f| f.ends_with(".md"))
+        .collect();
+    files.sort();
+
+    let mut failed = Vec::new();
+    for file in &files {
+        let content = fs::read_to_string(fixtures.join(file)).unwrap();
+        let expected: Value =
+            serde_json::from_str(&fs::read_to_string(golden.join(format!("{file}.json"))).unwrap())
+                .unwrap();
+        let actual_errors = lint_content(file, &content, &Options::default());
+
+        let mut want: Vec<Value> = expected["errors"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .filter(|e| in_scope(e["ruleNames"][0].as_str().unwrap()))
+            .cloned()
+            .collect();
+        let mut got: Vec<Value> = actual_errors
+            .iter()
+            .filter(|e| in_scope(e.rule_names[0]))
+            .map(|e| {
+                let mut v = serde_json::to_value(e).unwrap();
+                v.as_object_mut().unwrap().remove("ruleInformation");
+                v
+            })
+            .collect();
+        want.iter_mut().for_each(strip_nulls);
+        got.iter_mut().for_each(strip_nulls);
+
+        let mut ok = want == got;
+        if ok && compare_fixed {
+            ok = apply_fixes(&content, &actual_errors) == expected["fixed"].as_str().unwrap();
+        }
+        if !ok {
+            if verbose {
+                eprintln!(
+                    "--- {file}\nexpected: {}\nactual:   {}",
+                    json!(want),
+                    json!(got)
+                );
+            }
+            failed.push(file.clone());
+        }
+    }
+    let total = files.len();
+    eprintln!(
+        "golden: {}/{} 件一致（実装済みルール: {}）",
+        total - failed.len(),
+        total,
+        RULES.len()
+    );
+    if !failed.is_empty() {
+        eprintln!("不一致: {}", failed.join(", "));
+    }
+    assert!(
+        failed.is_empty(),
+        "{} 件が golden と一致しません",
+        failed.len()
+    );
+}

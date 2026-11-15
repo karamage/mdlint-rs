@@ -325,7 +325,12 @@ struct InlineScanner {
 }
 
 impl InlineScanner {
-    fn scan(&mut self, lines: &[&str], mut each: impl FnMut(&str, &str, usize), mut each_line: impl FnMut()) {
+    fn scan(
+        &mut self,
+        lines: &[&str],
+        mut each: impl FnMut(&str, &str, usize),
+        mut each_line: impl FnMut(),
+    ) {
         let re = inline_comment_start_re();
         for (index, line) in lines.iter().enumerate() {
             loop {
@@ -369,7 +374,11 @@ fn apply_enable_disable(action: &str, parameter: &str, state: u64) -> u64 {
             set(rule);
         }
     } else {
-        for item in trimmed.to_uppercase().split(js::is_space).filter(|s| !s.is_empty()) {
+        for item in trimmed
+            .to_uppercase()
+            .split(js::is_space)
+            .filter(|s| !s.is_empty())
+        {
             for &rule in aliases().get(item) {
                 set(rule);
             }
@@ -449,7 +458,8 @@ fn enabled_rules_per_line(lines: &[&str], options: &Options) -> LineRules {
                 if disable_line || disable_next {
                     let target = line_number + usize::from(disable_next);
                     if target < per_line.len() {
-                        per_line[target] = apply_enable_disable(action, parameter, per_line[target]);
+                        per_line[target] =
+                            apply_enable_disable(action, parameter, per_line[target]);
                     }
                 }
             },
@@ -645,13 +655,19 @@ fn apply_fix(line: &str, fix: &NormalizedFix, line_ending: &str) -> Option<Strin
     let edit_index = fix.edit_column - 1;
     let head = js::slice(line, 0, edit_index);
     let tail = js::slice_from(line, edit_index + fix.delete_count.max(0) as usize);
-    Some(format!("{head}{}{tail}", fix.insert_text.replace('\n', line_ending)))
+    Some(format!(
+        "{head}{}{tail}",
+        fix.insert_text.replace('\n', line_ending)
+    ))
 }
 
 /// 修正を適用する（`applyFixes`）。
 pub fn apply_fixes(input: &str, errors: &[LintError]) -> String {
     let line_ending = preferred_line_ending(input);
-    let mut lines: Vec<Option<String>> = split_lines(input).into_iter().map(|l| Some(l.to_string())).collect();
+    let mut lines: Vec<Option<String>> = split_lines(input)
+        .into_iter()
+        .map(|l| Some(l.to_string()))
+        .collect();
     let mut fixes: Vec<NormalizedFix> = errors
         .iter()
         .filter_map(|e| e.fix_info.as_ref().map(|f| normalize_fix(f, e.line_number)))
