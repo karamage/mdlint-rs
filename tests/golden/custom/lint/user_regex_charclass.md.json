@@ -1,0 +1,63 @@
+{
+ "errors": [
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD036",
+    "no-emphasis-as-heading"
+   ],
+   "ruleDescription": "Emphasis used instead of a heading",
+   "errorDetail": null,
+   "errorContext": "強調1",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD043",
+    "required-headings"
+   ],
+   "ruleDescription": "Required heading structure",
+   "errorDetail": "Expected: %% [\\S]+ [\\W]+ [\\D]+; Actual: ## 日本語 テスト 123",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 35,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[link3](#123)",
+   "errorRange": [
+    1,
+    13
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 33,
+   "ruleNames": [
+    "MD059",
+    "descriptive-link-text"
+   ],
+   "ruleDescription": "Link text should be descriptive",
+   "errorDetail": null,
+   "errorContext": "[link]",
+   "errorRange": [
+    2,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# User Regex Character Classes\n\n<!-- markdownlint-configure-file {\n  \"MD026\": { \"punctuation\": \"\\\\W\" },\n  \"MD036\": { \"punctuation\": \"\\\\D\" },\n  \"MD043\": {\n    \"headings\": [\n      \"# User Regex Character Classes\",\n      \"%% [\\\\S]+ [\\\\W]+ [\\\\D]+\",\n      \"%% [\\\\s\\\\S]+\",\n      \"*\"\n    ]\n  },\n  \"MD051\": {\n    \"ignored_pattern\": \"^[\\\\W\\\\D]+$\"\n  }\n} -->\n\n## 日本語 テスト 123\n\n## あいう !@# ١٢٣\n\n## 見出し！\n\n## 見出しa\n\n**強調あ**\n\n**強調1**\n\n**強調١**\n\n[link](#---)\n[link2](#日本語)\n[link3](#123)\n[link4](#١٢٣)\n"
+}

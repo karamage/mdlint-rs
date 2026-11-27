@@ -4,10 +4,11 @@
 //! 全ルールが揃っている場合は fix 後の本文も比較する。
 //! `MDLINT_RULE=MD009` で 1 ルールに絞り、`MDLINT_VERBOSE=1` で差分を表示する。
 
-use mdlint_core::{apply_fixes, lint_content, Options, RULES};
+use mdlint_core::{apply_fixes, js, lint_content, FrontMatter, Options, RULES};
 use serde_json::{json, Value};
 use std::fs;
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
+use std::rc::Rc;
 
 /// 上流のルール数（MD001〜MD060 の欠番を除く）。
 const FULL_RULE_COUNT: usize = 53;
@@ -32,8 +33,7 @@ fn strip_nulls(value: &mut Value) {
     }
 }
 
-#[test]
-fn golden_scenarios() {
+fn run_golden_dir(fixtures: &Path, golden: &Path, known_gaps: &[&str], label: &str) {
     let only_rule = std::env::var("MDLINT_RULE").ok();
     let verbose = std::env::var("MDLINT_VERBOSE").is_ok();
     let implemented: Vec<&str> = RULES.iter().map(|r| r.names[0]).collect();
@@ -43,9 +43,7 @@ fn golden_scenarios() {
     };
     let compare_fixed = RULES.len() == FULL_RULE_COUNT && only_rule.is_none();
 
-    let fixtures = root().join("tests/fixtures/markdownlint");
-    let golden = root().join("tests/golden/lint");
-    let mut files: Vec<_> = fs::read_dir(&fixtures)
+    let mut files: Vec<_> = fs::read_dir(fixtures)
         .unwrap()
         .map(|e| e.unwrap().file_name().into_string().unwrap())
         .filter(|f| f.ends_with(".md"))
@@ -84,7 +82,7 @@ fn golden_scenarios() {
         if ok && compare_fixed {
             ok = apply_fixes(&content, &actual_errors) == expected["fixed"].as_str().unwrap();
         }
-        let known_gap = KNOWN_PARSER_GAPS.contains(&file.as_str());
+        let known_gap = known_gaps.contains(&file.as_str());
         if known_gap {
             if !ok {
                 gaps_still_failing.push(file.clone());
@@ -104,7 +102,7 @@ fn golden_scenarios() {
     }
     let total = files.len();
     eprintln!(
-        "golden: {}/{} 件一致（実装済みルール: {}、既知のパーサ差分: {}）",
+        "{label}: {}/{} 件一致（実装済みルール: {}、既知のパーサ差分: {}）",
         total - failed.len() - gaps_still_failing.len(),
         total,
         RULES.len(),
@@ -114,7 +112,7 @@ fn golden_scenarios() {
         eprintln!("不一致: {}", failed.join(", "));
     }
     if only_rule.is_none() {
-        for gap in KNOWN_PARSER_GAPS {
+        for gap in known_gaps {
             assert!(
                 gaps_still_failing.iter().any(|g| g == gap),
                 "{gap} が一致するようになりました。KNOWN_PARSER_GAPS から外してください"
@@ -123,7 +121,112 @@ fn golden_scenarios() {
     }
     assert!(
         failed.is_empty(),
-        "{} 件が golden と一致しません",
+        "{label}: {} 件が golden と一致しません",
+        failed.len()
+    );
+}
+
+#[test]
+fn golden_scenarios() {
+    run_golden_dir(
+        &root().join("tests/fixtures/markdownlint"),
+        &root().join("tests/golden/lint"),
+        KNOWN_PARSER_GAPS,
+        "golden",
+    );
+}
+
+#[test]
+fn golden_custom_scenarios() {
+    run_golden_dir(
+        &root().join("tests/fixtures/custom"),
+        &root().join("tests/golden/custom/lint"),
+        &[],
+        "custom",
+    );
+}
+
+#[test]
+fn golden_config_cases() {
+    let verbose = std::env::var("MDLINT_VERBOSE").is_ok();
+    let cases: Vec<Value> = serde_json::from_str(
+        &fs::read_to_string(root().join("tests/fixtures/config_cases.json")).unwrap(),
+    )
+    .unwrap();
+    let golden: Value = serde_json::from_str(
+        &fs::read_to_string(root().join("tests/golden/config_cases.json")).unwrap(),
+    )
+    .unwrap();
+    let mut failed = Vec::new();
+    for case in &cases {
+        let name = case["name"].as_str().unwrap();
+        let mut opts = Options::default();
+        if let Some(o) = case.get("options").and_then(Value::as_object) {
+            if let Some(cfg) = o.get("config").and_then(Value::as_object) {
+                opts.config = cfg.clone();
+            }
+            if let Some(no_inline) = o.get("noInlineConfig").and_then(Value::as_bool) {
+                opts.no_inline_config = no_inline;
+            }
+            if o.get("frontMatter") == Some(&Value::Null) {
+                opts.front_matter = FrontMatter::None;
+            }
+            if let Some(pat) = o.get("frontMatterRegex").and_then(Value::as_str) {
+                opts.front_matter = FrontMatter::Custom(Rc::new(js::regex(pat, false).unwrap()));
+            }
+        }
+        let mut inputs: Vec<(String, String)> = Vec::new();
+        if let Some(files) = case.get("files").and_then(Value::as_array) {
+            for f in files {
+                let rel = f.as_str().unwrap();
+                let content = fs::read_to_string(root().join(rel)).unwrap();
+                inputs.push((rel.to_string(), content));
+            }
+        }
+        if let Some(strings) = case.get("strings").and_then(Value::as_object) {
+            for (k, v) in strings {
+                inputs.push((k.clone(), v.as_str().unwrap().to_string()));
+            }
+        }
+        let expected_case = &golden[name];
+        for (key, content) in inputs {
+            let actual_errors = lint_content(&key, &content, &opts);
+            let mut want: Vec<Value> = expected_case[&key]["errors"].as_array().unwrap().clone();
+            let mut got: Vec<Value> = actual_errors
+                .iter()
+                .map(|e| {
+                    let mut v = serde_json::to_value(e).unwrap();
+                    v.as_object_mut().unwrap().remove("ruleInformation");
+                    v
+                })
+                .collect();
+            want.iter_mut().for_each(strip_nulls);
+            got.iter_mut().for_each(strip_nulls);
+            let fixed_ok = apply_fixes(&content, &actual_errors)
+                == expected_case[&key]["fixed"].as_str().unwrap();
+            if want != got || !fixed_ok {
+                if verbose {
+                    eprintln!(
+                        "--- {name}::{key}\nexpected: {}\nactual:   {}\nfixed_ok: {fixed_ok}",
+                        json!(want),
+                        json!(got)
+                    );
+                }
+                failed.push(format!("{name}::{key}"));
+            }
+        }
+    }
+    eprintln!(
+        "config_cases: {} ケース検証、不一致 {} 件",
+        cases.len(),
+        failed.len()
+    );
+    if !failed.is_empty() {
+        eprintln!("不一致: {}", failed.join(", "));
+    }
+    assert!(
+        failed.is_empty(),
+        "config_cases: {} 件が golden と一致しません",
         failed.len()
     );
 }

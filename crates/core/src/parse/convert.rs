@@ -92,6 +92,9 @@ struct Ctx {
     span: bool,
     /// 変換中の子を持つ親が、行の中身（コンテナ接頭辞の後ろ）の先頭から始まるか。
     at_start: bool,
+    /// 外側にある「インデント付き directiveContainer」の個数。
+    /// 内側の directiveContainer の最初の行に並ぶ外側の linePrefix を識別するために使う。
+    outer_indented_directives: usize,
 }
 
 struct Converter<'a> {
@@ -117,6 +120,7 @@ impl Converter<'_> {
         if ctx.flow {
             wrap_content(out, first);
             fix_container_exits(out, first);
+            extend_unclosed_directive_at_eof(out, first, self.source.len());
         }
         if ctx.span {
             merge_span_data(out, first);
@@ -145,6 +149,9 @@ impl Converter<'_> {
                         | Name::ListItemIndent
                         | Name::GfmFootnoteDefinitionIndent
                 ))
+            || (index > 0
+                && siblings[index - 1].name == Name::SpaceOrTab
+                && out.last().is_some_and(|n| n.kind == T::LinePrefix))
             || raw.start.off == self.line_starts[(raw.start.line - 1) as usize];
         let ctx = Ctx { at_start, ..ctx };
         let plain = Ctx {
@@ -278,9 +285,33 @@ impl Converter<'_> {
                 self.branch(T::DirectiveLeaf, raw, inner, out);
             }
             Name::DirectiveContainer => {
+                // 開きフェンス自身がインデント（直前の linePrefix）を持つか判定する。
+                // ただし外側のインデント付き directive が 1 つも無い場合に限らず、
+                // 同じ行の直前に自分用の SpaceOrTab が並んでいるかで判断する。
+                let own_prefix = index > 0
+                    && siblings[index - 1].name == Name::SpaceOrTab
+                    && siblings[index - 1].end == raw.start
+                    && {
+                        // 同じ行の先頭にある SpaceOrTab の個数が outer_indented_directives より多いなら自分用のインデント。
+                        let mut k = index;
+                        let mut prefixes = 0usize;
+                        while k > 0
+                            && siblings[k - 1].name == Name::SpaceOrTab
+                            && siblings[k - 1].start.line == raw.start.line
+                        {
+                            prefixes += 1;
+                            k -= 1;
+                        }
+                        prefixes > ctx.outer_indented_directives
+                    };
+                let inner_flow = Ctx {
+                    outer_indented_directives: ctx.outer_indented_directives
+                        + usize::from(own_prefix),
+                    ..flow
+                };
                 let mut node = Node::new(T::DirectiveContainer, raw.start, raw.end);
-                self.convert_list(&raw.children, flow, &mut node.children);
-                wrap_directive_content(&mut node);
+                self.convert_list(&raw.children, inner_flow, &mut node.children);
+                wrap_directive_content(&mut node, ctx.outer_indented_directives);
                 push_hoisting_trailing(node, out);
             }
             Name::DirectiveContainerFence => {
@@ -761,6 +792,7 @@ impl Converter<'_> {
                             flow: false,
                             span: false,
                             at_start: true,
+                            outer_indented_directives: 0,
                         };
                         converter.convert_list(&child.children, ctx, &mut string.children);
                         out.push(string);
@@ -781,6 +813,7 @@ impl Converter<'_> {
             flow: false,
             span: false,
             at_start: true,
+            outer_indented_directives: 0,
         };
         if self.html_flow || is_html_flow_comment(self.text(raw.start, raw.end)) {
             self.convert_list(&raw.children, ctx, &mut node.children);
@@ -804,6 +837,7 @@ impl Converter<'_> {
                 flow: true,
                 span: false,
                 at_start: true,
+                outer_indented_directives: 0,
             };
             inner.convert_list(&raws, root, &mut node.children);
             mark_html_flow(&mut node.children);
@@ -863,10 +897,9 @@ fn ends_with_fence_eol(node: &Node) -> bool {
                 [f, e] if f.kind == T::DirectiveContainerFence
                     && matches!(e.kind, T::LineEnding | T::LineEndingBlank))
         }
-        T::ListUnordered | T::ListOrdered | T::BlockQuote => node
-            .children
-            .last()
-            .map_or(false, ends_with_fence_eol),
+        T::ListUnordered | T::ListOrdered | T::BlockQuote => {
+            node.children.last().map_or(false, ends_with_fence_eol)
+        }
         _ => false,
     }
 }
@@ -1210,6 +1243,7 @@ pub(super) fn parse(source: &str) -> Tokens<'_> {
         flow: true,
         span: false,
         at_start: true,
+        outer_indented_directives: 0,
     };
     converter.convert_list(&raws, root, &mut nodes);
     let mut flattener = Flattener {
@@ -1225,11 +1259,100 @@ pub(super) fn parse(source: &str) -> Tokens<'_> {
     }
 }
 
+/// 閉じフェンスを持たない directiveContainer が末尾の改行群を経て EOF に達している場合、
+/// それらの改行を `directiveContainer`（および `directiveContainerContent`）の中へ取り込む。
+///
+/// 上流 micromark は閉じフェンス無しで EOF まで続く container について、末尾の改行も
+/// `chunkDocument` の内側に含める。
+fn extend_unclosed_directive_at_eof(out: &mut Vec<Node>, first: usize, source_len: usize) {
+    // 末尾に合成された未定義参照トークン（label_end の shim）を飛ばして本文の終端を見る。
+    let mut end = out.len();
+    while end > first
+        && matches!(
+            out[end - 1].kind,
+            T::UndefinedReferenceShortcut
+                | T::UndefinedReferenceCollapsed
+                | T::UndefinedReferenceFull
+        )
+    {
+        end -= 1;
+    }
+    if end <= first {
+        return;
+    }
+    if out[end - 1].end.off as usize != source_len {
+        return;
+    }
+    let mut last_non_eol = end;
+    while last_non_eol > first
+        && matches!(
+            out[last_non_eol - 1].kind,
+            T::LineEnding | T::LineEndingBlank
+        )
+    {
+        last_non_eol -= 1;
+    }
+    if last_non_eol == first || last_non_eol == end {
+        return;
+    }
+    let idx = last_non_eol - 1;
+    if out[idx].kind != T::DirectiveContainer {
+        return;
+    }
+    // 閉じフェンスがあるコンテナ（directiveContainerContent の末尾が DirectiveContainerFence）は対象外。
+    let has_closing_fence = out[idx].children.last().is_some_and(|c| {
+        c.kind == T::DirectiveContainerContent
+            && c.children
+                .last()
+                .is_some_and(|k| k.kind == T::DirectiveContainerFence)
+    });
+    if has_closing_fence {
+        return;
+    }
+    let trailing: Vec<Node> = out.drain(last_non_eol..end).collect();
+    let new_end = trailing.last().unwrap().end;
+    let node = &mut out[idx];
+    node.end = new_end;
+    if let Some(content) = node
+        .children
+        .last_mut()
+        .filter(|c| c.kind == T::DirectiveContainerContent)
+    {
+        content.end = new_end;
+        content.children.extend(trailing);
+    } else {
+        // 開きフェンス直後に空行だけがあって EOF の場合。
+        let mut iter = trailing.into_iter();
+        if node
+            .children
+            .last()
+            .is_some_and(|c| c.kind == T::DirectiveContainerFence)
+        {
+            if let Some(mut eol) = iter.next() {
+                if eol.kind == T::LineEndingBlank {
+                    eol.kind = T::LineEnding;
+                }
+                node.children.push(eol);
+            }
+        }
+        let rest: Vec<Node> = iter.collect();
+        if !rest.is_empty() {
+            let mut content = Node::new(
+                T::DirectiveContainerContent,
+                rest[0].start,
+                rest[rest.len() - 1].end,
+            );
+            content.children = rest;
+            node.children.push(content);
+        }
+    }
+}
+
 /// micromark 互換: `directiveContainerContent` で、開きフェンスの次の改行より後ろを包む。
 ///
 /// 上流は開きフェンスの行の改行をコンテナの直下に置き、その後ろ（閉じフェンスを含む）を
 /// `directiveContainerContent` にまとめる。末尾の改行は包まない。
-fn wrap_directive_content(node: &mut Node) {
+fn wrap_directive_content(node: &mut Node, outer_indented_directives: usize) {
     let Some(fence) = node
         .children
         .iter()
@@ -1243,6 +1366,21 @@ fn wrap_directive_content(node: &mut Node) {
         if matches!(eol.kind, T::LineEnding | T::LineEndingBlank) {
             eol.kind = T::LineEnding;
             start += 1;
+        }
+    }
+    // 外側のコンテナ（引用・リスト・脚注・インデント付き directive）の接頭辞は
+    // directiveContainerContent の手前に並ぶ。
+    let mut skipped_line_prefixes = 0usize;
+    while start < node.children.len() {
+        match node.children[start].kind {
+            T::BlockQuotePrefix | T::ListItemIndent | T::GfmFootnoteDefinitionIndent => {
+                start += 1;
+            }
+            T::LinePrefix if skipped_line_prefixes < outer_indented_directives => {
+                skipped_line_prefixes += 1;
+                start += 1;
+            }
+            _ => break,
         }
     }
     let mut end = node.children.len();

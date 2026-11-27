@@ -1,0 +1,137 @@
+{
+ "errors": [
+  {
+   "lineNumber": 11,
+   "ruleNames": [
+    "MD013",
+    "line-length"
+   ],
+   "ruleDescription": "Line length",
+   "errorDetail": "Expected: 80; Actual: 101",
+   "errorContext": null,
+   "errorRange": [
+    81,
+    21
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    10,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 10,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD049",
+    "emphasis-style"
+   ],
+   "ruleDescription": "Emphasis style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "deleteCount": 1,
+    "insertText": "*"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    34,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 34,
+    "deleteCount": 2,
+    "insertText": "**"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    42,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 42,
+    "deleteCount": 2,
+    "insertText": "**"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[https://example.com](https://...",
+   "errorRange": [
+    1,
+    42
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 42,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 32,
+   "ruleNames": [
+    "MD059",
+    "descriptive-link-text"
+   ],
+   "ruleDescription": "Link text should be descriptive",
+   "errorDetail": null,
+   "errorContext": "[here]",
+   "errorRange": [
+    2,
+    4
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Wrong Types Extended\n\n<!-- markdownlint-configure-file {\n  \"MD044\": { \"names\": 0, \"code_blocks\": \"yes\", \"html_elements\": 0 },\n  \"MD048\": { \"style\": 0 },\n  \"MD049\": { \"style\": 0 },\n  \"MD050\": { \"style\": 0 },\n  \"MD051\": { \"ignore_case\": 1, \"ignored_pattern\": 0 },\n  \"MD052\": { \"shortcut_syntax\": 1, \"ignored_labels\": 0 },\n  \"MD053\": { \"ignored_definitions\": 0 },\n  \"MD054\": { \"autolink\": 1, \"inline\": 1, \"full\": 1, \"collapsed\": 1, \"shortcut\": 1, \"url_inline\": 0 },\n  \"MD055\": { \"style\": 0 },\n  \"MD058\": { \"enabled\": 1 },\n  \"MD059\": { \"prohibited_texts\": 0 },\n  \"MD060\": { \"style\": 0, \"aligned_delimiter\": 1 }\n} -->\n\njavascript and 123 and true and null.\n\n```js\ncode\n```\n\n*em* and *em* and **strong** and **strong**.\n\n<https://example.com>\n\n| a | b |\n|---|---|\n| 1 | 2 |\n\n[here](https://example.com)\n"
+}

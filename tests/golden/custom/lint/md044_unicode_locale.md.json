@@ -1,0 +1,305 @@
+{
+ "errors": [
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    23,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 23,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    2,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 2,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: JavaScript; Actual: javascript",
+   "errorContext": null,
+   "errorRange": [
+    15,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 15,
+    "deleteCount": 10,
+    "insertText": "JavaScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: TypeScript; Actual: typescript",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    10
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 10,
+    "insertText": "TypeScript"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: Node.js; Actual: node.js",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    7
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 7,
+    "insertText": "Node.js"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 25,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: Node.js; Actual: NODE.JS",
+   "errorContext": null,
+   "errorRange": [
+    24,
+    7
+   ],
+   "fixInfo": {
+    "editColumn": 24,
+    "deleteCount": 7,
+    "insertText": "Node.js"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: café; Actual: Café",
+   "errorContext": null,
+   "errorRange": [
+    8,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 4,
+    "insertText": "café"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: foo-bar; Actual: FOO-BAR",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    7
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 7,
+    "insertText": "foo-bar"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: abc; Actual: ABC",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 3,
+    "insertText": "abc"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: abc; Actual: aBc",
+   "errorContext": null,
+   "errorRange": [
+    7,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 7,
+    "deleteCount": 3,
+    "insertText": "abc"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: äbc; Actual: ÄBC",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "deleteCount": 3,
+    "insertText": "äbc"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: äbc; Actual: äBc",
+   "errorContext": null,
+   "errorRange": [
+    19,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 19,
+    "deleteCount": 3,
+    "insertText": "äbc"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 29,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: 日本語API; Actual: 日本語api",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    6
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 6,
+    "insertText": "日本語API"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD044",
+    "proper-names"
+   ],
+   "ruleDescription": "Proper names should have the correct capitalization",
+   "errorDetail": "Expected: 😀Emoji; Actual: 😀emoji",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    7
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 7,
+    "insertText": "😀Emoji"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# MD044 Unicode and LocaleCompare\n\n<!-- markdownlint-configure-file {\n  \"MD044\": {\n    \"names\": [\n      \"JavaScript\",\n      \"TypeScript\",\n      \"Node.js\",\n      \"café\",\n      \"CAFÉ\",\n      \"foo-bar\",\n      \"foo_bar\",\n      \"Abc\",\n      \"abc\",\n      \"Äbc\",\n      \"äbc\",\n      \"日本語API\",\n      \"😀Emoji\"\n    ]\n  }\n} -->\n\nJavaScript は日本語と隣接しても JavaScript言語 でどうなるか。\néJavaScript と JavaScripté の境界判定。\nNode.js と TypeScript と Node.js。\ncafe と café と café と CAFÉ。\nfoo-bar と FOO_BAR。\nabc と abc と äbc と äbc。\n日本語API と 日本語API。\n😀Emoji と 😀Emoji。\n"
+}

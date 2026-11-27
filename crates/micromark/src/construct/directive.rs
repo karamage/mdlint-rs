@@ -23,6 +23,7 @@ use crate::state::{Name as StateName, State};
 use crate::tokenizer::Tokenizer;
 use crate::util::char::{kind_after_index, Kind};
 use crate::util::constant::TAB_SIZE;
+use crate::util::slice::{Position, Slice};
 use alloc::vec::Vec;
 
 /// 走査で得た 1 つの enter / exit。
@@ -95,9 +96,9 @@ impl<'a> Scan<'a> {
         matches!(self.byte(), Some(b' ' | b'\t'))
     }
 
-    /// `markdownLineEndingOrSpace`（改行と空白。タブは含まない）。
+    /// `markdownLineEndingOrSpace`（改行・空白・タブ）。
     fn is_eol_or_space(&self) -> bool {
-        matches!(self.byte(), Some(b'\n' | b'\r' | b' '))
+        matches!(self.byte(), Some(b'\n' | b'\r' | b' ' | b'\t'))
     }
 
     fn kind(&self) -> Kind {
@@ -530,14 +531,27 @@ fn scan_container_open(bytes: &[u8], index: usize) -> Option<(Vec<Op>, usize)> {
 }
 
 /// container の閉じフェンスを走査する。`index` は行頭（コンテナ接頭辞の後ろ）。
-fn scan_container_close(bytes: &[u8], index: usize, size: usize) -> Option<Vec<Op>> {
+fn scan_container_close(
+    bytes: &[u8],
+    index: usize,
+    size: usize,
+    max_indent: usize,
+) -> Option<Vec<Op>> {
     let mut scan = Scan::new(bytes, index, Flavor::Container);
-    // 最大 3 文字のインデント（linePrefix）。
+    // インデント（linePrefix）。codeIndented が有効なら最大 3 列（タブはタブストップ展開で数える）。
     let start = scan.index;
     let mut count = 0;
-    while count < TAB_SIZE - 1 && scan.is_space() {
+    while scan.is_space() {
+        let step = if scan.is_byte(b'\t') {
+            TAB_SIZE - (count % TAB_SIZE)
+        } else {
+            1
+        };
+        if count.saturating_add(step) > max_indent {
+            break;
+        }
         scan.consume();
-        count += 1;
+        count += step;
     }
     if scan.index > start {
         scan.ops.push(Op {
@@ -605,10 +619,22 @@ pub fn leaf_before(tokenizer: &mut Tokenizer) -> State {
 ///     ^
 /// ```
 pub fn container_start(tokenizer: &mut Tokenizer) -> State {
+    let index = tokenizer.tokenize_state.document_continued;
     if matches!(tokenizer.current, Some(b'\t' | b' ')) {
+        // 自身が linePrefix を消費したことを印として残す（外側の SpaceOrTab と区別する）。
+        tokenizer.tokenize_state.document_container_stack[index].initial_size = 1;
         tokenizer.attempt(State::Next(StateName::DirectiveContainerBefore), State::Nok);
-        State::Retry(space_or_tab_min_max(tokenizer, 0, TAB_SIZE - 1))
+        State::Retry(space_or_tab_min_max(
+            tokenizer,
+            0,
+            if tokenizer.parse_state.options.constructs.code_indented {
+                TAB_SIZE - 1
+            } else {
+                usize::MAX
+            },
+        ))
     } else {
+        tokenizer.tokenize_state.document_container_stack[index].initial_size = 0;
         State::Retry(StateName::DirectiveContainerBefore)
     }
 }
@@ -621,7 +647,24 @@ pub fn container_before(tokenizer: &mut Tokenizer) -> State {
     match scan_container_open(tokenizer.parse_state.bytes, tokenizer.point.index) {
         Some((ops, size)) => {
             let index = tokenizer.tokenize_state.document_continued;
-            tokenizer.tokenize_state.document_container_stack[index].size = size;
+            let initial_size =
+                if tokenizer.tokenize_state.document_container_stack[index].initial_size != 0
+                    && tokenizer
+                        .events
+                        .last()
+                        .is_some_and(|e| e.name == Name::SpaceOrTab)
+                {
+                    Slice::from_position(
+                        tokenizer.parse_state.bytes,
+                        &Position::from_exit_event(&tokenizer.events, tokenizer.events.len() - 1),
+                    )
+                    .len()
+                } else {
+                    0
+                };
+            let container = &mut tokenizer.tokenize_state.document_container_stack[index];
+            container.size = size;
+            container.initial_size = initial_size;
             tokenizer.tokenize_state.directive_ops = ops;
             tokenizer.tokenize_state.directive_position = 0;
             State::Retry(StateName::DirectiveEmit)
@@ -641,23 +684,39 @@ pub fn container_before(tokenizer: &mut Tokenizer) -> State {
 /// ```
 pub fn container_cont_start(tokenizer: &mut Tokenizer) -> State {
     let index = tokenizer.tokenize_state.document_continued;
-    let (closed, size) = {
+    let (closed, size, initial_size) = {
         let container = &tokenizer.tokenize_state.document_container_stack[index];
-        (container.closed, container.size)
+        (container.closed, container.size, container.initial_size)
     };
     // 閉じフェンスの次の行では継続しない。
     if closed {
         return State::Nok;
     }
-    match scan_container_close(tokenizer.parse_state.bytes, tokenizer.point.index, size) {
+    let max_indent = if tokenizer.parse_state.options.constructs.code_indented {
+        TAB_SIZE - 1
+    } else {
+        usize::MAX
+    };
+    match scan_container_close(
+        tokenizer.parse_state.bytes,
+        tokenizer.point.index,
+        size,
+        max_indent,
+    ) {
         Some(ops) => {
             tokenizer.tokenize_state.document_container_stack[index].closed = true;
             tokenizer.tokenize_state.directive_ops = ops;
             tokenizer.tokenize_state.directive_position = 0;
             State::Retry(StateName::DirectiveEmit)
         }
-        // 中身の行。接頭辞は何も消費しない。
-        None => State::Ok,
+        // 中身の行。開きフェンスのインデント（initialSize）分までを linePrefix として消費する。
+        None => {
+            if initial_size > 0 && matches!(tokenizer.current, Some(b'\t' | b' ')) {
+                State::Retry(space_or_tab_min_max(tokenizer, 0, initial_size))
+            } else {
+                State::Ok
+            }
+        }
     }
 }
 

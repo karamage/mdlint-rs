@@ -1,0 +1,227 @@
+{
+ "errors": [
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 5",
+   "errorContext": null,
+   "errorRange": [
+    5,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 5,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 6,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 12",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 8,
+   "ruleNames": [
+    "MD019",
+    "no-multiple-space-atx"
+   ],
+   "ruleDescription": "Multiple spaces after hash on atx style heading",
+   "errorDetail": null,
+   "errorContext": "##  複数のスペースと😀見出し",
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 24,
+   "ruleNames": [
+    "MD024",
+    "no-duplicate-heading"
+   ],
+   "ruleDescription": "Multiple headings with the same content",
+   "errorDetail": null,
+   "errorContext": "重複見出し 😀",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/日本語",
+   "errorRange": [
+    8,
+    23
+   ],
+   "fixInfo": {
+    "editColumn": 8,
+    "deleteCount": 23,
+    "insertText": "<https://example.com/日本語>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 12,
+   "ruleNames": [
+    "MD034",
+    "no-bare-urls"
+   ],
+   "ruleDescription": "Bare URL used",
+   "errorDetail": null,
+   "errorContext": "https://example.com/😀",
+   "errorRange": [
+    34,
+    22
+   ],
+   "fixInfo": {
+    "editColumn": 34,
+    "deleteCount": 22,
+    "insertText": "<https://example.com/😀>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD038",
+    "no-space-in-code"
+   ],
+   "ruleDescription": "Spaces inside code span elements",
+   "errorDetail": null,
+   "errorContext": "`コード スパン `",
+   "errorRange": [
+    31,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 31,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 10,
+   "ruleNames": [
+    "MD039",
+    "no-space-in-links"
+   ],
+   "ruleDescription": "Spaces inside link text",
+   "errorDetail": null,
+   "errorContext": "[リンク ]",
+   "errorRange": [
+    40,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 40,
+    "deleteCount": 1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 20,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "deleteCount": 2,
+    "insertText": "**"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 20,
+   "ruleNames": [
+    "MD050",
+    "strong-style"
+   ],
+   "ruleDescription": "Strong style",
+   "errorDetail": "Expected: asterisk; Actual: underscore",
+   "errorContext": null,
+   "errorRange": [
+    22,
+    2
+   ],
+   "fixInfo": {
+    "editColumn": 22,
+    "deleteCount": 2,
+    "insertText": "**"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 18,
+   "ruleNames": [
+    "MD051",
+    "link-fragments"
+   ],
+   "ruleDescription": "Link fragments should be valid",
+   "errorDetail": null,
+   "errorContext": "[存在しない](#ない見出し)",
+   "errorRange": [
+    23,
+    15
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 16,
+   "ruleNames": [
+    "MD059",
+    "descriptive-link-text"
+   ],
+   "ruleDescription": "Link text should be descriptive",
+   "errorDetail": null,
+   "errorContext": "[click here]",
+   "errorRange": [
+    2,
+    10
+   ],
+   "fixInfo": null,
+   "severity": "error"
+  }
+ ],
+ "fixed": "# 日本語の見出し 😀\n\nこれは長い日本語の行です。絵文字🚀やサロゲートペア👨‍👩‍👧‍👦を含む行で文字数と列番号の計算がUTF-16単位で一致するかを検証します。\n\n日本語の末尾空白  \nタブ文字 と絵文字😀 の位置\n\n## 複数のスペースと😀見出し\n\n* 絵文字 😀 *強調 の中に空白* と `コード スパン` と [リンク](https://example.com)\n\n裸のURL: <https://example.com/日本語> と <https://example.com/😀>\n\n![代替テキストなし]()\n\n[click here](https://example.com) と [ここをクリック](https://example.com)\n\n[見出しリンク](#日本語の見出し-) と [存在しない](#ない見出し)\n\n😀 **太字** と **アンダースコア**\n\n### 重複見出し 😀\n\n### 重複見出し 😀\n"
+}

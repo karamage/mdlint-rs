@@ -51,6 +51,8 @@ pub struct ContainerState {
     pub blank_initial: bool,
     /// Size.
     pub size: usize,
+    /// micromark 互換: directive container の開きフェンスのインデント幅（`initialSize`）。
+    pub initial_size: usize,
     /// micromark 互換: directive container の閉じフェンスを見つけたか。
     pub closed: bool,
 }

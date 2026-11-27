@@ -1,0 +1,434 @@
+{
+ "errors": [
+  {
+   "lineNumber": 45,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 3",
+   "errorContext": null,
+   "errorRange": [
+    12,
+    3
+   ],
+   "fixInfo": {
+    "editColumn": 12,
+    "deleteCount": 3
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 134,
+   "ruleNames": [
+    "MD009",
+    "no-trailing-spaces"
+   ],
+   "ruleDescription": "Trailing spaces",
+   "errorDetail": "Expected: 0 or 2; Actual: 4",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    4
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 4
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 13,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 4",
+   "errorContext": null,
+   "errorRange": [
+    4,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 4,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 43,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 11",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 44,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 13",
+   "errorContext": null,
+   "errorRange": [
+    13,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 13,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 173,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 11",
+   "errorContext": null,
+   "errorRange": [
+    11,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 11,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 177,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 180,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 181,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 182,
+   "ruleNames": [
+    "MD010",
+    "no-hard-tabs"
+   ],
+   "ruleDescription": "Hard tabs",
+   "errorDetail": "Column: 1",
+   "errorContext": null,
+   "errorRange": [
+    1,
+    1
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 1,
+    "insertText": " "
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 191,
+   "ruleNames": [
+    "MD012",
+    "no-multiple-blanks"
+   ],
+   "ruleDescription": "Multiple consecutive blank lines",
+   "errorDetail": "Expected: 1; Actual: 2",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 192,
+   "ruleNames": [
+    "MD012",
+    "no-multiple-blanks"
+   ],
+   "ruleDescription": "Multiple consecutive blank lines",
+   "errorDetail": "Expected: 1; Actual: 3",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 93,
+   "ruleNames": [
+    "MD028",
+    "no-blanks-blockquote"
+   ],
+   "ruleDescription": "Blank line inside blockquote",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 169,
+   "ruleNames": [
+    "MD028",
+    "no-blanks-blockquote"
+   ],
+   "ruleDescription": "Blank line inside blockquote",
+   "errorDetail": null,
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 116,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 116,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 117,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": ":::",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 118,
+   "ruleNames": [
+    "MD031",
+    "blanks-around-fences"
+   ],
+   "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 118,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 103,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "first",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 104,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 149,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "- item 1",
+   "errorRange": null,
+   "fixInfo": {
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 150,
+   "ruleNames": [
+    "MD032",
+    "blanks-around-lists"
+   ],
+   "ruleDescription": "Lists should be surrounded by blank lines",
+   "errorDetail": null,
+   "errorContext": "- item 2",
+   "errorRange": null,
+   "fixInfo": {
+    "lineNumber": 151,
+    "insertText": "\n"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 116,
+   "ruleNames": [
+    "MD040",
+    "fenced-code-language"
+   ],
+   "ruleDescription": "Fenced code blocks should have a language specified",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 118,
+   "ruleNames": [
+    "MD040",
+    "fenced-code-language"
+   ],
+   "ruleDescription": "Fenced code blocks should have a language specified",
+   "errorDetail": null,
+   "errorContext": "```",
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 109,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: indented; Actual: fenced",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 116,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: indented; Actual: fenced",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 118,
+   "ruleNames": [
+    "MD046",
+    "code-block-style"
+   ],
+   "ruleDescription": "Code block style",
+   "errorDetail": "Expected: indented; Actual: fenced",
+   "errorContext": null,
+   "errorRange": null,
+   "fixInfo": null,
+   "severity": "error"
+  },
+  {
+   "lineNumber": 144,
+   "ruleNames": [
+    "MD053",
+    "link-image-reference-definitions"
+   ],
+   "ruleDescription": "Link and image reference definitions should be needed",
+   "errorDetail": "Unused link or image reference definition: \"^fn\"",
+   "errorContext": "[^fn]: :::fn-note",
+   "errorRange": [
+    1,
+    17
+   ],
+   "fixInfo": {
+    "deleteCount": -1
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# Directive Edge Cases\n\n## Name edge cases\n\n::leaf\n::leaf-name\n::leaf_name\n::leaf-\n::leaf_\n::-leaf\n::_leaf\n::日本語\n::a b\n::a!b\n::\n:::\n::::\n\n## Leaf label edge cases\n\n::leaf[]\n::leaf[simple label]\n::leaf[with *emphasis* and `code`]\n::leaf[escaped \\[brackets\\] and \\\\]\n::leaf[nested [brackets [deep]]]\n::leaf[unclosed\n::leaf[a\nb]\n\n## Leaf attributes edge cases\n\n::leaf{}\n::leaf{#id}\n::leaf{.cls1.cls2}\n::leaf{#id.cls1 key=val k2=\"v 2\" k3='v 3' bool}\n::leaf{ #id .c  a = \"b\" }\n::leaf{a=\"\" b=''}\n::leaf{#}\n::leaf{.}\n::leaf{a=}\n::leaf{a=\"unclosed}\n::leaf{a=\"b\"c}\n::leaf{a=b c}\n::leaf{a=\"b\" }\n::leaf{k=v}\n::leaf[lbl]{#id.c a=b}\n\n## Container nesting by colon count\n\n::::outer\nouter text\n\n:::inner\ninner text\n:::\n\nafter inner\n::::\n\n:::extra-close\nbody\n:::::\n\n:::short-close-stays-inside\nbody\n::\nstill inside\n:::\n\n## Indented fences\n\n  ::indented-leaf[lbl]{a=b}\n\n  :::indented-container\n  body line\n    indented body\n  :::\n\n   :::indent3\n   line1\n      code?\n   :::\n\n    :::indent4-is-code\n    body\n    :::\n\n## Container inside blockquote and list\n\n> :::bq-note\n> inside bq\n> :::\n\n> :::bq-unclosed-by-exit\n> inside bq\noutside bq\n\n- :::list-note\n  inside list\n  :::\n\n- :::list-note-lazy\n  first\n\nlazy line\n  :::\n\n## Code fence interaction\n\n```markdown\n:::not-a-directive\nbody\n:::\n```\n\n:::has-code\n\n```\n:::\n\n```\n:::\n```\n\n## Extra edge cases\n\nParagraph before leaf\n::leaf-after-para\n\nParagraph before container\n:::container-after-para\nbody\n:::\n\n  :::indented-blank\n  a\n\n  b\n  :::\n\n  ::::outer-indented\n  :::inner-in-indented\n  text\n  :::\n  ::::\n\n    body in footnote\n    :::\n\n:::has-list\n\n- item 1\n- item 2\n\n:::\n\n:::empty-body\n:::\n\n:::blank-only\n\n:::\n\n:::note[Title *here*]{#id .cls a=\"1\"}\ncontent\n:::\n\n> :::bq-blank\n> line 1\n>\n> line 2\n> :::\n\n> :::bq-only-fence\nlazy after fence\n\n::leaf{#id .cls}\n\n:::tab-close\nbody\n :::\n:::\n\n :::tab-open\n body\n :::\n\n## Unclosed container at EOF\n\n:::unclosed-eof\nline 1\n\nline 2\n"
+}

@@ -1,0 +1,4721 @@
+{
+ "default_unset": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##  Heading 2 {MD019}",
+     "errorRange": [
+      4,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 5,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##   Heading 3 {MD019}",
+     "errorRange": [
+      4,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 2
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "# Heading 1 {MD018}\n\n## Heading 2 {MD019}\n\n## Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "## Heading",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "default_true": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##  Heading 2 {MD019}",
+     "errorRange": [
+      4,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 5,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##   Heading 3 {MD019}",
+     "errorRange": [
+      4,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 2
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "# Heading 1 {MD018}\n\n## Heading 2 {MD019}\n\n## Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "## Heading",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "default_false": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [],
+   "fixed": "#Heading 1 {MD018}\n\n##  Heading 2 {MD019}\n\n##   Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "default_truthy": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##  Heading 2 {MD019}",
+     "errorRange": [
+      4,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 5,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##   Heading 3 {MD019}",
+     "errorRange": [
+      4,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 2
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "# Heading 1 {MD018}\n\n## Heading 2 {MD019}\n\n## Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "## Heading",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "default_falsy": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [],
+   "fixed": "#Heading 1 {MD018}\n\n##  Heading 2 {MD019}\n\n##   Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "default_error": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##  Heading 2 {MD019}",
+     "errorRange": [
+      4,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 5,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##   Heading 3 {MD019}",
+     "errorRange": [
+      4,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 2
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "# Heading 1 {MD018}\n\n## Heading 2 {MD019}\n\n## Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "## Heading",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "default_warning": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "warning"
+    },
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##  Heading 2 {MD019}",
+     "errorRange": [
+      4,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 1
+     },
+     "severity": "warning"
+    },
+    {
+     "lineNumber": 5,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##   Heading 3 {MD019}",
+     "errorRange": [
+      4,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 2
+     },
+     "severity": "warning"
+    },
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "warning"
+    }
+   ],
+   "fixed": "# Heading 1 {MD018}\n\n## Heading 2 {MD019}\n\n## Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "## Heading",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "warning"
+    }
+   ],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "default_multiple_true": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##  Heading 2 {MD019}",
+     "errorRange": [
+      4,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 5,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##   Heading 3 {MD019}",
+     "errorRange": [
+      4,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 2
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "# Heading 1 {MD018}\n\n## Heading 2 {MD019}\n\n## Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "## Heading",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "default_multiple_false": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [],
+   "fixed": "#Heading 1 {MD018}\n\n##  Heading 2 {MD019}\n\n##   Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "disable_rules": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    }
+   ],
+   "fixed": "# Heading 1 {MD018}\n\n##  Heading 2 {MD019}\n\n##   Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "disable_rules_falsy": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    }
+   ],
+   "fixed": "# Heading 1 {MD018}\n\n##  Heading 2 {MD019}\n\n##   Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "enable_rules_mixed_case": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##  Heading 2 {MD019}",
+     "errorRange": [
+      4,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 5,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##   Heading 3 {MD019}",
+     "errorRange": [
+      4,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 2
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "#Heading 1 {MD018}\n\n## Heading 2 {MD019}\n\n## Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "## Heading",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "enable_rules_warning": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##  Heading 2 {MD019}",
+     "errorRange": [
+      4,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 1
+     },
+     "severity": "warning"
+    },
+    {
+     "lineNumber": 5,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##   Heading 3 {MD019}",
+     "errorRange": [
+      4,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 2
+     },
+     "severity": "warning"
+    },
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "warning"
+    }
+   ],
+   "fixed": "#Heading 1 {MD018}\n\n## Heading 2 {MD019}\n\n## Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "## Heading",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "warning"
+    }
+   ],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "enable_rules_object_severity_warning": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##  Heading 2 {MD019}",
+     "errorRange": [
+      4,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 1
+     },
+     "severity": "warning"
+    },
+    {
+     "lineNumber": 5,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##   Heading 3 {MD019}",
+     "errorRange": [
+      4,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 2
+     },
+     "severity": "warning"
+    },
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "warning"
+    }
+   ],
+   "fixed": "#Heading 1 {MD018}\n\n## Heading 2 {MD019}\n\n## Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "## Heading",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "warning"
+    }
+   ],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "enable_rules_object_enabled_false": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    }
+   ],
+   "fixed": "# Heading 1 {MD018}\n\n##  Heading 2 {MD019}\n\n##   Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "enable_rules_object_enabled_falsy": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    }
+   ],
+   "fixed": "# Heading 1 {MD018}\n\n##  Heading 2 {MD019}\n\n##   Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "disable_tag": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "#Heading 1 {MD018}\n\n##  Heading 2 {MD019}\n\n##   Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "## Heading",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "enable_tag_warning": {
+  "tests/fixtures/markdownlint/atx_heading_spacing.md": {
+   "errors": [
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 1 {MD018}",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "warning"
+    },
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##  Heading 2 {MD019}",
+     "errorRange": [
+      4,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 1
+     },
+     "severity": "warning"
+    },
+    {
+     "lineNumber": 5,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "##   Heading 3 {MD019}",
+     "errorRange": [
+      4,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 2
+     },
+     "severity": "warning"
+    }
+   ],
+   "fixed": "# Heading 1 {MD018}\n\n## Heading 2 {MD019}\n\n## Heading 3 {MD019}\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  },
+  "tests/fixtures/markdownlint/first_heading_bad_atx.md": {
+   "errors": [],
+   "fixed": "## Heading\n\n<!-- markdownlint-configure-file {\n  \"first-line-heading\": false\n} -->\n"
+  }
+ },
+ "style_all": {
+  "tests/fixtures/markdownlint/break-all-the-rules.md": {
+   "errors": [
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD001",
+      "heading-increment"
+     ],
+     "ruleDescription": "Heading levels should only increment by one level at a time",
+     "errorDetail": "Expected: h3; Actual: h4",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 5,
+     "ruleNames": [
+      "MD003",
+      "heading-style"
+     ],
+     "ruleDescription": "Heading style",
+     "errorDetail": "Expected: atx; Actual: atx_closed",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 31,
+     "ruleNames": [
+      "MD003",
+      "heading-style"
+     ],
+     "ruleDescription": "Heading style",
+     "errorDetail": "Expected: atx; Actual: atx_closed",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 8,
+     "ruleNames": [
+      "MD004",
+      "ul-style"
+     ],
+     "ruleDescription": "Unordered list style",
+     "errorDetail": "Expected: asterisk; Actual: plus",
+     "errorContext": null,
+     "errorRange": [
+      2,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "deleteCount": 1,
+      "insertText": "*"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 12,
+     "ruleNames": [
+      "MD005",
+      "list-indent"
+     ],
+     "ruleDescription": "Inconsistent indentation for list items at the same level",
+     "errorDetail": "Expected: 3; Actual: 2",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      4
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 8,
+     "ruleNames": [
+      "MD007",
+      "ul-indent"
+     ],
+     "ruleDescription": "Unordered list indentation",
+     "errorDetail": "Expected: 0; Actual: 1",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      4
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1,
+      "insertText": ""
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 11,
+     "ruleNames": [
+      "MD007",
+      "ul-indent"
+     ],
+     "ruleDescription": "Unordered list indentation",
+     "errorDetail": "Expected: 2; Actual: 3",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      5
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1,
+      "insertText": ""
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 14,
+     "ruleNames": [
+      "MD009",
+      "no-trailing-spaces"
+     ],
+     "ruleDescription": "Trailing spaces",
+     "errorDetail": "Expected: 0 or 2; Actual: 1",
+     "errorContext": null,
+     "errorRange": [
+      17,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 17,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 14,
+     "ruleNames": [
+      "MD010",
+      "no-hard-tabs"
+     ],
+     "ruleDescription": "Hard tabs",
+     "errorDetail": "Column: 1",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1,
+      "insertText": " "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 16,
+     "ruleNames": [
+      "MD011",
+      "no-reversed-links"
+     ],
+     "ruleDescription": "Reversed link syntax",
+     "errorDetail": "(name)[link]",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      12
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 12,
+      "insertText": "[name](link)"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 18,
+     "ruleNames": [
+      "MD012",
+      "no-multiple-blanks"
+     ],
+     "ruleDescription": "Multiple consecutive blank lines",
+     "errorDetail": "Expected: 1; Actual: 2",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": {
+      "deleteCount": -1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 21,
+     "ruleNames": [
+      "MD013",
+      "line-length"
+     ],
+     "ruleDescription": "Line length",
+     "errorDetail": "Expected: 80; Actual: 97",
+     "errorContext": null,
+     "errorRange": [
+      81,
+      17
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 23,
+     "ruleNames": [
+      "MD014",
+      "commands-show-output"
+     ],
+     "ruleDescription": "Dollar signs used before commands without showing output",
+     "errorDetail": null,
+     "errorContext": "$ dollar {MD014}",
+     "errorRange": [
+      5,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 5,
+      "deleteCount": 2
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 25,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 4 {MD018}",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 27,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#  Heading 5 {MD019}",
+     "errorRange": [
+      3,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 3,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 29,
+     "ruleNames": [
+      "MD020",
+      "no-missing-space-closed-atx"
+     ],
+     "ruleDescription": "No space inside hashes on closed atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 6 {MD020} #",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 20,
+      "insertText": "# Heading 6 {MD020} #"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 31,
+     "ruleNames": [
+      "MD021",
+      "no-multiple-space-closed-atx"
+     ],
+     "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+     "errorDetail": null,
+     "errorContext": "#  Heading 7 {MD021} {MD003}  ...",
+     "errorRange": [
+      3,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 3,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 31,
+     "ruleNames": [
+      "MD021",
+      "no-multiple-space-closed-atx"
+     ],
+     "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+     "errorDetail": null,
+     "errorContext": "...  Heading 7 {MD021} {MD003}  #",
+     "errorRange": [
+      30,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 30,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 86,
+     "ruleNames": [
+      "MD022",
+      "blanks-around-headings"
+     ],
+     "ruleDescription": "Headings should be surrounded by blank lines",
+     "errorDetail": "Expected: 1; Actual: 0; Above",
+     "errorContext": "## Heading 10 {MD022}",
+     "errorRange": null,
+     "fixInfo": {
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 40,
+     "ruleNames": [
+      "MD023",
+      "heading-start-left"
+     ],
+     "ruleDescription": "Headings must start at the beginning of the line",
+     "errorDetail": null,
+     "errorContext": " # Heading 9 {MD023} {MD026}.",
+     "errorRange": [
+      1,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 35,
+     "ruleNames": [
+      "MD024",
+      "no-duplicate-heading"
+     ],
+     "ruleDescription": "Multiple headings with the same content",
+     "errorDetail": null,
+     "errorContext": "Heading 8",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 40,
+     "ruleNames": [
+      "MD026",
+      "no-trailing-punctuation"
+     ],
+     "ruleDescription": "Trailing punctuation in heading",
+     "errorDetail": "Punctuation: '.'",
+     "errorContext": null,
+     "errorRange": [
+      29,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 29,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 42,
+     "ruleNames": [
+      "MD027",
+      "no-multiple-space-blockquote"
+     ],
+     "ruleDescription": "Multiple spaces after blockquote symbol",
+     "errorDetail": null,
+     "errorContext": ">  {MD027}",
+     "errorRange": [
+      3,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 3,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 43,
+     "ruleNames": [
+      "MD028",
+      "no-blanks-blockquote"
+     ],
+     "ruleDescription": "Blank line inside blockquote",
+     "errorDetail": null,
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 47,
+     "ruleNames": [
+      "MD029",
+      "ol-prefix"
+     ],
+     "ruleDescription": "Ordered list item prefix",
+     "errorDetail": "Expected: 2; Actual: 3; Style: 1/2/3",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      3
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1,
+      "insertText": "2"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 8,
+     "ruleNames": [
+      "MD030",
+      "list-marker-space"
+     ],
+     "ruleDescription": "Spaces after list markers",
+     "errorDetail": "Expected: 1; Actual: 2",
+     "errorContext": null,
+     "errorRange": [
+      2,
+      3
+     ],
+     "fixInfo": {
+      "editColumn": 3,
+      "deleteCount": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 50,
+     "ruleNames": [
+      "MD031",
+      "blanks-around-fences"
+     ],
+     "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "```",
+     "errorRange": null,
+     "fixInfo": {
+      "lineNumber": 51,
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 7,
+     "ruleNames": [
+      "MD032",
+      "blanks-around-lists"
+     ],
+     "ruleDescription": "Lists should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "* list {MD032}",
+     "errorRange": null,
+     "fixInfo": {
+      "lineNumber": 8,
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 8,
+     "ruleNames": [
+      "MD032",
+      "blanks-around-lists"
+     ],
+     "ruleDescription": "Lists should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "+  list {MD004} {MD007} {MD030...",
+     "errorRange": null,
+     "fixInfo": {
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 51,
+     "ruleNames": [
+      "MD032",
+      "blanks-around-lists"
+     ],
+     "ruleDescription": "Lists should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "* list {MD032} {MD046:49}",
+     "errorRange": null,
+     "fixInfo": {
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 55,
+     "ruleNames": [
+      "MD033",
+      "no-inline-html"
+     ],
+     "ruleDescription": "Inline HTML",
+     "errorDetail": "Element: br",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      5
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 57,
+     "ruleNames": [
+      "MD034",
+      "no-bare-urls"
+     ],
+     "ruleDescription": "Bare URL used",
+     "errorDetail": null,
+     "errorContext": "https://example.com/page",
+     "errorRange": [
+      1,
+      24
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 24,
+      "insertText": "<https://example.com/page>"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 61,
+     "ruleNames": [
+      "MD035",
+      "hr-style"
+     ],
+     "ruleDescription": "Horizontal rule style",
+     "errorDetail": "Expected: ---; Actual: ***",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 65,
+     "ruleNames": [
+      "MD036",
+      "no-emphasis-as-heading"
+     ],
+     "ruleDescription": "Emphasis used instead of a heading",
+     "errorDetail": null,
+     "errorContext": "Section {MD036} Heading",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 67,
+     "ruleNames": [
+      "MD037",
+      "no-space-in-emphasis"
+     ],
+     "ruleDescription": "Spaces inside emphasis markers",
+     "errorDetail": null,
+     "errorContext": "h _",
+     "errorRange": [
+      15,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 15,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 69,
+     "ruleNames": [
+      "MD038",
+      "no-space-in-code"
+     ],
+     "ruleDescription": "Spaces inside code span elements",
+     "errorDetail": null,
+     "errorContext": "`with `",
+     "errorRange": [
+      11,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 11,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 71,
+     "ruleNames": [
+      "MD039",
+      "no-space-in-links"
+     ],
+     "ruleDescription": "Spaces inside link text",
+     "errorDetail": null,
+     "errorContext": "[link with space ]",
+     "errorRange": [
+      17,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 17,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 73,
+     "ruleNames": [
+      "MD040",
+      "fenced-code-language"
+     ],
+     "ruleDescription": "Fenced code blocks should have a language specified",
+     "errorDetail": null,
+     "errorContext": "```",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "## Heading 1 {MD041:1}",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 81,
+     "ruleNames": [
+      "MD042",
+      "no-empty-links"
+     ],
+     "ruleDescription": "No empty links",
+     "errorDetail": null,
+     "errorContext": "[empty link]()",
+     "errorRange": [
+      1,
+      14
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 85,
+     "ruleNames": [
+      "MD045",
+      "no-alt-text"
+     ],
+     "ruleDescription": "Images should have alternate text (alt text)",
+     "errorDetail": null,
+     "errorContext": null,
+     "errorRange": [
+      1,
+      14
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 49,
+     "ruleNames": [
+      "MD046",
+      "code-block-style"
+     ],
+     "ruleDescription": "Code block style",
+     "errorDetail": "Expected: indented; Actual: fenced",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 73,
+     "ruleNames": [
+      "MD046",
+      "code-block-style"
+     ],
+     "ruleDescription": "Code block style",
+     "errorDetail": "Expected: indented; Actual: fenced",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 77,
+     "ruleNames": [
+      "MD046",
+      "code-block-style"
+     ],
+     "ruleDescription": "Code block style",
+     "errorDetail": "Expected: indented; Actual: fenced",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 144,
+     "ruleNames": [
+      "MD047",
+      "single-trailing-newline"
+     ],
+     "ruleDescription": "Files should end with a single newline character",
+     "errorDetail": null,
+     "errorContext": null,
+     "errorRange": [
+      11,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 12,
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 77,
+     "ruleNames": [
+      "MD048",
+      "code-fence-style"
+     ],
+     "ruleDescription": "Code fence style",
+     "errorDetail": "Expected: backtick; Actual: tilde",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 90,
+     "ruleNames": [
+      "MD049",
+      "emphasis-style"
+     ],
+     "ruleDescription": "Emphasis style",
+     "errorDetail": "Expected: underscore; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      10,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 10,
+      "deleteCount": 1,
+      "insertText": "_"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 90,
+     "ruleNames": [
+      "MD049",
+      "emphasis-style"
+     ],
+     "ruleDescription": "Emphasis style",
+     "errorDetail": "Expected: underscore; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      15,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 15,
+      "deleteCount": 1,
+      "insertText": "_"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 94,
+     "ruleNames": [
+      "MD050",
+      "strong-style"
+     ],
+     "ruleDescription": "Strong style",
+     "errorDetail": "Expected: underscore; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      8,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 8,
+      "deleteCount": 2,
+      "insertText": "__"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 94,
+     "ruleNames": [
+      "MD050",
+      "strong-style"
+     ],
+     "ruleDescription": "Strong style",
+     "errorDetail": "Expected: underscore; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      14,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 14,
+      "deleteCount": 2,
+      "insertText": "__"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 96,
+     "ruleNames": [
+      "MD051",
+      "link-fragments"
+     ],
+     "ruleDescription": "Link fragments should be valid",
+     "errorDetail": null,
+     "errorContext": "[Missing link fragment](#missing)",
+     "errorRange": [
+      1,
+      33
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 98,
+     "ruleNames": [
+      "MD052",
+      "reference-links-images"
+     ],
+     "ruleDescription": "Reference links and images should use a label that is defined",
+     "errorDetail": "Missing link or image reference definition: \"label\"",
+     "errorContext": "[Missing link][label]",
+     "errorRange": [
+      1,
+      21
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 100,
+     "ruleNames": [
+      "MD053",
+      "link-image-reference-definitions"
+     ],
+     "ruleDescription": "Link and image reference definitions should be needed",
+     "errorDetail": "Unused link or image reference definition: \"unused\"",
+     "errorContext": "[unused]: link-destination",
+     "errorRange": [
+      1,
+      26
+     ],
+     "fixInfo": {
+      "deleteCount": -1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 110,
+     "ruleNames": [
+      "MD055",
+      "table-pipe-style"
+     ],
+     "ruleDescription": "Table pipe style",
+     "errorDetail": "Expected: leading_and_trailing; Actual: trailing_only; Missing leading pipe",
+     "errorContext": null,
+     "errorRange": [
+      2,
+      1
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 116,
+     "ruleNames": [
+      "MD056",
+      "table-column-count"
+     ],
+     "ruleDescription": "Table column count",
+     "errorDetail": "Expected: 2; Actual: 1; Too few cells, row will be missing data",
+     "errorContext": null,
+     "errorRange": [
+      11,
+      1
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 119,
+     "ruleNames": [
+      "MD058",
+      "blanks-around-tables"
+     ],
+     "ruleDescription": "Tables should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "| table {MD058} |",
+     "errorRange": null,
+     "fixInfo": {
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 121,
+     "ruleNames": [
+      "MD058",
+      "blanks-around-tables"
+     ],
+     "ruleDescription": "Tables should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "| cell  {MD058} |",
+     "errorRange": null,
+     "fixInfo": {
+      "lineNumber": 122,
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 124,
+     "ruleNames": [
+      "MD059",
+      "descriptive-link-text"
+     ],
+     "ruleDescription": "Link text should be descriptive",
+     "errorDetail": null,
+     "errorContext": "[click here]",
+     "errorRange": [
+      2,
+      10
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 110,
+     "ruleNames": [
+      "MD060",
+      "table-column-style"
+     ],
+     "ruleDescription": "Table column style",
+     "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+     "errorContext": null,
+     "errorRange": [
+      18,
+      1
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "## Heading 1 {MD041:1}\n\n#### Heading 2 {MD001:3}\n\n# Heading 3 {MD003} {MD043} #\n\n* list {MD032}\n\n* list {MD004} {MD007} {MD030} {MD032}\n\n* list\n  * list {MD007}\n  * list {MD005}\n\n {MD009} {MD010}\n\n[name](link) {MD011}\n\n{MD012:18}\n\nlong line long line long line long line long line long line long line long line long line {MD013}\n\n    dollar {MD014}\n\n# Heading 4 {MD018}\n\n# Heading 5 {MD019}\n\n# Heading 6 {MD020} #\n\n# Heading 7 {MD021} {MD003} #\n\n# Heading 8\n\n# Heading 8\n\n{MD024:35}\nNote: Can not break MD025 and MD041 in the same file\n\n# Heading 9 {MD023} {MD026}\n\n> {MD027}\n\n> {MD028:43}\n\n1. list\n2. list {MD029}\n\n```js\n```\n\n* list {MD032} {MD046:49}\n\n{MD031:50}\n\n<br/> {MD033}\n\n<https://example.com/page> {MD034}\n\n---\n\n***\n\n{MD035:61}\n\n_Section {MD036} Heading_\n\nEmphasis _with_ space {MD037}\n\nCode `with` space {MD038}\n\n[link with space](link) {MD039}\n\n```\ncode fence without language {MD040:73} {MD046:73}\n```\n\n~~~js\ncode fence with different style {MD048:77} {MD046:77}\n~~~\n\n[empty link]() {MD042}\n\nmarkdownLint {MD044}\n\n![](image.jpg) {MD045}\n\n## Heading 10 {MD022}\n\nEmphasis _with_ underscore style\n\nEmphasis _with_ different style {MD049}\n\nStrong __with__ underscore style\n\nStrong __with__ different style {MD050}\n\n[Missing link fragment](#missing) {MD051}\n\n[Missing link][label] {MD052}\n\n{MD053:100}\n\n[text][url] {MD054}\n\n<!-- markdownlint-disable-next-line MD053 -->\n[url]: https://example.com/page\n\n| table  | header |\n|--------|--------|\n {MD055} | cell  |\n\n{MD060:-2}\n\n| table   | header |\n|---------|--------|\n| {MD056} |\n\nText\n\n| table {MD058} |\n| ------- |\n| cell  {MD058} |\n\n> Blockquote\n\n[click here](https://example.org) {MD059}\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"## Heading 1 {MD041:1}\",\n      \"#### Heading 2 {MD001:3}\",\n      \"# Broken\"\n    ]\n  },\n  \"proper-names\": {\n    \"names\": [\n      \"markdownlint\"\n    ]\n  },\n  \"link-image-style\": {\n    \"full\": false\n  }\n} -->\n\nEOF {MD047}\n"
+  }
+ },
+ "style_relaxed": {
+  "tests/fixtures/markdownlint/break-all-the-rules.md": {
+   "errors": [
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD001",
+      "heading-increment"
+     ],
+     "ruleDescription": "Heading levels should only increment by one level at a time",
+     "errorDetail": "Expected: h3; Actual: h4",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 5,
+     "ruleNames": [
+      "MD003",
+      "heading-style"
+     ],
+     "ruleDescription": "Heading style",
+     "errorDetail": "Expected: atx; Actual: atx_closed",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 31,
+     "ruleNames": [
+      "MD003",
+      "heading-style"
+     ],
+     "ruleDescription": "Heading style",
+     "errorDetail": "Expected: atx; Actual: atx_closed",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 8,
+     "ruleNames": [
+      "MD004",
+      "ul-style"
+     ],
+     "ruleDescription": "Unordered list style",
+     "errorDetail": "Expected: asterisk; Actual: plus",
+     "errorContext": null,
+     "errorRange": [
+      2,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "deleteCount": 1,
+      "insertText": "*"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 12,
+     "ruleNames": [
+      "MD005",
+      "list-indent"
+     ],
+     "ruleDescription": "Inconsistent indentation for list items at the same level",
+     "errorDetail": "Expected: 3; Actual: 2",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      4
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 16,
+     "ruleNames": [
+      "MD011",
+      "no-reversed-links"
+     ],
+     "ruleDescription": "Reversed link syntax",
+     "errorDetail": "(name)[link]",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      12
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 12,
+      "insertText": "[name](link)"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 23,
+     "ruleNames": [
+      "MD014",
+      "commands-show-output"
+     ],
+     "ruleDescription": "Dollar signs used before commands without showing output",
+     "errorDetail": null,
+     "errorContext": "$ dollar {MD014}",
+     "errorRange": [
+      5,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 5,
+      "deleteCount": 2
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 25,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 4 {MD018}",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 27,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#  Heading 5 {MD019}",
+     "errorRange": [
+      3,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 3,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 29,
+     "ruleNames": [
+      "MD020",
+      "no-missing-space-closed-atx"
+     ],
+     "ruleDescription": "No space inside hashes on closed atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 6 {MD020} #",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 20,
+      "insertText": "# Heading 6 {MD020} #"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 31,
+     "ruleNames": [
+      "MD021",
+      "no-multiple-space-closed-atx"
+     ],
+     "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+     "errorDetail": null,
+     "errorContext": "#  Heading 7 {MD021} {MD003}  ...",
+     "errorRange": [
+      3,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 3,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 31,
+     "ruleNames": [
+      "MD021",
+      "no-multiple-space-closed-atx"
+     ],
+     "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+     "errorDetail": null,
+     "errorContext": "...  Heading 7 {MD021} {MD003}  #",
+     "errorRange": [
+      30,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 30,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 86,
+     "ruleNames": [
+      "MD022",
+      "blanks-around-headings"
+     ],
+     "ruleDescription": "Headings should be surrounded by blank lines",
+     "errorDetail": "Expected: 1; Actual: 0; Above",
+     "errorContext": "## Heading 10 {MD022}",
+     "errorRange": null,
+     "fixInfo": {
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 40,
+     "ruleNames": [
+      "MD023",
+      "heading-start-left"
+     ],
+     "ruleDescription": "Headings must start at the beginning of the line",
+     "errorDetail": null,
+     "errorContext": " # Heading 9 {MD023} {MD026}.",
+     "errorRange": [
+      1,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 35,
+     "ruleNames": [
+      "MD024",
+      "no-duplicate-heading"
+     ],
+     "ruleDescription": "Multiple headings with the same content",
+     "errorDetail": null,
+     "errorContext": "Heading 8",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 40,
+     "ruleNames": [
+      "MD026",
+      "no-trailing-punctuation"
+     ],
+     "ruleDescription": "Trailing punctuation in heading",
+     "errorDetail": "Punctuation: '.'",
+     "errorContext": null,
+     "errorRange": [
+      29,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 29,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 47,
+     "ruleNames": [
+      "MD029",
+      "ol-prefix"
+     ],
+     "ruleDescription": "Ordered list item prefix",
+     "errorDetail": "Expected: 2; Actual: 3; Style: 1/2/3",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      3
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1,
+      "insertText": "2"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 50,
+     "ruleNames": [
+      "MD031",
+      "blanks-around-fences"
+     ],
+     "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "```",
+     "errorRange": null,
+     "fixInfo": {
+      "lineNumber": 51,
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 7,
+     "ruleNames": [
+      "MD032",
+      "blanks-around-lists"
+     ],
+     "ruleDescription": "Lists should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "* list {MD032}",
+     "errorRange": null,
+     "fixInfo": {
+      "lineNumber": 8,
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 8,
+     "ruleNames": [
+      "MD032",
+      "blanks-around-lists"
+     ],
+     "ruleDescription": "Lists should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "+  list {MD004} {MD007} {MD030...",
+     "errorRange": null,
+     "fixInfo": {
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 51,
+     "ruleNames": [
+      "MD032",
+      "blanks-around-lists"
+     ],
+     "ruleDescription": "Lists should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "* list {MD032} {MD046:49}",
+     "errorRange": null,
+     "fixInfo": {
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 61,
+     "ruleNames": [
+      "MD035",
+      "hr-style"
+     ],
+     "ruleDescription": "Horizontal rule style",
+     "errorDetail": "Expected: ---; Actual: ***",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 65,
+     "ruleNames": [
+      "MD036",
+      "no-emphasis-as-heading"
+     ],
+     "ruleDescription": "Emphasis used instead of a heading",
+     "errorDetail": null,
+     "errorContext": "Section {MD036} Heading",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 81,
+     "ruleNames": [
+      "MD042",
+      "no-empty-links"
+     ],
+     "ruleDescription": "No empty links",
+     "errorDetail": null,
+     "errorContext": "[empty link]()",
+     "errorRange": [
+      1,
+      14
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 85,
+     "ruleNames": [
+      "MD045",
+      "no-alt-text"
+     ],
+     "ruleDescription": "Images should have alternate text (alt text)",
+     "errorDetail": null,
+     "errorContext": null,
+     "errorRange": [
+      1,
+      14
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 49,
+     "ruleNames": [
+      "MD046",
+      "code-block-style"
+     ],
+     "ruleDescription": "Code block style",
+     "errorDetail": "Expected: indented; Actual: fenced",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 73,
+     "ruleNames": [
+      "MD046",
+      "code-block-style"
+     ],
+     "ruleDescription": "Code block style",
+     "errorDetail": "Expected: indented; Actual: fenced",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 77,
+     "ruleNames": [
+      "MD046",
+      "code-block-style"
+     ],
+     "ruleDescription": "Code block style",
+     "errorDetail": "Expected: indented; Actual: fenced",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 144,
+     "ruleNames": [
+      "MD047",
+      "single-trailing-newline"
+     ],
+     "ruleDescription": "Files should end with a single newline character",
+     "errorDetail": null,
+     "errorContext": null,
+     "errorRange": [
+      11,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 12,
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 77,
+     "ruleNames": [
+      "MD048",
+      "code-fence-style"
+     ],
+     "ruleDescription": "Code fence style",
+     "errorDetail": "Expected: backtick; Actual: tilde",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 90,
+     "ruleNames": [
+      "MD049",
+      "emphasis-style"
+     ],
+     "ruleDescription": "Emphasis style",
+     "errorDetail": "Expected: underscore; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      10,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 10,
+      "deleteCount": 1,
+      "insertText": "_"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 90,
+     "ruleNames": [
+      "MD049",
+      "emphasis-style"
+     ],
+     "ruleDescription": "Emphasis style",
+     "errorDetail": "Expected: underscore; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      15,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 15,
+      "deleteCount": 1,
+      "insertText": "_"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 94,
+     "ruleNames": [
+      "MD050",
+      "strong-style"
+     ],
+     "ruleDescription": "Strong style",
+     "errorDetail": "Expected: underscore; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      8,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 8,
+      "deleteCount": 2,
+      "insertText": "__"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 94,
+     "ruleNames": [
+      "MD050",
+      "strong-style"
+     ],
+     "ruleDescription": "Strong style",
+     "errorDetail": "Expected: underscore; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      14,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 14,
+      "deleteCount": 2,
+      "insertText": "__"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 96,
+     "ruleNames": [
+      "MD051",
+      "link-fragments"
+     ],
+     "ruleDescription": "Link fragments should be valid",
+     "errorDetail": null,
+     "errorContext": "[Missing link fragment](#missing)",
+     "errorRange": [
+      1,
+      33
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 98,
+     "ruleNames": [
+      "MD052",
+      "reference-links-images"
+     ],
+     "ruleDescription": "Reference links and images should use a label that is defined",
+     "errorDetail": "Missing link or image reference definition: \"label\"",
+     "errorContext": "[Missing link][label]",
+     "errorRange": [
+      1,
+      21
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 100,
+     "ruleNames": [
+      "MD053",
+      "link-image-reference-definitions"
+     ],
+     "ruleDescription": "Link and image reference definitions should be needed",
+     "errorDetail": "Unused link or image reference definition: \"unused\"",
+     "errorContext": "[unused]: link-destination",
+     "errorRange": [
+      1,
+      26
+     ],
+     "fixInfo": {
+      "deleteCount": -1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 110,
+     "ruleNames": [
+      "MD055",
+      "table-pipe-style"
+     ],
+     "ruleDescription": "Table pipe style",
+     "errorDetail": "Expected: leading_and_trailing; Actual: trailing_only; Missing leading pipe",
+     "errorContext": null,
+     "errorRange": [
+      2,
+      1
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 116,
+     "ruleNames": [
+      "MD056",
+      "table-column-count"
+     ],
+     "ruleDescription": "Table column count",
+     "errorDetail": "Expected: 2; Actual: 1; Too few cells, row will be missing data",
+     "errorContext": null,
+     "errorRange": [
+      11,
+      1
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 119,
+     "ruleNames": [
+      "MD058",
+      "blanks-around-tables"
+     ],
+     "ruleDescription": "Tables should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "| table {MD058} |",
+     "errorRange": null,
+     "fixInfo": {
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 121,
+     "ruleNames": [
+      "MD058",
+      "blanks-around-tables"
+     ],
+     "ruleDescription": "Tables should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "| cell  {MD058} |",
+     "errorRange": null,
+     "fixInfo": {
+      "lineNumber": 122,
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 124,
+     "ruleNames": [
+      "MD059",
+      "descriptive-link-text"
+     ],
+     "ruleDescription": "Link text should be descriptive",
+     "errorDetail": null,
+     "errorContext": "[click here]",
+     "errorRange": [
+      2,
+      10
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 110,
+     "ruleNames": [
+      "MD060",
+      "table-column-style"
+     ],
+     "ruleDescription": "Table column style",
+     "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+     "errorContext": null,
+     "errorRange": [
+      18,
+      1
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "## Heading 1 {MD041:1}\n\n#### Heading 2 {MD001:3}\n\n# Heading 3 {MD003} {MD043} #\n\n* list {MD032}\n\n *  list {MD004} {MD007} {MD030} {MD032}\n\n* list\n   * list {MD007}\n  * list {MD005}\n\n\t{MD009} {MD010} \n\n[name](link) {MD011}\n\n\n{MD012:18}\n\nlong line long line long line long line long line long line long line long line long line {MD013}\n\n    dollar {MD014}\n\n# Heading 4 {MD018}\n\n# Heading 5 {MD019}\n\n# Heading 6 {MD020} #\n\n# Heading 7 {MD021} {MD003} #\n\n# Heading 8\n\n# Heading 8\n\n{MD024:35}\nNote: Can not break MD025 and MD041 in the same file\n\n# Heading 9 {MD023} {MD026}\n\n>  {MD027}\n\n> {MD028:43}\n\n1. list\n2. list {MD029}\n\n```js\n```\n\n* list {MD032} {MD046:49}\n\n{MD031:50}\n\n<br/> {MD033}\n\nhttps://example.com/page {MD034}\n\n---\n\n***\n\n{MD035:61}\n\n_Section {MD036} Heading_\n\nEmphasis _with _ space {MD037}\n\nCode `with ` space {MD038}\n\n[link with space ](link) {MD039}\n\n```\ncode fence without language {MD040:73} {MD046:73}\n```\n\n~~~js\ncode fence with different style {MD048:77} {MD046:77}\n~~~\n\n[empty link]() {MD042}\n\nmarkdownLint {MD044}\n\n![](image.jpg) {MD045}\n\n## Heading 10 {MD022}\n\nEmphasis _with_ underscore style\n\nEmphasis _with_ different style {MD049}\n\nStrong __with__ underscore style\n\nStrong __with__ different style {MD050}\n\n[Missing link fragment](#missing) {MD051}\n\n[Missing link][label] {MD052}\n\n{MD053:100}\n\n[text][url] {MD054}\n\n<!-- markdownlint-disable-next-line MD053 -->\n[url]: https://example.com/page\n\n| table  | header |\n|--------|--------|\n {MD055} | cell  |\n\n{MD060:-2}\n\n| table   | header |\n|---------|--------|\n| {MD056} |\n\nText\n\n| table {MD058} |\n| ------- |\n| cell  {MD058} |\n\n> Blockquote\n\n[click here](https://example.org) {MD059}\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"## Heading 1 {MD041:1}\",\n      \"#### Heading 2 {MD001:3}\",\n      \"# Broken\"\n    ]\n  },\n  \"proper-names\": {\n    \"names\": [\n      \"markdownlint\"\n    ]\n  },\n  \"link-image-style\": {\n    \"full\": false\n  }\n} -->\n\nEOF {MD047}\n"
+  }
+ },
+ "style_prettier": {
+  "tests/fixtures/markdownlint/break-all-the-rules.md": {
+   "errors": [
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD001",
+      "heading-increment"
+     ],
+     "ruleDescription": "Heading levels should only increment by one level at a time",
+     "errorDetail": "Expected: h3; Actual: h4",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 8,
+     "ruleNames": [
+      "MD004",
+      "ul-style"
+     ],
+     "ruleDescription": "Unordered list style",
+     "errorDetail": "Expected: asterisk; Actual: plus",
+     "errorContext": null,
+     "errorRange": [
+      2,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "deleteCount": 1,
+      "insertText": "*"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 16,
+     "ruleNames": [
+      "MD011",
+      "no-reversed-links"
+     ],
+     "ruleDescription": "Reversed link syntax",
+     "errorDetail": "(name)[link]",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      12
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 12,
+      "insertText": "[name](link)"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 23,
+     "ruleNames": [
+      "MD014",
+      "commands-show-output"
+     ],
+     "ruleDescription": "Dollar signs used before commands without showing output",
+     "errorDetail": null,
+     "errorContext": "$ dollar {MD014}",
+     "errorRange": [
+      5,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 5,
+      "deleteCount": 2
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 35,
+     "ruleNames": [
+      "MD024",
+      "no-duplicate-heading"
+     ],
+     "ruleDescription": "Multiple headings with the same content",
+     "errorDetail": null,
+     "errorContext": "Heading 8",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 40,
+     "ruleNames": [
+      "MD026",
+      "no-trailing-punctuation"
+     ],
+     "ruleDescription": "Trailing punctuation in heading",
+     "errorDetail": "Punctuation: '.'",
+     "errorContext": null,
+     "errorRange": [
+      29,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 29,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 55,
+     "ruleNames": [
+      "MD033",
+      "no-inline-html"
+     ],
+     "ruleDescription": "Inline HTML",
+     "errorDetail": "Element: br",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      5
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 57,
+     "ruleNames": [
+      "MD034",
+      "no-bare-urls"
+     ],
+     "ruleDescription": "Bare URL used",
+     "errorDetail": null,
+     "errorContext": "https://example.com/page",
+     "errorRange": [
+      1,
+      24
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 24,
+      "insertText": "<https://example.com/page>"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 65,
+     "ruleNames": [
+      "MD036",
+      "no-emphasis-as-heading"
+     ],
+     "ruleDescription": "Emphasis used instead of a heading",
+     "errorDetail": null,
+     "errorContext": "Section {MD036} Heading",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 67,
+     "ruleNames": [
+      "MD037",
+      "no-space-in-emphasis"
+     ],
+     "ruleDescription": "Spaces inside emphasis markers",
+     "errorDetail": null,
+     "errorContext": "h _",
+     "errorRange": [
+      15,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 15,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 69,
+     "ruleNames": [
+      "MD038",
+      "no-space-in-code"
+     ],
+     "ruleDescription": "Spaces inside code span elements",
+     "errorDetail": null,
+     "errorContext": "`with `",
+     "errorRange": [
+      11,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 11,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 71,
+     "ruleNames": [
+      "MD039",
+      "no-space-in-links"
+     ],
+     "ruleDescription": "Spaces inside link text",
+     "errorDetail": null,
+     "errorContext": "[link with space ]",
+     "errorRange": [
+      17,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 17,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 73,
+     "ruleNames": [
+      "MD040",
+      "fenced-code-language"
+     ],
+     "ruleDescription": "Fenced code blocks should have a language specified",
+     "errorDetail": null,
+     "errorContext": "```",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "## Heading 1 {MD041:1}",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 81,
+     "ruleNames": [
+      "MD042",
+      "no-empty-links"
+     ],
+     "ruleDescription": "No empty links",
+     "errorDetail": null,
+     "errorContext": "[empty link]()",
+     "errorRange": [
+      1,
+      14
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 85,
+     "ruleNames": [
+      "MD045",
+      "no-alt-text"
+     ],
+     "ruleDescription": "Images should have alternate text (alt text)",
+     "errorDetail": null,
+     "errorContext": null,
+     "errorRange": [
+      1,
+      14
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 49,
+     "ruleNames": [
+      "MD046",
+      "code-block-style"
+     ],
+     "ruleDescription": "Code block style",
+     "errorDetail": "Expected: indented; Actual: fenced",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 73,
+     "ruleNames": [
+      "MD046",
+      "code-block-style"
+     ],
+     "ruleDescription": "Code block style",
+     "errorDetail": "Expected: indented; Actual: fenced",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 77,
+     "ruleNames": [
+      "MD046",
+      "code-block-style"
+     ],
+     "ruleDescription": "Code block style",
+     "errorDetail": "Expected: indented; Actual: fenced",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 144,
+     "ruleNames": [
+      "MD047",
+      "single-trailing-newline"
+     ],
+     "ruleDescription": "Files should end with a single newline character",
+     "errorDetail": null,
+     "errorContext": null,
+     "errorRange": [
+      11,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 12,
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 96,
+     "ruleNames": [
+      "MD051",
+      "link-fragments"
+     ],
+     "ruleDescription": "Link fragments should be valid",
+     "errorDetail": null,
+     "errorContext": "[Missing link fragment](#missing)",
+     "errorRange": [
+      1,
+      33
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 98,
+     "ruleNames": [
+      "MD052",
+      "reference-links-images"
+     ],
+     "ruleDescription": "Reference links and images should use a label that is defined",
+     "errorDetail": "Missing link or image reference definition: \"label\"",
+     "errorContext": "[Missing link][label]",
+     "errorRange": [
+      1,
+      21
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 100,
+     "ruleNames": [
+      "MD053",
+      "link-image-reference-definitions"
+     ],
+     "ruleDescription": "Link and image reference definitions should be needed",
+     "errorDetail": "Unused link or image reference definition: \"unused\"",
+     "errorContext": "[unused]: link-destination",
+     "errorRange": [
+      1,
+      26
+     ],
+     "fixInfo": {
+      "deleteCount": -1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 110,
+     "ruleNames": [
+      "MD055",
+      "table-pipe-style"
+     ],
+     "ruleDescription": "Table pipe style",
+     "errorDetail": "Expected: leading_and_trailing; Actual: trailing_only; Missing leading pipe",
+     "errorContext": null,
+     "errorRange": [
+      2,
+      1
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 116,
+     "ruleNames": [
+      "MD056",
+      "table-column-count"
+     ],
+     "ruleDescription": "Table column count",
+     "errorDetail": "Expected: 2; Actual: 1; Too few cells, row will be missing data",
+     "errorContext": null,
+     "errorRange": [
+      11,
+      1
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 119,
+     "ruleNames": [
+      "MD058",
+      "blanks-around-tables"
+     ],
+     "ruleDescription": "Tables should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "| table {MD058} |",
+     "errorRange": null,
+     "fixInfo": {
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 121,
+     "ruleNames": [
+      "MD058",
+      "blanks-around-tables"
+     ],
+     "ruleDescription": "Tables should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "| cell  {MD058} |",
+     "errorRange": null,
+     "fixInfo": {
+      "lineNumber": 122,
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 124,
+     "ruleNames": [
+      "MD059",
+      "descriptive-link-text"
+     ],
+     "ruleDescription": "Link text should be descriptive",
+     "errorDetail": null,
+     "errorContext": "[click here]",
+     "errorRange": [
+      2,
+      10
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 110,
+     "ruleNames": [
+      "MD060",
+      "table-column-style"
+     ],
+     "ruleDescription": "Table column style",
+     "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+     "errorContext": null,
+     "errorRange": [
+      18,
+      1
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "## Heading 1 {MD041:1}\n\n#### Heading 2 {MD001:3}\n\n# Heading 3 {MD003} {MD043} #\n\n* list {MD032}\n *  list {MD004} {MD007} {MD030} {MD032}\n\n* list\n   * list {MD007}\n  * list {MD005}\n\n\t{MD009} {MD010} \n\n[name](link) {MD011}\n\n\n{MD012:18}\n\nlong line long line long line long line long line long line long line long line long line {MD013}\n\n    dollar {MD014}\n\n#Heading 4 {MD018}\n\n#  Heading 5 {MD019}\n\n#Heading 6 {MD020} #\n\n#  Heading 7 {MD021} {MD003}  #\n\n# Heading 8\n\n# Heading 8\n\n{MD024:35}\nNote: Can not break MD025 and MD041 in the same file\n\n # Heading 9 {MD023} {MD026}\n\n>  {MD027}\n\n> {MD028:43}\n\n1. list\n3. list {MD029}\n\n```js\n```\n* list {MD032} {MD046:49}\n\n{MD031:50}\n\n<br/> {MD033}\n\n<https://example.com/page> {MD034}\n\n---\n\n***\n\n{MD035:61}\n\n_Section {MD036} Heading_\n\nEmphasis _with_ space {MD037}\n\nCode `with` space {MD038}\n\n[link with space](link) {MD039}\n\n```\ncode fence without language {MD040:73} {MD046:73}\n```\n\n~~~js\ncode fence with different style {MD048:77} {MD046:77}\n~~~\n\n[empty link]() {MD042}\n\nmarkdownLint {MD044}\n\n![](image.jpg) {MD045}\n## Heading 10 {MD022}\n\nEmphasis _with_ underscore style\n\nEmphasis *with* different style {MD049}\n\nStrong __with__ underscore style\n\nStrong **with** different style {MD050}\n\n[Missing link fragment](#missing) {MD051}\n\n[Missing link][label] {MD052}\n\n{MD053:100}\n\n[text][url] {MD054}\n\n<!-- markdownlint-disable-next-line MD053 -->\n[url]: https://example.com/page\n\n| table  | header |\n|--------|--------|\n {MD055} | cell  |\n\n{MD060:-2}\n\n| table   | header |\n|---------|--------|\n| {MD056} |\n\nText\n\n| table {MD058} |\n| ------- |\n| cell  {MD058} |\n\n> Blockquote\n\n[click here](https://example.org) {MD059}\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"## Heading 1 {MD041:1}\",\n      \"#### Heading 2 {MD001:3}\",\n      \"# Broken\"\n    ]\n  },\n  \"proper-names\": {\n    \"names\": [\n      \"markdownlint\"\n    ]\n  },\n  \"link-image-style\": {\n    \"full\": false\n  }\n} -->\n\nEOF {MD047}\n"
+  }
+ },
+ "style_cirosantilli": {
+  "tests/fixtures/markdownlint/break-all-the-rules.md": {
+   "errors": [
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD001",
+      "heading-increment"
+     ],
+     "ruleDescription": "Heading levels should only increment by one level at a time",
+     "errorDetail": "Expected: h3; Actual: h4",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 5,
+     "ruleNames": [
+      "MD003",
+      "heading-style"
+     ],
+     "ruleDescription": "Heading style",
+     "errorDetail": "Expected: atx; Actual: atx_closed",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 31,
+     "ruleNames": [
+      "MD003",
+      "heading-style"
+     ],
+     "ruleDescription": "Heading style",
+     "errorDetail": "Expected: atx; Actual: atx_closed",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 7,
+     "ruleNames": [
+      "MD004",
+      "ul-style"
+     ],
+     "ruleDescription": "Unordered list style",
+     "errorDetail": "Expected: dash; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1,
+      "insertText": "-"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 8,
+     "ruleNames": [
+      "MD004",
+      "ul-style"
+     ],
+     "ruleDescription": "Unordered list style",
+     "errorDetail": "Expected: dash; Actual: plus",
+     "errorContext": null,
+     "errorRange": [
+      2,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "deleteCount": 1,
+      "insertText": "-"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 10,
+     "ruleNames": [
+      "MD004",
+      "ul-style"
+     ],
+     "ruleDescription": "Unordered list style",
+     "errorDetail": "Expected: dash; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1,
+      "insertText": "-"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 11,
+     "ruleNames": [
+      "MD004",
+      "ul-style"
+     ],
+     "ruleDescription": "Unordered list style",
+     "errorDetail": "Expected: dash; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      4,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 1,
+      "insertText": "-"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 12,
+     "ruleNames": [
+      "MD004",
+      "ul-style"
+     ],
+     "ruleDescription": "Unordered list style",
+     "errorDetail": "Expected: dash; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      3,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 3,
+      "deleteCount": 1,
+      "insertText": "-"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 51,
+     "ruleNames": [
+      "MD004",
+      "ul-style"
+     ],
+     "ruleDescription": "Unordered list style",
+     "errorDetail": "Expected: dash; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1,
+      "insertText": "-"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 12,
+     "ruleNames": [
+      "MD005",
+      "list-indent"
+     ],
+     "ruleDescription": "Inconsistent indentation for list items at the same level",
+     "errorDetail": "Expected: 3; Actual: 2",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      4
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 8,
+     "ruleNames": [
+      "MD007",
+      "ul-indent"
+     ],
+     "ruleDescription": "Unordered list indentation",
+     "errorDetail": "Expected: 0; Actual: 1",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      4
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1,
+      "insertText": ""
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 11,
+     "ruleNames": [
+      "MD007",
+      "ul-indent"
+     ],
+     "ruleDescription": "Unordered list indentation",
+     "errorDetail": "Expected: 4; Actual: 3",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      5
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 0,
+      "insertText": " "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 12,
+     "ruleNames": [
+      "MD007",
+      "ul-indent"
+     ],
+     "ruleDescription": "Unordered list indentation",
+     "errorDetail": "Expected: 4; Actual: 2",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      4
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 0,
+      "insertText": "  "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 14,
+     "ruleNames": [
+      "MD009",
+      "no-trailing-spaces"
+     ],
+     "ruleDescription": "Trailing spaces",
+     "errorDetail": "Expected: 0 or 2; Actual: 1",
+     "errorContext": null,
+     "errorRange": [
+      17,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 17,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 14,
+     "ruleNames": [
+      "MD010",
+      "no-hard-tabs"
+     ],
+     "ruleDescription": "Hard tabs",
+     "errorDetail": "Column: 1",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1,
+      "insertText": " "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 16,
+     "ruleNames": [
+      "MD011",
+      "no-reversed-links"
+     ],
+     "ruleDescription": "Reversed link syntax",
+     "errorDetail": "(name)[link]",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      12
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 12,
+      "insertText": "[name](link)"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 18,
+     "ruleNames": [
+      "MD012",
+      "no-multiple-blanks"
+     ],
+     "ruleDescription": "Multiple consecutive blank lines",
+     "errorDetail": "Expected: 1; Actual: 2",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": {
+      "deleteCount": -1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 21,
+     "ruleNames": [
+      "MD013",
+      "line-length"
+     ],
+     "ruleDescription": "Line length",
+     "errorDetail": "Expected: 80; Actual: 97",
+     "errorContext": null,
+     "errorRange": [
+      81,
+      17
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 23,
+     "ruleNames": [
+      "MD014",
+      "commands-show-output"
+     ],
+     "ruleDescription": "Dollar signs used before commands without showing output",
+     "errorDetail": null,
+     "errorContext": "$ dollar {MD014}",
+     "errorRange": [
+      5,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 5,
+      "deleteCount": 2
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 25,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 4 {MD018}",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 27,
+     "ruleNames": [
+      "MD019",
+      "no-multiple-space-atx"
+     ],
+     "ruleDescription": "Multiple spaces after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#  Heading 5 {MD019}",
+     "errorRange": [
+      3,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 3,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 29,
+     "ruleNames": [
+      "MD020",
+      "no-missing-space-closed-atx"
+     ],
+     "ruleDescription": "No space inside hashes on closed atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Heading 6 {MD020} #",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 20,
+      "insertText": "# Heading 6 {MD020} #"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 31,
+     "ruleNames": [
+      "MD021",
+      "no-multiple-space-closed-atx"
+     ],
+     "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+     "errorDetail": null,
+     "errorContext": "#  Heading 7 {MD021} {MD003}  ...",
+     "errorRange": [
+      3,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 3,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 31,
+     "ruleNames": [
+      "MD021",
+      "no-multiple-space-closed-atx"
+     ],
+     "ruleDescription": "Multiple spaces inside hashes on closed atx style heading",
+     "errorDetail": null,
+     "errorContext": "...  Heading 7 {MD021} {MD003}  #",
+     "errorRange": [
+      30,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 30,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 86,
+     "ruleNames": [
+      "MD022",
+      "blanks-around-headings"
+     ],
+     "ruleDescription": "Headings should be surrounded by blank lines",
+     "errorDetail": "Expected: 1; Actual: 0; Above",
+     "errorContext": "## Heading 10 {MD022}",
+     "errorRange": null,
+     "fixInfo": {
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 40,
+     "ruleNames": [
+      "MD023",
+      "heading-start-left"
+     ],
+     "ruleDescription": "Headings must start at the beginning of the line",
+     "errorDetail": null,
+     "errorContext": " # Heading 9 {MD023} {MD026}.",
+     "errorRange": [
+      1,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 35,
+     "ruleNames": [
+      "MD024",
+      "no-duplicate-heading"
+     ],
+     "ruleDescription": "Multiple headings with the same content",
+     "errorDetail": null,
+     "errorContext": "Heading 8",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 40,
+     "ruleNames": [
+      "MD026",
+      "no-trailing-punctuation"
+     ],
+     "ruleDescription": "Trailing punctuation in heading",
+     "errorDetail": "Punctuation: '.'",
+     "errorContext": null,
+     "errorRange": [
+      29,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 29,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 42,
+     "ruleNames": [
+      "MD027",
+      "no-multiple-space-blockquote"
+     ],
+     "ruleDescription": "Multiple spaces after blockquote symbol",
+     "errorDetail": null,
+     "errorContext": ">  {MD027}",
+     "errorRange": [
+      3,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 3,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 43,
+     "ruleNames": [
+      "MD028",
+      "no-blanks-blockquote"
+     ],
+     "ruleDescription": "Blank line inside blockquote",
+     "errorDetail": null,
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 47,
+     "ruleNames": [
+      "MD029",
+      "ol-prefix"
+     ],
+     "ruleDescription": "Ordered list item prefix",
+     "errorDetail": "Expected: 2; Actual: 3; Style: 1/2/3",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      3
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1,
+      "insertText": "2"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 8,
+     "ruleNames": [
+      "MD030",
+      "list-marker-space"
+     ],
+     "ruleDescription": "Spaces after list markers",
+     "errorDetail": "Expected: 1; Actual: 2",
+     "errorContext": null,
+     "errorRange": [
+      2,
+      3
+     ],
+     "fixInfo": {
+      "editColumn": 3,
+      "deleteCount": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 10,
+     "ruleNames": [
+      "MD030",
+      "list-marker-space"
+     ],
+     "ruleDescription": "Spaces after list markers",
+     "errorDetail": "Expected: 3; Actual: 1",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "deleteCount": 1,
+      "insertText": "   "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 11,
+     "ruleNames": [
+      "MD030",
+      "list-marker-space"
+     ],
+     "ruleDescription": "Spaces after list markers",
+     "errorDetail": "Expected: 3; Actual: 1",
+     "errorContext": null,
+     "errorRange": [
+      4,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 5,
+      "deleteCount": 1,
+      "insertText": "   "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 12,
+     "ruleNames": [
+      "MD030",
+      "list-marker-space"
+     ],
+     "ruleDescription": "Spaces after list markers",
+     "errorDetail": "Expected: 3; Actual: 1",
+     "errorContext": null,
+     "errorRange": [
+      3,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 4,
+      "deleteCount": 1,
+      "insertText": "   "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 50,
+     "ruleNames": [
+      "MD031",
+      "blanks-around-fences"
+     ],
+     "ruleDescription": "Fenced code blocks should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "```",
+     "errorRange": null,
+     "fixInfo": {
+      "lineNumber": 51,
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 7,
+     "ruleNames": [
+      "MD032",
+      "blanks-around-lists"
+     ],
+     "ruleDescription": "Lists should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "* list {MD032}",
+     "errorRange": null,
+     "fixInfo": {
+      "lineNumber": 8,
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 8,
+     "ruleNames": [
+      "MD032",
+      "blanks-around-lists"
+     ],
+     "ruleDescription": "Lists should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "+  list {MD004} {MD007} {MD030...",
+     "errorRange": null,
+     "fixInfo": {
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 51,
+     "ruleNames": [
+      "MD032",
+      "blanks-around-lists"
+     ],
+     "ruleDescription": "Lists should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "* list {MD032} {MD046:49}",
+     "errorRange": null,
+     "fixInfo": {
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 57,
+     "ruleNames": [
+      "MD034",
+      "no-bare-urls"
+     ],
+     "ruleDescription": "Bare URL used",
+     "errorDetail": null,
+     "errorContext": "https://example.com/page",
+     "errorRange": [
+      1,
+      24
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 24,
+      "insertText": "<https://example.com/page>"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 61,
+     "ruleNames": [
+      "MD035",
+      "hr-style"
+     ],
+     "ruleDescription": "Horizontal rule style",
+     "errorDetail": "Expected: ---; Actual: ***",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 65,
+     "ruleNames": [
+      "MD036",
+      "no-emphasis-as-heading"
+     ],
+     "ruleDescription": "Emphasis used instead of a heading",
+     "errorDetail": null,
+     "errorContext": "Section {MD036} Heading",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 67,
+     "ruleNames": [
+      "MD037",
+      "no-space-in-emphasis"
+     ],
+     "ruleDescription": "Spaces inside emphasis markers",
+     "errorDetail": null,
+     "errorContext": "h _",
+     "errorRange": [
+      15,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 15,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 69,
+     "ruleNames": [
+      "MD038",
+      "no-space-in-code"
+     ],
+     "ruleDescription": "Spaces inside code span elements",
+     "errorDetail": null,
+     "errorContext": "`with `",
+     "errorRange": [
+      11,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 11,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 71,
+     "ruleNames": [
+      "MD039",
+      "no-space-in-links"
+     ],
+     "ruleDescription": "Spaces inside link text",
+     "errorDetail": null,
+     "errorContext": "[link with space ]",
+     "errorRange": [
+      17,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 17,
+      "deleteCount": 1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 73,
+     "ruleNames": [
+      "MD040",
+      "fenced-code-language"
+     ],
+     "ruleDescription": "Fenced code blocks should have a language specified",
+     "errorDetail": null,
+     "errorContext": "```",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 1,
+     "ruleNames": [
+      "MD041",
+      "first-line-heading",
+      "first-line-h1"
+     ],
+     "ruleDescription": "First line in a file should be a top-level heading",
+     "errorDetail": null,
+     "errorContext": "## Heading 1 {MD041:1}",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 81,
+     "ruleNames": [
+      "MD042",
+      "no-empty-links"
+     ],
+     "ruleDescription": "No empty links",
+     "errorDetail": null,
+     "errorContext": "[empty link]()",
+     "errorRange": [
+      1,
+      14
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 85,
+     "ruleNames": [
+      "MD045",
+      "no-alt-text"
+     ],
+     "ruleDescription": "Images should have alternate text (alt text)",
+     "errorDetail": null,
+     "errorContext": null,
+     "errorRange": [
+      1,
+      14
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 49,
+     "ruleNames": [
+      "MD046",
+      "code-block-style"
+     ],
+     "ruleDescription": "Code block style",
+     "errorDetail": "Expected: indented; Actual: fenced",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 73,
+     "ruleNames": [
+      "MD046",
+      "code-block-style"
+     ],
+     "ruleDescription": "Code block style",
+     "errorDetail": "Expected: indented; Actual: fenced",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 77,
+     "ruleNames": [
+      "MD046",
+      "code-block-style"
+     ],
+     "ruleDescription": "Code block style",
+     "errorDetail": "Expected: indented; Actual: fenced",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 144,
+     "ruleNames": [
+      "MD047",
+      "single-trailing-newline"
+     ],
+     "ruleDescription": "Files should end with a single newline character",
+     "errorDetail": null,
+     "errorContext": null,
+     "errorRange": [
+      11,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 12,
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 77,
+     "ruleNames": [
+      "MD048",
+      "code-fence-style"
+     ],
+     "ruleDescription": "Code fence style",
+     "errorDetail": "Expected: backtick; Actual: tilde",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 90,
+     "ruleNames": [
+      "MD049",
+      "emphasis-style"
+     ],
+     "ruleDescription": "Emphasis style",
+     "errorDetail": "Expected: underscore; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      10,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 10,
+      "deleteCount": 1,
+      "insertText": "_"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 90,
+     "ruleNames": [
+      "MD049",
+      "emphasis-style"
+     ],
+     "ruleDescription": "Emphasis style",
+     "errorDetail": "Expected: underscore; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      15,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 15,
+      "deleteCount": 1,
+      "insertText": "_"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 94,
+     "ruleNames": [
+      "MD050",
+      "strong-style"
+     ],
+     "ruleDescription": "Strong style",
+     "errorDetail": "Expected: underscore; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      8,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 8,
+      "deleteCount": 2,
+      "insertText": "__"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 94,
+     "ruleNames": [
+      "MD050",
+      "strong-style"
+     ],
+     "ruleDescription": "Strong style",
+     "errorDetail": "Expected: underscore; Actual: asterisk",
+     "errorContext": null,
+     "errorRange": [
+      14,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 14,
+      "deleteCount": 2,
+      "insertText": "__"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 96,
+     "ruleNames": [
+      "MD051",
+      "link-fragments"
+     ],
+     "ruleDescription": "Link fragments should be valid",
+     "errorDetail": null,
+     "errorContext": "[Missing link fragment](#missing)",
+     "errorRange": [
+      1,
+      33
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 98,
+     "ruleNames": [
+      "MD052",
+      "reference-links-images"
+     ],
+     "ruleDescription": "Reference links and images should use a label that is defined",
+     "errorDetail": "Missing link or image reference definition: \"label\"",
+     "errorContext": "[Missing link][label]",
+     "errorRange": [
+      1,
+      21
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 100,
+     "ruleNames": [
+      "MD053",
+      "link-image-reference-definitions"
+     ],
+     "ruleDescription": "Link and image reference definitions should be needed",
+     "errorDetail": "Unused link or image reference definition: \"unused\"",
+     "errorContext": "[unused]: link-destination",
+     "errorRange": [
+      1,
+      26
+     ],
+     "fixInfo": {
+      "deleteCount": -1
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 110,
+     "ruleNames": [
+      "MD055",
+      "table-pipe-style"
+     ],
+     "ruleDescription": "Table pipe style",
+     "errorDetail": "Expected: leading_and_trailing; Actual: trailing_only; Missing leading pipe",
+     "errorContext": null,
+     "errorRange": [
+      2,
+      1
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 116,
+     "ruleNames": [
+      "MD056",
+      "table-column-count"
+     ],
+     "ruleDescription": "Table column count",
+     "errorDetail": "Expected: 2; Actual: 1; Too few cells, row will be missing data",
+     "errorContext": null,
+     "errorRange": [
+      11,
+      1
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 119,
+     "ruleNames": [
+      "MD058",
+      "blanks-around-tables"
+     ],
+     "ruleDescription": "Tables should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "| table {MD058} |",
+     "errorRange": null,
+     "fixInfo": {
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 121,
+     "ruleNames": [
+      "MD058",
+      "blanks-around-tables"
+     ],
+     "ruleDescription": "Tables should be surrounded by blank lines",
+     "errorDetail": null,
+     "errorContext": "| cell  {MD058} |",
+     "errorRange": null,
+     "fixInfo": {
+      "lineNumber": 122,
+      "insertText": "\n"
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 124,
+     "ruleNames": [
+      "MD059",
+      "descriptive-link-text"
+     ],
+     "ruleDescription": "Link text should be descriptive",
+     "errorDetail": null,
+     "errorContext": "[click here]",
+     "errorRange": [
+      2,
+      10
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    },
+    {
+     "lineNumber": 110,
+     "ruleNames": [
+      "MD060",
+      "table-column-style"
+     ],
+     "ruleDescription": "Table column style",
+     "errorDetail": "Table pipe does not align with header for style \"aligned\"",
+     "errorContext": null,
+     "errorRange": [
+      18,
+      1
+     ],
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "## Heading 1 {MD041:1}\n\n#### Heading 2 {MD001:3}\n\n# Heading 3 {MD003} {MD043} #\n\n- list {MD032}\n\n- list {MD004} {MD007} {MD030} {MD032}\n\n-   list\n    -   list {MD007}\n    -   list {MD005}\n\n {MD009} {MD010}\n\n[name](link) {MD011}\n\n{MD012:18}\n\nlong line long line long line long line long line long line long line long line long line {MD013}\n\n    dollar {MD014}\n\n# Heading 4 {MD018}\n\n# Heading 5 {MD019}\n\n# Heading 6 {MD020} #\n\n# Heading 7 {MD021} {MD003} #\n\n# Heading 8\n\n# Heading 8\n\n{MD024:35}\nNote: Can not break MD025 and MD041 in the same file\n\n# Heading 9 {MD023} {MD026}\n\n> {MD027}\n\n> {MD028:43}\n\n1. list\n2. list {MD029}\n\n```js\n```\n- list {MD032} {MD046:49}\n\n{MD031:50}\n\n<br/> {MD033}\n\n<https://example.com/page> {MD034}\n\n---\n\n***\n\n{MD035:61}\n\n_Section {MD036} Heading_\n\nEmphasis _with_ space {MD037}\n\nCode `with` space {MD038}\n\n[link with space](link) {MD039}\n\n```\ncode fence without language {MD040:73} {MD046:73}\n```\n\n~~~js\ncode fence with different style {MD048:77} {MD046:77}\n~~~\n\n[empty link]() {MD042}\n\nmarkdownLint {MD044}\n\n![](image.jpg) {MD045}\n\n## Heading 10 {MD022}\n\nEmphasis _with_ underscore style\n\nEmphasis _with_ different style {MD049}\n\nStrong __with__ underscore style\n\nStrong __with__ different style {MD050}\n\n[Missing link fragment](#missing) {MD051}\n\n[Missing link][label] {MD052}\n\n{MD053:100}\n\n[text][url] {MD054}\n\n<!-- markdownlint-disable-next-line MD053 -->\n[url]: https://example.com/page\n\n| table  | header |\n|--------|--------|\n {MD055} | cell  |\n\n{MD060:-2}\n\n| table   | header |\n|---------|--------|\n| {MD056} |\n\nText\n\n| table {MD058} |\n| ------- |\n| cell  {MD058} |\n\n> Blockquote\n\n[click here](https://example.org) {MD059}\n\n<!-- markdownlint-configure-file {\n  \"required-headings\": {\n    \"headings\": [\n      \"## Heading 1 {MD041:1}\",\n      \"#### Heading 2 {MD001:3}\",\n      \"# Broken\"\n    ]\n  },\n  \"proper-names\": {\n    \"names\": [\n      \"markdownlint\"\n    ]\n  },\n  \"link-image-style\": {\n    \"full\": false\n  }\n} -->\n\nEOF {MD047}\n"
+  }
+ },
+ "null_front_matter": {
+  "content": {
+   "errors": [
+    {
+     "lineNumber": 2,
+     "ruleNames": [
+      "MD010",
+      "no-hard-tabs"
+     ],
+     "ruleDescription": "Hard tabs",
+     "errorDetail": "Column: 1",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1,
+      "insertText": " "
+     },
+     "severity": "error"
+    }
+   ],
+   "fixed": "---\n \n---\n# Heading\n"
+  }
+ },
+ "custom_front_matter": {
+  "content": {
+   "errors": [],
+   "fixed": "<head>\n\t\n</head>\n# Heading\n"
+  }
+ },
+ "line_endings_and_bom": {
+  "cr": {
+   "errors": [
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Three",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    }
+   ],
+   "fixed": "One\rTwo\r# Three\r"
+  },
+  "lf": {
+   "errors": [
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Three",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    }
+   ],
+   "fixed": "One\nTwo\n# Three\n"
+  },
+  "crlf": {
+   "errors": [
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Three",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    }
+   ],
+   "fixed": "One\r\nTwo\r\n# Three\r\n"
+  },
+  "mixed": {
+   "errors": [
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD018",
+      "no-missing-space-atx"
+     ],
+     "ruleDescription": "No space after hash on atx style heading",
+     "errorDetail": null,
+     "errorContext": "#Three",
+     "errorRange": [
+      1,
+      2
+     ],
+     "fixInfo": {
+      "editColumn": 2,
+      "insertText": " "
+     },
+     "severity": "error"
+    }
+   ],
+   "fixed": "One\nTwo\n# Three\n"
+  },
+  "bom_fm": {
+   "errors": [
+    {
+     "lineNumber": 5,
+     "ruleNames": [
+      "MD025",
+      "single-title",
+      "single-h1"
+     ],
+     "ruleDescription": "Multiple top-level headings in the same document",
+     "errorDetail": null,
+     "errorContext": "Heading",
+     "errorRange": null,
+     "fixInfo": null,
+     "severity": "error"
+    }
+   ],
+   "fixed": "﻿---\ntitle: test\n---\n\n# Heading\n"
+  },
+  "only_lf": {
+   "errors": [
+    {
+     "lineNumber": 2,
+     "ruleNames": [
+      "MD012",
+      "no-multiple-blanks"
+     ],
+     "ruleDescription": "Multiple consecutive blank lines",
+     "errorDetail": "Expected: 1; Actual: 2",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": {
+      "deleteCount": -1
+     },
+     "severity": "error"
+    }
+   ],
+   "fixed": ""
+  },
+  "only_crlf": {
+   "errors": [
+    {
+     "lineNumber": 2,
+     "ruleNames": [
+      "MD012",
+      "no-multiple-blanks"
+     ],
+     "ruleDescription": "Multiple consecutive blank lines",
+     "errorDetail": "Expected: 1; Actual: 2",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": {
+      "deleteCount": -1
+     },
+     "severity": "error"
+    }
+   ],
+   "fixed": ""
+  },
+  "only_cr": {
+   "errors": [
+    {
+     "lineNumber": 2,
+     "ruleNames": [
+      "MD012",
+      "no-multiple-blanks"
+     ],
+     "ruleDescription": "Multiple consecutive blank lines",
+     "errorDetail": "Expected: 1; Actual: 2",
+     "errorContext": null,
+     "errorRange": null,
+     "fixInfo": {
+      "deleteCount": -1
+     },
+     "severity": "error"
+    }
+   ],
+   "fixed": ""
+  },
+  "empty": {
+   "errors": [],
+   "fixed": ""
+  }
+ },
+ "no_inline_config": {
+  "content": {
+   "errors": [
+    {
+     "lineNumber": 3,
+     "ruleNames": [
+      "MD010",
+      "no-hard-tabs"
+     ],
+     "ruleDescription": "Hard tabs",
+     "errorDetail": "Column: 1",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1,
+      "insertText": " "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 7,
+     "ruleNames": [
+      "MD010",
+      "no-hard-tabs"
+     ],
+     "ruleDescription": "Hard tabs",
+     "errorDetail": "Column: 1",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1,
+      "insertText": " "
+     },
+     "severity": "error"
+    },
+    {
+     "lineNumber": 11,
+     "ruleNames": [
+      "MD010",
+      "no-hard-tabs"
+     ],
+     "ruleDescription": "Hard tabs",
+     "errorDetail": "Column: 1",
+     "errorContext": null,
+     "errorRange": [
+      1,
+      1
+     ],
+     "fixInfo": {
+      "editColumn": 1,
+      "deleteCount": 1,
+      "insertText": " "
+     },
+     "severity": "error"
+    }
+   ],
+   "fixed": "# Heading\n\n Tab\n\n<!-- markdownlint-disable-->\n\n Tab\n\n<!-- markdownlint-enable-->\n\n Tab\n"
+  }
+ }
+}

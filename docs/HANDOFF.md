@@ -1,7 +1,7 @@
 # mdlint-rs 引き継ぎメモ
 
 markdownlint-cli2（Node.js）を Rust で書き直して高速化するプロジェクトの進捗と残タスク。
-最終更新: 2026-11-15
+最終更新: 2026-11-27
 
 ## 目標と方針
 
@@ -46,9 +46,14 @@ crates/core/                lint エンジン本体（package: mdlint-core）
   examples/raw_events.rs    markdown-rs の生イベントを表示する（デバッグ用）
 crates/cli/                 CLI（package・バイナリ: mdlint-rs。まだ空）
 tests/fixtures/markdownlint/  上流の test/*.md（436 件。MIT、LICENSE 同梱）
+tests/fixtures/custom/      CJK・絵文字・URL・正規表現文字クラス・不正型・directive 端ケースの自前 fixture（7 件）
+tests/fixtures/config_cases.json  外部設定・frontMatter・noInlineConfig・改行コード・style/*.json のテスト定義（26 ケース）
 tests/golden/lint/          上流で lint した結果と fix 後の本文（JSON）
 tests/golden/tokens/        上流の micromark token 木
-tools/oracle/dump.mjs       golden 生成: node tools/oracle/dump.mjs <upstream markdownlint> tests/fixtures/markdownlint tests/golden
+tests/golden/custom/        自前 fixture の golden（lint / tokens）
+tests/golden/config_cases.json  config_cases.json の golden
+tools/oracle/dump.mjs       golden 生成: node tools/oracle/dump.mjs <upstream markdownlint> <fixtures dir> <golden dir>
+tools/oracle/dump_config_cases.mjs  設定付きケースの golden 生成
 tools/oracle/tokens.mjs     任意ファイルの micromark token 木を表示
 tools/tokdiff.sh            1 ファイル分の token 差分を表示（例: tools/tokdiff.sh links.md）
 ```
@@ -57,22 +62,32 @@ tools/tokdiff.sh            1 ファイル分の token 差分を表示（例: to
 
 ### 完了
 
-1. **オラクル**: 上流のテスト 436 件の golden（lint 結果・fix 後本文・token 木）を生成済み。
-2. **パーサ**: token 木が **436 件すべてで上流と完全一致**。
-   - 確認: `cargo +stable-aarch64-apple-darwin run -q -p mdlint-core --example dump_tokens -- tests/fixtures/markdownlint tests/golden/tokens`
+1. **オラクル**: 上流のテスト 436 件 + 自前 fixture 7 件 + 外部設定ケース 26 件の golden（lint 結果・fix 後本文・token 木）を生成済み。
+2. **パーサ**: token 木が **上流 436 件 + 自前 7 件すべてで上流と完全一致**。
+   - 確認: `cargo +stable-aarch64-apple-darwin run -q -p mdlint-core --example dump_tokens -- tests/fixtures/markdownlint tests/golden/tokens`（および `tests/fixtures/custom tests/golden/custom/tokens`）
    - 比較では、どのルールも参照しない 2 つの値を除外している（`lineEnding` の終端と、`undefinedReference` の子 data の分割位置）。
 3. **エンジン**（`engine.rs`）: 移植済み。ルールと合わせて golden で検証済み（下記 5）。
    - 移植済みの機能: BOM 除去、改行の正規化、front matter、インライン設定（configure-file・disable/enable・capture/restore・disable-line・disable-next-line、`lastIndex` の持ち越しも再現）、getEffectiveConfig（alias・tag・severity）、結果のソート、applyFixes。
-4. **helpers / doc / js** の移植。単体テストは 8 件すべて通過。
-5. **全 53 ルールの移植と golden 突き合わせ**: `cargo +stable-aarch64-apple-darwin test -p mdlint-core --test scenarios -- --nocapture` で **436 件すべてが一致**（lint 結果と fix 後の本文の両方）。
+4. **helpers / doc / js** の移植。単体テストは 9 件すべて通過。
+5. **全 53 ルールの移植と golden 突き合わせ**: `cargo +stable-aarch64-apple-darwin test -p mdlint-core --test scenarios -- --nocapture` で **上流 436 件 + 自前 7 件 + 外部設定 26 ケースがすべて一致**（lint 結果と fix 後の本文の両方）。
    - `KNOWN_PARSER_GAPS` は空。パーサに差分が出たらここへ登録すると、解消時にテストが失敗して気づける。
    - `MDLINT_RULE=MD044` で 1 ルールに絞れる。`MDLINT_VERBOSE=1` で差分を表示する。
+6. **golden の穴埋め・近似の修正・directive 構文の差分検証**:
+   - 自前 fixture（CJK・絵文字・MD060 幅・MD044・MD054 URL・正規表現文字クラス・不正型拡張・directive 端ケース）と外部設定ケース（`default`・`severity`・`enabled`・`style/*.json`・`frontMatter`・`noInlineConfig`・改行コード/BOM）を追加。
+   - `js::translate_regex` で文字クラス内の `\D`・`\W`・`\S`・`\b` と隣接ハイフンを JS 準拠に変換するよう修正。
+   - MD060 の `string_width` に ANSI エスケープ除去（`ansi-regex` 相当）、ソフトハイフン（`\u{00AD}`）幅 0、非修飾キーキャップ（`[0-9#*]\u{20E3}`）幅 2 を追加。
+   - directive 構文の端ケースをオラクルと突き合わせ、以下を修正して全件一致させた:
+     - `is_eol_or_space` にタブを含めた（属性値・ショートカット後のタブ区切り）。
+     - `initialSize`（インデント付き container の各行先頭 `linePrefix` 消費と、入れ子時の `outer_indented_directives` 考慮）。
+     - 閉じフェンス時の内側 flow / コンテナのフラッシュ（コードフェンス内・リスト内など）とタブ幅を考慮したインデント上限。
+     - lazy 行での directive container 終了（引用・リスト内の lazy 継続禁止）および外側コンテナ接頭辞の `directiveContainerContent` 除外。
+     - 閉じフェンス無しで EOF に達した directive container の末尾改行取り込み。
 
 ### vendor 版 markdown-rs への主な改造
 
 micromark との差を埋めるために入れた改造。どれも上流のソースか golden で根拠を確認済み。
 
-- directive 構文（`construct/directive.rs`。leaf `::name` と container `:::name`、text は無効）を常に有効にした。`DirectiveLeaf*`・`DirectiveContainer*` イベント、`ContainerState.closed`（閉じフェンス）を追加。`directiveContainerContent` は convert.rs で合成する。開きフェンスだけで lazy 行が続く container は、フェンス行の改行まで含めて閉じる（`ends_with_fence_eol`）。
+- directive 構文（`construct/directive.rs`。leaf `::name` と container `:::name`、text は無効）を常に有効にした。`DirectiveLeaf*`・`DirectiveContainer*` イベント、`ContainerState.closed`（閉じフェンス）・`ContainerState.initial_size`（開きフェンスのインデント幅）を追加。`directiveContainerContent` は convert.rs で合成する。閉じフェンス時には内側コンテナ・flow をフラッシュし、未継続コンテナに directive container がある場合は lazy 継続させず閉じる。開きフェンスだけで lazy 行が続く container はフェンス行の改行まで含めて閉じ（`ends_with_fence_eol`）、閉じフェンス無しで EOF まで続く container は末尾改行も含める（`extend_unclosed_directive_at_eof`）。
 - 新しいイベント名: `DataUnmerged`（ラベル開始の残骸）、`DataAttention`（未対応の `*`・`_` 列）、`ListItemIndent`、`GfmFootnoteDefinitionIndent`、`UndefinedReference*`。
 - `label_end.rs`: markdownlint の shim を再現し、未定義参照の合成 token を作る（`record_undefined_reference`）。
 - `heading_atx.rs`: resolver を micromark の `resolveHeadingAtx` と同じ規則にした。
@@ -85,30 +100,7 @@ micromark との差を埋めるために入れた改造。どれも上流のソ�
 
 ## 残タスク（優先順）
 
-### 1. golden の穴を埋める
-
-golden は既定設定で取っているが、上流の fixture が `markdownlint-configure-file` で設定を埋め込んでいるため、設定依存の経路もおおむね検証できている（測定: 全 53 ルールに golden の違反があり、件数が最も少ないのは MD028=7・MD047=7・MD023=8・MD040=9。`strict`・`stern`・`per_table`・`aligned_delimiter`・`start_indented`・`lines_above`・`allowed_languages`・`language_only`・`ignored_pattern`・`shortcut_syntax`・`prohibited_texts` はどれも 1 件以上の fixture が使う）。
-残る穴は次のとおり。
-- fixture に現れない設定の組み合わせ（上流の `test/*.json` や、設定の型が不正な場合）。
-- CJK・絵文字を含む自前 fixture（UTF-16 の列、MD060 の幅、MD044 の `\b`）。上流の fixture にはほとんどない。
-オラクル（`tools/oracle/dump.mjs`）に設定付きの実行や自前 fixture を足して golden を作り、`scenarios.rs` に加える。
-
-### 2. 近似で済ませている箇所（golden で差が出たら正確に直す）
-
-- MD044: `names` の並べ替えに使う `localeCompare` は、小文字優先の単純な比較で近似している（`locale_compare`）。ICU の照合順序とは異なりうる。
-- MD060: `string-width` は `unicode-width` で近似している。上流は書記素クラスタ単位で、RGI 絵文字・ハングル字母の結合に専用規則がある。
-- MD054: `new URL()` は `url` crate で判定している。
-- MD043: `%` 指定の見出しが `prefixedHeadingPartsRe` に一致しないとき、上流は TypeError で落ちる。こちらは不一致として扱う。
-- `js::translate_regex` は文字クラス内の `\S`・`\W`・`\D` を変換しない（Rust の Unicode 版のまま）。組み込みのパターンでは使わないようにしてある（MD039 は手書きの走査）。ユーザー指定のパターン（MD026・MD036・MD043・MD044・MD051）では起こりうる。
-- `js::regex`（fancy-regex 用）は、`(?-u:\b)` を解釈できないので ASCII の単語境界を先読み・後読みへ置き換えている。`regex` crate 側（`js::builtin`）はそのまま。
-
-### 3. directive 構文の差分検証
-
-fixture 436 件は一致済み。未検証の挙動をオラクル（`tools/oracle/tokens.mjs`）と突き合わせる。
-- 名前中のタブ、colon 数によるネスト、閉じていない container、ラベルのエスケープ・入れ子の `[]`、属性の端のケース。
-- インデントされたフェンス（`initialSize` は未実装）、lazy 行、リスト・引用内の container、コードフェンス内。
-
-### 4. CLI（crates/cli、markdownlint-cli2 互換）
+### 1. CLI（crates/cli、markdownlint-cli2 互換）
 
 上流の `markdownlint-cli2.mjs`（1275 行）を移植する。
 - 引数: glob、`#` 始まりの否定、`--fix`、`--config`、`--no-globs`、stdin（`-`）など。
@@ -120,10 +112,17 @@ fixture 436 件は一致済み。未検証の挙動をオラクル（`tools/orac
 - JS 依存の機能（customRules、markdownItPlugins、`.cjs`/`.mjs` の設定、外部 formatter）は移植できない。黙って無視せず明示的なエラーにして、README に書く。
 - cli2 の挙動の golden も作る（上流の `test/` の fixture で exit code と出力を記録する）。
 
-### 5. 性能測定と仕上げ
+### 2. 性能測定と仕上げ
 
 - 同じコーパス（例: mdn/content、dotnet/docs）で upstream と hyperfine で比較する。
 - `rust-toolchain.toml`、README（使い方・互換性・制限・ライセンス表記: markdownlint / markdown-rs はどちらも MIT）。
+
+### 既知の軽微な近似（現状の golden では差分なし）
+
+- MD044: `names` の並べ替えに使う `localeCompare` は、小文字優先の単純な比較で近似している（`locale_compare`）。同長かつテキスト上で重なる 2 つの固有名詞が記号・アクセント順で競合する極端なケースでは ICU の照合順序と異なりうる。
+- MD054: `new URL()` は `url` crate（WHATWG URL 準拠）で判定している。
+- MD043: `%` 指定の見出しが `prefixedHeadingPartsRe` に一致しないとき、上流は TypeError で落ちる。こちらは不一致として扱う。
+- `js::regex`（fancy-regex 用）は、`(?-u:\b)` を解釈できないので ASCII の単語境界を先読み・後読みへ置き換えている。`regex` crate 側（`js::builtin`）はそのまま。
 
 ## 知見メモ
 

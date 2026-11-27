@@ -17,16 +17,58 @@ pub const RULE: Rule = Rule {
 
 lazy_regex!(unordered_list_prefix_re, r"^[>\s]*[-+*]$");
 
-/// `string-width` の近似。制御文字は幅 0 とし、残りは `unicode-width` で数える。
+// `ansi-regex` 相当の ANSI エスケープ列除去パターン（string-width の stripAnsi と同じ）。
+fn ansi_re() -> &'static regex::Regex {
+    static RE: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
+    RE.get_or_init(|| {
+        regex::Regex::new(concat!(
+            r"\x1B\](?:P[0-9A-Fa-f]{7}|R)(?:\x07|\x1B\\|\u{9C})?",
+            r"|(?:\x1B\]|\u{9D})[^\x07\x18\x1A\x1B\u{80}-\u{9F}]*(?:\x07|\x1B\\|\u{9C})",
+            r"|(?:\x1B[PX^_k]|[\u{90}\u{98}\u{9E}\u{9F}])[^\x18\x1A\x1B\u{80}-\u{9F}]*(?:\x1B\\|\u{9C})",
+            r"|(?:\x1B\[|\u{9B})[\x30-\x3F]*[\x20-\x2F]*[\x40-\x7E]",
+            r"|\x1B(?:[\x20-\x2F]+[\x30-\x7E]|[0-9A-PR-TZcf-oq-uy=><~|}])",
+        ))
+        .expect("valid ansi regex")
+    })
+}
+
+/// `string-width` 8.3.0 互換の表示幅計算。
 ///
-/// 上流は書記素クラスタ単位で数え、RGI 絵文字・ハングル字母の結合などに専用の規則を持つ。
-/// ここではそこまで再現していないため、結合を伴う絵文字やハングル字母では差が出うる。
+/// ANSI エスケープ除去、制御文字・ソフトハイフンの幅 0、非修飾キーキャップ（`1\u{20E3}` 等）の
+/// 幅 2、その他は `unicode-width` に委ねる。
 fn string_width(text: &str) -> usize {
     if text.is_empty() {
         return 0;
     }
-    let printable: String = text.chars().filter(|c| !c.is_control()).collect();
-    printable.width()
+    let stripped: std::borrow::Cow<'_, str> =
+        if text.contains('\x1B') || text.contains('\u{9B}') || text.contains('\u{9D}') {
+            ansi_re().replace_all(text, "")
+        } else {
+            std::borrow::Cow::Borrowed(text)
+        };
+    if stripped.is_empty() {
+        return 0;
+    }
+    // 高速経路: 印字可能 ASCII のみならバイト長 = 表示幅。
+    if stripped.bytes().all(|b| (0x20..=0x7E).contains(&b)) {
+        return stripped.len();
+    }
+    // 制御文字・ソフトハイフン（Default_Ignorable）を除き、非修飾キーキャップ（[0-9#*]\u{20E3}）を補正する。
+    let mut printable = String::with_capacity(stripped.len());
+    let mut unqualified_keycaps = 0usize;
+    let mut prev: Option<char> = None;
+    for c in stripped.chars() {
+        if c.is_control() || c == '\u{00AD}' {
+            prev = None;
+            continue;
+        }
+        if c == '\u{20E3}' && matches!(prev, Some('0'..='9' | '#' | '*')) {
+            unqualified_keycaps += 1;
+        }
+        printable.push(c);
+        prev = Some(c);
+    }
+    printable.width() + unqualified_keycaps
 }
 
 fn add_error(
@@ -239,5 +281,38 @@ fn run(params: &Params, errors: &mut Vec<ErrorInfo>) {
             chosen = if_tight;
         }
         errors.extend(chosen);
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::string_width;
+
+    #[test]
+    fn width_matches_string_width() {
+        assert_eq!(string_width("abc"), 3);
+        assert_eq!(string_width("日本語"), 6);
+        assert_eq!(string_width("😀"), 2);
+        assert_eq!(string_width("👨‍👩‍👧‍👦"), 2);
+        assert_eq!(string_width("👩‍💻"), 2);
+        assert_eq!(string_width("🇯🇵"), 2);
+        assert_eq!(string_width("👍🏽"), 2);
+        assert_eq!(string_width("1\u{FE0F}\u{20E3}"), 2);
+        assert_eq!(string_width("1\u{20E3}"), 2);
+        assert_eq!(string_width("#\u{20E3}"), 2);
+        assert_eq!(string_width("*\u{20E3}"), 2);
+        assert_eq!(string_width("\u{1100}\u{1161}"), 2);
+        assert_eq!(string_width("\u{1100}\u{1161}\u{11A8}"), 2);
+        assert_eq!(string_width("\u{1100}\u{1100}\u{1161}"), 4);
+        assert_eq!(string_width("e\u{0301}"), 1);
+        assert_eq!(string_width("ｶﾞ"), 2);
+        assert_eq!(string_width("a\u{200B}b"), 2);
+        assert_eq!(string_width("\x1b[31mhi\x1b[0m"), 2);
+        assert_eq!(string_width("❤"), 1);
+        assert_eq!(string_width("❤️"), 2);
+        assert_eq!(string_width("\u{00AD}"), 0);
+        assert_eq!(string_width("\t"), 0);
+        assert_eq!(string_width("a\tb"), 2);
+        assert_eq!(string_width("🐱\u{200D}🐉"), 2);
     }
 }

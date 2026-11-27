@@ -1,0 +1,325 @@
+{
+ "errors": [
+  {
+   "lineNumber": 17,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[https://example.com](https://...",
+   "errorRange": [
+    1,
+    42
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 42,
+    "insertText": "<https://example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 18,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[http://example.com/path?a=1#b...",
+   "errorRange": [
+    1,
+    62
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 62,
+    "insertText": "<http://example.com/path?a=1#b>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 19,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[mailto:user@example.com](mail...",
+   "errorRange": [
+    1,
+    50
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 50,
+    "insertText": "<mailto:user@example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 20,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[custom+scheme:foo](custom+sch...",
+   "errorRange": [
+    1,
+    38
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 38,
+    "insertText": "<custom+scheme:foo>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 21,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[file:///etc/hosts](file:///et...",
+   "errorRange": [
+    1,
+    38
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 38,
+    "insertText": "<file:///etc/hosts>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 22,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[http://[::1]:8080/](http://[:...",
+   "errorRange": [
+    1,
+    40
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 40,
+    "insertText": "<http://[::1]:8080/>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 23,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[http://example.com/with%20spa...",
+   "errorRange": [
+    1,
+    66
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 66,
+    "insertText": "<http://example.com/with%20space>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 26,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[foo:bar](foo:bar)",
+   "errorRange": [
+    1,
+    18
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 18,
+    "insertText": "<foo:bar>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 27,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[https://日本語.jp/パス](https://日本...",
+   "errorRange": [
+    1,
+    38
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 38,
+    "insertText": "<https://日本語.jp/パス>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 28,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[http://127.0.0.1](http://127....",
+   "errorRange": [
+    1,
+    36
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 36,
+    "insertText": "<http://127.0.0.1>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 30,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[http://user:pass@example.com]...",
+   "errorRange": [
+    1,
+    60
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 60,
+    "insertText": "<http://user:pass@example.com>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 31,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[javascript:void(0)](javascrip...",
+   "errorRange": [
+    1,
+    40
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 40,
+    "insertText": "<javascript:void(0)>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 34,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[a:](a:)",
+   "errorRange": [
+    1,
+    8
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 8,
+    "insertText": "<a:>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 37,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[ref-valid]",
+   "errorRange": [
+    1,
+    11
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 11,
+    "insertText": "<https://example.com/ref>"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 39,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[ref-relative]",
+   "errorRange": [
+    1,
+    14
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 14,
+    "insertText": "[ref-relative](./local.md)"
+   },
+   "severity": "error"
+  },
+  {
+   "lineNumber": 40,
+   "ruleNames": [
+    "MD054",
+    "link-image-style"
+   ],
+   "ruleDescription": "Link and image style",
+   "errorDetail": null,
+   "errorContext": "[ref-scheme]",
+   "errorRange": [
+    1,
+    12
+   ],
+   "fixInfo": {
+    "editColumn": 1,
+    "deleteCount": 12,
+    "insertText": "<custom:123>"
+   },
+   "severity": "error"
+  }
+ ],
+ "fixed": "# MD054 URL Edge Cases\n\n<!-- markdownlint-configure-file {\n  \"MD013\": false,\n  \"MD034\": false,\n  \"MD051\": false,\n  \"MD054\": {\n    \"autolink\": true,\n    \"inline\": true,\n    \"full\": false,\n    \"collapsed\": false,\n    \"shortcut\": false,\n    \"url_inline\": false\n  }\n} -->\n\n<https://example.com>\n<http://example.com/path?a=1#b>\n<mailto:user@example.com>\n<custom+scheme:foo>\n<file:///etc/hosts>\n<http://[::1]:8080/>\n<http://example.com/with%20space>\n[http://example.com/with space](<http://example.com/with space>)\n[relative/path.md](relative/path.md)\n<foo:bar>\n<https://日本語.jp/パス>\n<http://127.0.0.1>\n[http://256.256.256.256](http://256.256.256.256)\n<http://user:pass@example.com>\n<javascript:void(0)>\n[//protocol-relative.com](//protocol-relative.com)\n[http://](http://)\n<a:>\n[http://example.com/a(b)c](http://example.com/a\\(b\\)c)\n\n<https://example.com/ref>\n[ref-bad-space]\n[ref-relative](./local.md)\n<custom:123>\n\n[ref-valid]: https://example.com/ref\n[ref-bad-space]: <https://example.com/a b>\n[ref-relative]: ./local.md\n[ref-scheme]: custom:123\n"
+}

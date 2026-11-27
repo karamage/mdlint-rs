@@ -1,0 +1,194 @@
+[
+  {
+    "name": "default_unset",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": {}, "noInlineConfig": true }
+  },
+  {
+    "name": "default_true",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "default": true }, "noInlineConfig": true }
+  },
+  {
+    "name": "default_false",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "default": false }, "noInlineConfig": true }
+  },
+  {
+    "name": "default_truthy",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "default": 1 }, "noInlineConfig": true }
+  },
+  {
+    "name": "default_falsy",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "default": 0 }, "noInlineConfig": true }
+  },
+  {
+    "name": "default_error",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "default": "error" }, "noInlineConfig": true }
+  },
+  {
+    "name": "default_warning",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "default": "warning" }, "noInlineConfig": true }
+  },
+  {
+    "name": "default_multiple_true",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "default": true, "DEFAULT": false }, "noInlineConfig": true }
+  },
+  {
+    "name": "default_multiple_false",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "DEFAULT": false, "default": true }, "noInlineConfig": true }
+  },
+  {
+    "name": "disable_rules",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "default": true, "MD019": false, "first-line-h1": false, "extra": false }, "noInlineConfig": true }
+  },
+  {
+    "name": "disable_rules_falsy",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "default": true, "MD019": 0, "first-line-h1": 0, "extra": 0 }, "noInlineConfig": true }
+  },
+  {
+    "name": "enable_rules_mixed_case",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "Md041": true, "DeFaUlT": false, "nO-mUlTiPlE-sPaCe-AtX": true, "ExTrA": true }, "noInlineConfig": true }
+  },
+  {
+    "name": "enable_rules_warning",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "MD041": "warning", "default": false, "no-multiple-space-atx": "warning" }, "noInlineConfig": true }
+  },
+  {
+    "name": "enable_rules_object_severity_warning",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "MD041": { "severity": "warning" }, "default": false, "no-multiple-space-atx": { "severity": "warning" } }, "noInlineConfig": true }
+  },
+  {
+    "name": "enable_rules_object_enabled_false",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "MD041": { "enabled": false }, "default": true, "no-multiple-space-atx": { "enabled": false } }, "noInlineConfig": true }
+  },
+  {
+    "name": "enable_rules_object_enabled_falsy",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "MD041": { "enabled": 0 }, "default": true, "no-multiple-space-atx": { "enabled": 0 } }, "noInlineConfig": true }
+  },
+  {
+    "name": "disable_tag",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "default": true, "spaces": false }, "noInlineConfig": true }
+  },
+  {
+    "name": "enable_tag_warning",
+    "files": ["tests/fixtures/markdownlint/atx_heading_spacing.md", "tests/fixtures/markdownlint/first_heading_bad_atx.md"],
+    "options": { "config": { "default": false, "spaces": "warning" }, "noInlineConfig": true }
+  },
+  {
+    "name": "style_all",
+    "files": ["tests/fixtures/markdownlint/break-all-the-rules.md"],
+    "options": { "config": { "default": true }, "noInlineConfig": true }
+  },
+  {
+    "name": "style_relaxed",
+    "files": ["tests/fixtures/markdownlint/break-all-the-rules.md"],
+    "options": {
+      "config": {
+        "default": true,
+        "whitespace": false,
+        "line_length": false,
+        "ul-indent": false,
+        "no-inline-html": false,
+        "no-bare-urls": false,
+        "fenced-code-language": false,
+        "first-line-h1": false
+      },
+      "noInlineConfig": true
+    }
+  },
+  {
+    "name": "style_prettier",
+    "files": ["tests/fixtures/markdownlint/break-all-the-rules.md"],
+    "options": {
+      "config": {
+        "blanks-around-fences": false,
+        "blanks-around-headings": false,
+        "blanks-around-lists": false,
+        "code-fence-style": false,
+        "emphasis-style": false,
+        "heading-start-left": false,
+        "heading-style": false,
+        "hr-style": false,
+        "line-length": false,
+        "list-indent": false,
+        "list-marker-space": false,
+        "no-blanks-blockquote": false,
+        "no-hard-tabs": false,
+        "no-missing-space-atx": false,
+        "no-missing-space-closed-atx": false,
+        "no-multiple-blanks": false,
+        "no-multiple-space-atx": false,
+        "no-multiple-space-blockquote": false,
+        "no-multiple-space-closed-atx": false,
+        "no-trailing-spaces": false,
+        "ol-prefix": false,
+        "strong-style": false,
+        "ul-indent": false
+      },
+      "noInlineConfig": true
+    }
+  },
+  {
+    "name": "style_cirosantilli",
+    "files": ["tests/fixtures/markdownlint/break-all-the-rules.md"],
+    "options": {
+      "config": {
+        "default": true,
+        "MD003": { "style": "atx" },
+        "MD004": { "style": "dash" },
+        "MD007": { "indent": 4 },
+        "MD030": { "ul_multi": 3, "ol_multi": 2 },
+        "MD033": false,
+        "MD035": { "style": "---" }
+      },
+      "noInlineConfig": true
+    }
+  },
+  {
+    "name": "null_front_matter",
+    "strings": { "content": "---\n\t\n---\n# Heading\n" },
+    "options": { "frontMatter": null, "config": { "default": false, "MD010": true } }
+  },
+  {
+    "name": "custom_front_matter",
+    "strings": { "content": "<head>\n\t\n</head>\n# Heading\n" },
+    "options": { "frontMatterRegex": "<head>[\\s\\S]*</head>", "config": { "default": false, "MD010": true } }
+  },
+  {
+    "name": "line_endings_and_bom",
+    "strings": {
+      "cr": "One\rTwo\r#Three\n",
+      "lf": "One\nTwo\n#Three\n",
+      "crlf": "One\r\nTwo\r\n#Three\n",
+      "mixed": "One\rTwo\n#Three\n",
+      "bom_fm": "\uFEFF---\ntitle: test\n---\n\n# Heading\n",
+      "only_lf": "\n",
+      "only_crlf": "\r\n",
+      "only_cr": "\r",
+      "empty": ""
+    },
+    "options": { "config": { "MD041": false } }
+  },
+  {
+    "name": "no_inline_config",
+    "strings": {
+      "content": "# Heading\n\n\tTab\n\n<!-- markdownlint-disable-->\n\n\tTab\n\n<!-- markdownlint-enable-->\n\n\tTab\n"
+    },
+    "options": { "noInlineConfig": true }
+  }
+]

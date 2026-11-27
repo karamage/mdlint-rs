@@ -282,6 +282,7 @@ pub fn translate_regex(pattern: &str, ignore_case: bool) -> String {
     }
     let mut chars = pattern.chars().peekable();
     let mut in_class = false;
+    let mut prev_class_escape = false;
     while let Some(c) = chars.next() {
         match c {
             '\\' => {
@@ -289,25 +290,43 @@ pub fn translate_regex(pattern: &str, ignore_case: bool) -> String {
                     out.push_str(r"\\");
                     break;
                 };
+                prev_class_escape = false;
                 match (next, in_class) {
                     ('d', false) => out.push_str("[0-9]"),
-                    ('d', true) => out.push_str("0-9"),
-                    ('D', false) => out.push_str("[^0-9]"),
+                    ('d', true) => {
+                        out.push_str("0-9");
+                        prev_class_escape = true;
+                    }
+                    ('D', false) | ('D', true) => {
+                        out.push_str("[^0-9]");
+                        prev_class_escape = in_class;
+                    }
                     ('w', false) => out.push_str("[0-9A-Za-z_]"),
-                    ('w', true) => out.push_str("0-9A-Za-z_"),
-                    ('W', false) => out.push_str("[^0-9A-Za-z_]"),
+                    ('w', true) => {
+                        out.push_str("0-9A-Za-z_");
+                        prev_class_escape = true;
+                    }
+                    ('W', false) | ('W', true) => {
+                        out.push_str("[^0-9A-Za-z_]");
+                        prev_class_escape = in_class;
+                    }
                     ('s', false) => {
                         out.push('[');
                         out.push_str(SPACE);
                         out.push(']');
                     }
-                    ('s', true) => out.push_str(SPACE),
-                    ('S', false) => {
+                    ('s', true) => {
+                        out.push_str(SPACE);
+                        prev_class_escape = true;
+                    }
+                    ('S', false) | ('S', true) => {
                         out.push_str("[^");
                         out.push_str(SPACE);
                         out.push(']');
+                        prev_class_escape = in_class;
                     }
                     ('b', false) => out.push_str(r"(?-u:\b)"),
+                    ('b', true) => out.push_str(r"\x08"),
                     ('B', false) => out.push_str(r"(?-u:\B)"),
                     ('/', _) => out.push('/'),
                     ('u', _) if chars.peek() == Some(&'{') => {
@@ -332,6 +351,7 @@ pub fn translate_regex(pattern: &str, ignore_case: bool) -> String {
             }
             '[' if !in_class => {
                 in_class = true;
+                prev_class_escape = false;
                 out.push('[');
                 if chars.peek() == Some(&'^') {
                     out.push(chars.next().unwrap());
@@ -349,17 +369,31 @@ pub fn translate_regex(pattern: &str, ignore_case: bool) -> String {
                     }
                 }
             }
-            '[' => out.push_str(r"\["),
+            '[' => {
+                prev_class_escape = false;
+                out.push_str(r"\[");
+            }
             ']' if in_class => {
                 in_class = false;
+                prev_class_escape = false;
                 out.push(']');
             }
             '.' if !in_class => out.push_str(r"[^\n\r\u{2028}\u{2029}]"),
             '&' | '~' | '-' if in_class => {
                 // Rust の文字クラスでは `&&` `~~` `--` が集合演算になるので常にエスケープする。
                 if c == '-' {
-                    // 範囲指定の `-` はそのまま（直前が `[` か `^` なら字義どおり）。
-                    if out.ends_with('[') || out.ends_with("[^") || chars.peek() == Some(&']') {
+                    let next_class_escape = {
+                        let mut ahead = chars.clone();
+                        ahead.next() == Some('\\')
+                            && matches!(ahead.next(), Some('d' | 'D' | 'w' | 'W' | 's' | 'S'))
+                    };
+                    // 範囲指定の `-` はそのまま（直前・直後が境界またはクラスエスケープなら字義どおり）。
+                    if prev_class_escape
+                        || next_class_escape
+                        || out.ends_with('[')
+                        || out.ends_with("[^")
+                        || chars.peek() == Some(&']')
+                    {
                         out.push_str(r"\-");
                     } else {
                         out.push('-');
@@ -368,8 +402,12 @@ pub fn translate_regex(pattern: &str, ignore_case: bool) -> String {
                     out.push('\\');
                     out.push(c);
                 }
+                prev_class_escape = false;
             }
-            _ => out.push(c),
+            _ => {
+                prev_class_escape = false;
+                out.push(c);
+            }
         }
     }
     out
@@ -474,6 +512,25 @@ mod tests {
         assert!(re.is_match("x é"));
         let re = builtin(r"[-+*]$");
         assert!(re.is_match("-"));
+        // 文字クラス内の \D \W \S \b とハイフン
+        let re = regex(r"^[\D]+$", false).unwrap();
+        assert!(re.is_match("١٢٣").unwrap());
+        assert!(!re.is_match("123").unwrap());
+        let re = regex(r"^[^\D]+$", false).unwrap();
+        assert!(re.is_match("123").unwrap());
+        assert!(!re.is_match("١٢٣").unwrap());
+        let re = regex(r"^[\W]+$", false).unwrap();
+        assert!(re.is_match("あいう").unwrap());
+        assert!(!re.is_match("abc").unwrap());
+        let re = regex(r"^[\S]+$", false).unwrap();
+        assert!(!re.is_match("\u{3000}").unwrap());
+        assert!(re.is_match("あ").unwrap());
+        let re = regex(r"^[\b]$", false).unwrap();
+        assert!(re.is_match("\x08").unwrap());
+        let re = regex(r"^[\D-a]$", false).unwrap();
+        assert!(re.is_match("-").unwrap());
+        let re = regex(r"^[a-\D]$", false).unwrap();
+        assert!(re.is_match("-").unwrap());
         assert_eq!(encode_uri_component("a b/é"), "a%20b%2F%C3%A9");
     }
 }
